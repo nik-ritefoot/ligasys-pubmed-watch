@@ -1,5 +1,54 @@
 [
  {
+  "pmid": "43102846",
+  "title": "A Multi-Agent Reinforcement Learning Control Architecture for the Physics-Based Model of an Osseointegrated Transfemoral Amputee.",
+  "journal": "IEEE Trans Neural Syst Rehabil Eng",
+  "year": "2026",
+  "authors": [
+   "Petrillo D",
+   "Siciliano R",
+   "Sabatelli M",
+   "Carloni R"
+  ],
+  "abstract": "This study leverages multi-agent reinforcement learning techniques to develop an effective control architecture for an osseointegrated transfemoral amputee musculoskeletal model in OpenSim, aimed at generating a normal walking gait pattern. Two agents are used: one responsible for the muscle activation, i.e., the human agent, and the other for the actuation of the prosthesis, i.e., the prosthesis agent. The agents' policies are independently updated using proximal policy optimization, and they share the same reward structure to encourage collaboration. The simulation environment provides access to a complete observation space, including muscle variables (such as muscle fiber forces, lengths, velocities) and kinematic variables (such as joints' angles and velocities). This study also investigates the impact of restricting the prosthesis agent' observed state to only the information accessible by the prosthetic leg itself (i.e., knee and ankle joints angles, prosthesis' actuation, ground reaction forces). This is achieved by comparing the performance of the agents when trained with the complete observation space versus the partial observation state. All generated gaits are evaluated for symmetry against imitation data using specific metrics, such as normalized root mean squared error, symmetry angle, and trend symmetry. In addition, the symmetry of movement between the right and left legs is also analyzed. The simulation results demonstrate that a prosthesis control architecture based on a multi-agent reinforcement learning framework can effectively generate a natural gait. Furthermore, the comparison between complete and partial observation states reveals that the prosthesis agent retains sufficient functionality even when provided with only partial information. The experiment is repeated over five independent training runs per observation setting, so the reported differences can be weighed against the variability between runs.",
+  "doi": "10.1109/TNSRE.2026.3758177",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43102846/",
+  "matched": [
+   {
+    "id": "actuation-assistive",
+    "label": "Ankle actuation / assistive devices",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-11-28T21:17:13Z"
+ },
+ {
+  "pmid": "43103402",
+  "title": "Evaluating the Immediate Impact of Spring-Loaded Ankle Exoskeletons on Balance Performance and Neuromuscular Control in Older Adults.",
+  "journal": "J Appl Biomech",
+  "year": "2026",
+  "authors": [
+   "Williamson JL",
+   "Po JCN",
+   "Clarke C",
+   "Hubbard RE",
+   "et al."
+  ],
+  "abstract": "The purpose of this study was to assess the short-term impact of spring-loaded passive ankle exoskeletons (0, 42, and 85\u00a0N\u00b7m\u00b7rad-1) on center of mass kinematics, lower limb kinematics, and ankle neuromuscular control in older adults during balance tasks of varying complexity. Twenty-eight older adults (71 [5] years old) completed this study. Participants completed clinical assessments and a series of balance tasks, with and without bilateral ankle exoskeletons. Balance conditions included eyes open and eyes closed on a flat surface, eyes open and eyes closed on a foam surface, active sway, and single-leg tasks. Center of mass kinematics were estimated via trajectory analysis of a marker placed at the greater trochanter of the femur, lower limb kinematics were measured using inertial measurement units, and ankle muscle activation was recorded using surface electromyography. Older adults exhibited a task-dependent response to exoskeleton assistance during standing balance. During simple balance tasks, ankle exoskeletons led to a reduction in plantarflexor muscle activation. As balance task complexity increased, ankle exoskeletons led users to adopt more plantarflexed ankle postures and increased dorsiflexor activation. Exoskeleton assistance had a limited influence on center of mass kinematics across balance tasks. These results motivate the application of exoskeletons to improve standing balance performance in older adults.",
+  "doi": "10.1123/jab.2026-0085",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43103402/",
+  "matched": [
+   {
+    "id": "actuation-assistive",
+    "label": "Ankle actuation / assistive devices",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-11-28T21:17:13Z"
+ },
+ {
   "pmid": "43102359",
   "title": "Efficacy of Physical Activity Interventions in Athletic Rehabilitation for Musculoskeletal Injuries: A Systematic Review.",
   "journal": "J Vis Exp",
