@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T21:17:12+00:00",
+ "generated": "2026-11-29T21:26:57+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,67 +65,12 @@
   }
  ],
  "counts": {
-  "total": 88,
-  "new": 2,
+  "total": 85,
+  "new": 0,
   "research": 13,
-  "fieldnotes": 75
+  "fieldnotes": 72
  },
  "records": [
-  {
-   "pmid": "43102846",
-   "title": "A Multi-Agent Reinforcement Learning Control Architecture for the Physics-Based Model of an Osseointegrated Transfemoral Amputee.",
-   "journal": "IEEE Trans Neural Syst Rehabil Eng",
-   "year": "2026",
-   "authors": [
-    "Petrillo D",
-    "Siciliano R",
-    "Sabatelli M",
-    "Carloni R"
-   ],
-   "abstract": "This study leverages multi-agent reinforcement learning techniques to develop an effective control architecture for an osseointegrated transfemoral amputee musculoskeletal model in OpenSim, aimed at generating a normal walking gait pattern. Two agents are used: one responsible for the muscle activation, i.e., the human agent, and the other for the actuation of the prosthesis, i.e., the prosthesis agent. The agents' policies are independently updated using proximal policy optimization, and they share the same reward structure to encourage collaboration. The simulation environment provides access to a complete observation space, including muscle variables (such as muscle fiber forces, lengths, velocities) and kinematic variables (such as joints' angles and velocities). This study also investigates the impact of restricting the prosthesis agent' observed state to only the information accessible by the prosthetic leg itself (i.e., knee and ankle joints angles, prosthesis' actuation, ground reaction forces). This is achieved by comparing the performance of the agents when trained with the complete observation space versus the partial observation state. All generated gaits are evaluated for symmetry against imitation data using specific metrics, such as normalized root mean squared error, symmetry angle, and trend symmetry. In addition, the symmetry of movement between the right and left legs is also analyzed. The simulation results demonstrate that a prosthesis control architecture based on a multi-agent reinforcement learning framework can effectively generate a natural gait. Furthermore, the comparison between complete and partial observation states reveals that the prosthesis agent retains sufficient functionality even when provided with only partial information. The experiment is repeated over five independent training runs per observation setting, so the reported differences can be weighed against the variability between runs.",
-   "doi": "10.1109/TNSRE.2026.3758177",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43102846/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43103402",
-   "title": "Evaluating the Immediate Impact of Spring-Loaded Ankle Exoskeletons on Balance Performance and Neuromuscular Control in Older Adults.",
-   "journal": "J Appl Biomech",
-   "year": "2026",
-   "authors": [
-    "Williamson JL",
-    "Po JCN",
-    "Clarke C",
-    "Hubbard RE",
-    "et al."
-   ],
-   "abstract": "The purpose of this study was to assess the short-term impact of spring-loaded passive ankle exoskeletons (0, 42, and 85\u00a0N\u00b7m\u00b7rad-1) on center of mass kinematics, lower limb kinematics, and ankle neuromuscular control in older adults during balance tasks of varying complexity. Twenty-eight older adults (71 [5] years old) completed this study. Participants completed clinical assessments and a series of balance tasks, with and without bilateral ankle exoskeletons. Balance conditions included eyes open and eyes closed on a flat surface, eyes open and eyes closed on a foam surface, active sway, and single-leg tasks. Center of mass kinematics were estimated via trajectory analysis of a marker placed at the greater trochanter of the femur, lower limb kinematics were measured using inertial measurement units, and ankle muscle activation was recorded using surface electromyography. Older adults exhibited a task-dependent response to exoskeleton assistance during standing balance. During simple balance tasks, ankle exoskeletons led to a reduction in plantarflexor muscle activation. As balance task complexity increased, ankle exoskeletons led users to adopt more plantarflexed ankle postures and increased dorsiflexor activation. Exoskeleton assistance had a limited influence on center of mass kinematics across balance tasks. These results motivate the application of exoskeletons to improve standing balance performance in older adults.",
-   "doi": "10.1123/jab.2026-0085",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43103402/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
   {
    "pmid": "43067340",
    "title": "\"Train as You Play\" or \"Play as You Train\"? Rethinking the Role of Match Data in Guiding Training Prescription.",
@@ -172,6 +117,33 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/42958902/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43102846",
+   "title": "A Multi-Agent Reinforcement Learning Control Architecture for the Physics-Based Model of an Osseointegrated Transfemoral Amputee.",
+   "journal": "IEEE Trans Neural Syst Rehabil Eng",
+   "year": "2026",
+   "authors": [
+    "Petrillo D",
+    "Siciliano R",
+    "Sabatelli M",
+    "Carloni R"
+   ],
+   "abstract": "This study leverages multi-agent reinforcement learning techniques to develop an effective control architecture for an osseointegrated transfemoral amputee musculoskeletal model in OpenSim, aimed at generating a normal walking gait pattern. Two agents are used: one responsible for the muscle activation, i.e., the human agent, and the other for the actuation of the prosthesis, i.e., the prosthesis agent. The agents' policies are independently updated using proximal policy optimization, and they share the same reward structure to encourage collaboration. The simulation environment provides access to a complete observation space, including muscle variables (such as muscle fiber forces, lengths, velocities) and kinematic variables (such as joints' angles and velocities). This study also investigates the impact of restricting the prosthesis agent' observed state to only the information accessible by the prosthetic leg itself (i.e., knee and ankle joints angles, prosthesis' actuation, ground reaction forces). This is achieved by comparing the performance of the agents when trained with the complete observation space versus the partial observation state. All generated gaits are evaluated for symmetry against imitation data using specific metrics, such as normalized root mean squared error, symmetry angle, and trend symmetry. In addition, the symmetry of movement between the right and left legs is also analyzed. The simulation results demonstrate that a prosthesis control architecture based on a multi-agent reinforcement learning framework can effectively generate a natural gait. Furthermore, the comparison between complete and partial observation states reveals that the prosthesis agent retains sufficient functionality even when provided with only partial information. The experiment is repeated over five independent training runs per observation setting, so the reported differences can be weighed against the variability between runs.",
+   "doi": "10.1109/TNSRE.2026.3758177",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43102846/",
    "matched": [
     {
      "id": "actuation-assistive",
@@ -664,36 +636,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42954170",
-   "title": "Comparative Effectiveness of Digital Exercise-Based Interventions for Improving Balance in Older Adults: Systematic Review and Network Meta-Analysis With GRADE Certainty of Evidence.",
-   "journal": "JMIR Aging",
-   "year": "2026",
-   "authors": [
-    "Li F",
-    "Li X",
-    "Li Q",
-    "Gong X",
-    "et al."
-   ],
-   "abstract": "Technology-based rehabilitation is increasingly used for balance training in older adults. A 2023 network meta-analysis (NMA) found only exergaming with motion capture superior to no treatment; however, the evidence has since expanded, and no GRADE (Grading of Recommendations Assessment, Development, and Evaluation) appraisal has been applied. This study aimed to update the comparative effectiveness of 5 technology categories-exergaming with balance platforms (EBP), exergaming with motion capture (EMC), other serious games, interventions with wearables, and telerehabilitation (Tele)-versus conventional exercise (CE), and no treatment (NT), applying GRADE adapted for NMA. A systematic search of 4 databases from inception through April 2025, with an identical supplementary update search to January 31, 2026, identified 60 randomized controlled trials (N=3469; mean age 73.1, SD 5.2; range 63.3-86.2 y). Fifty-seven trials (2758 analyzed participants) contributed to 4 prespecified networks (all balance, functional scales, Timed Up and Go [TUG] test, and gait speed). A random-effects NMA was fitted using multivariate meta-regression. Treatment hierarchies were summarized by the surface under the cumulative ranking curve (SUCRA) and the probability of being best; certainty of evidence was rated with GRADE adapted for NMA. In the all-balance network, Tele (standardized mean difference [SMD] 0.69, 95% CI 0.08-1.29; P=.03), EBP (SMD 0.63, 95% CI 0.31-0.95; P<.001), EMC (SMD 0.58, 95% CI 0.22-0.95; P=.002), and CE (SMD 0.35, 95% CI 0.03-0.68; P=.03) were superior to NT, with consistent findings in the TUG network (EBP 0.81, 95% CI 0.42-1.20; Tele 0.82, 95% CI 0.16-1.49; EMC 0.79, 95% CI 0.36-1.21; all P<.05). Tele ranked first by SUCRA (76.3%), but its probability of being best was only approximately 41%, and the estimate rested on 5 trials (n=198). No technology-based intervention was superior to CE in any network. Certainty of evidence was moderate for EBP versus NT and EMC versus NT in the TUG network only; the 37 other comparisons were low or very low. Dropout did not differ between technology-based and control arms (odds ratio 1.10, 95% CI 0.87-1.40; P=.41). Tele, EBP, and EMC were each associated with improved balance versus NT, although none exceeded CE. The first-place SUCRA ranking of Tele is preliminary. Certainty was moderate only for EBP and EMC versus NT on the TUG test; the remaining evidence is too uncertain for firm clinical recommendations. As no included trial reported falls, these findings are not direct evidence of fall prevention. Larger trials with standardized comparator intensity and posttraining follow-up are required.",
-   "doi": "10.2196/101231",
-   "pubtypes": [
-    "Journal Article",
-    "Systematic Review",
-    "Network Meta-Analysis"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42954170/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43005330",
    "title": "Comparison of Different Coracoclavicular Stabilization Techniques in Acute Acromioclavicular Injury With Augmented Acromioclavicular Ligament Repair: A Whole-Body Cadaveric Study.",
    "journal": "Orthop J Sports Med",
@@ -1081,6 +1023,34 @@
    ],
    "is_new": false,
    "bucket": "research"
+  },
+  {
+   "pmid": "43103402",
+   "title": "Evaluating the Immediate Impact of Spring-Loaded Ankle Exoskeletons on Balance Performance and Neuromuscular Control in Older Adults.",
+   "journal": "J Appl Biomech",
+   "year": "2026",
+   "authors": [
+    "Williamson JL",
+    "Po JCN",
+    "Clarke C",
+    "Hubbard RE",
+    "et al."
+   ],
+   "abstract": "The purpose of this study was to assess the short-term impact of spring-loaded passive ankle exoskeletons (0, 42, and 85\u00a0N\u00b7m\u00b7rad-1) on center of mass kinematics, lower limb kinematics, and ankle neuromuscular control in older adults during balance tasks of varying complexity. Twenty-eight older adults (71 [5] years old) completed this study. Participants completed clinical assessments and a series of balance tasks, with and without bilateral ankle exoskeletons. Balance conditions included eyes open and eyes closed on a flat surface, eyes open and eyes closed on a foam surface, active sway, and single-leg tasks. Center of mass kinematics were estimated via trajectory analysis of a marker placed at the greater trochanter of the femur, lower limb kinematics were measured using inertial measurement units, and ankle muscle activation was recorded using surface electromyography. Older adults exhibited a task-dependent response to exoskeleton assistance during standing balance. During simple balance tasks, ankle exoskeletons led to a reduction in plantarflexor muscle activation. As balance task complexity increased, ankle exoskeletons led users to adopt more plantarflexed ankle postures and increased dorsiflexor activation. Exoskeleton assistance had a limited influence on center of mass kinematics across balance tasks. These results motivate the application of exoskeletons to improve standing balance performance in older adults.",
+   "doi": "10.1123/jab.2026-0085",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43103402/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43058885",
@@ -2308,34 +2278,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42955437",
-   "title": "Syndesmotic screw fixation is associated with higher overall treatment costs when compared with suture button stabilisation in a single UK major trauma centre.",
-   "journal": "Eur J Orthop Surg Traumatol",
-   "year": "2026",
-   "authors": [
-    "Umer HM",
-    "Gilani A",
-    "Aman K",
-    "Gee E"
-   ],
-   "abstract": "Ankle fractures frequently involve syndesmotic disruption, requiring stable fixation to restore joint function. Syndesmotic screw fixation remains widely used but carries significant drawbacks, including implant breakage, stiffness, and frequent need for removal. Suture button stabilisation offers clinical and economic advantages by preserving physiological motion and reducing reoperation rates. This study evaluates these costs under normal, unselected clinical practice, where implant choice and removal decisions were made independently by treating surgeons without protocol influence. This retrospective cohort study compares treatment costs of syndesmosis screw fixation and suture button stabilisation for syndesmotic injuries in a single UK Major Trauma Centre. 75 patients aged 16-60 years, with length stable or length stabilised ankle fractures with syndesmotic injuries, between October 2020 to October 2023 were included. The two cohorts were demographically similar and operative times were comparable (p\u2009=\u20090.170). Complications and reoperations were significantly higher with screw fixation (p\u2009<\u20090.001), with 56.8% undergoing removal, adding \u00a331,460 in costs over three years. Overall, screw fixation cost \u00a3687 more per case than suture button stabilisation. Screw fixation became more costly when the hardware removal rate exceeded 8%. This dropped further to 2% when costs of additional follow up visits were also included. Despite a higher initial implant cost, suture button stabilisation demonstrated fewer complications and no hardware removals. In contrast, 56.8% of screw fixation cases underwent implant removal, leading to screw fixation costing \u00a3687 more per case on average, highlighting the superior clinical and economic value of suture button stabilisation in this pragmatic study.",
-   "doi": "10.1007/s00590-026-05003-6",
-   "pubtypes": [
-    "Journal Article",
-    "Comparative Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42955437/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "42995283",
    "title": "The impact of arthroscopic repair of the tibionavicular bundle of the deltoid ligament on ankle fractures.",
    "journal": "Arch Orthop Trauma Surg",
@@ -2495,33 +2437,6 @@
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42955482",
-   "title": "Weightbearing CT in the Evaluation of Athletic Foot and Ankle Injuries.",
-   "journal": "Curr Rev Musculoskelet Med",
-   "year": "2026",
-   "authors": [
-    "Bru\u00e9 J",
-    "Micicoi L",
-    "de Cesar Netto C"
-   ],
-   "abstract": "Subtle foot and ankle injuries in athletes, including syndesmotic sprains, ligamentous Lisfranc injuries, osteochondral lesions of the talus, and proximal fifth metatarsal stress fractures, may be underestimated or misclassified on conventional imaging. This review summarizes the current role of weightbearing CT (WBCT) in their evaluation, focusing on quantitative parameters, recent technical advances, and their potential influence on clinical decision-making. Recent evidence has shifted WBCT from qualitative assessment toward reproducible three-dimensional quantification. Volumetric assessment and distance mapping improve characterization of syndesmotic instability, while external-rotation stress can reveal abnormalities not evident during neutral standing. In the midfoot, triplanar realignment and side-to-side comparison improve the reliability of Lisfranc measurements and support detection of subtle instability. Distance mapping permits reproducible quantification of osteochondral lesion surface area, depth, and volume and may improve consistency in surgical planning. WBCT has also characterized sport-specific alignment patterns and a morphologic and bone-density phenotype associated with proximal fifth metatarsal stress fractures. Semiautomated segmentation and deep-learning methods may further reduce observer dependence and analysis time. WBCT provides three-dimensional measurements under physiologic load that complement clinical examination and conventional imaging in selected athletic foot and ankle conditions. Its greatest current value lies in characterizing subtle instability, malalignment, and osseous morphology when these findings may alter treatment planning. However, most available evidence is retrospective and derived from symptomatic or injured cohorts. Prospective studies are needed to validate diagnostic thresholds, determine whether WBCT-derived parameters predict injury or outcomes, and define their role in routine athletic screening and return-to-sport decision-making.",
-   "doi": "10.1007/s12178-026-10068-1",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42955482/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
      "bucket": "fieldnotes"
     }
    ],
