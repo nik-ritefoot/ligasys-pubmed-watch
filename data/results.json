@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T21:26:57+00:00",
+ "generated": "2026-12-01T04:10:23+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,12 +65,36 @@
   }
  ],
  "counts": {
-  "total": 85,
-  "new": 0,
-  "research": 13,
-  "fieldnotes": 72
+  "total": 82,
+  "new": 1,
+  "research": 14,
+  "fieldnotes": 68
  },
  "records": [
+  {
+   "pmid": "43109505",
+   "title": "Effects of plantar pressure distribution on ankle stability and mechanical loading during lateral stepping in table tennis.",
+   "journal": "Acta Bioeng Biomech",
+   "year": "2026",
+   "authors": [
+    "Huang B"
+   ],
+   "abstract": "This study examined whether plantar-pressure distributions altered ankle stability and mechanical loading during a lateral table tennis stepping task. Twenty-four right-footed competitive collegiate players completed balanced, medial-biased, and lateral-biased plantar-pressure conditions during a lateral chasse-to-cross-step movement. The workflow linked three-dimensional kinematics, force-plate kinetics, instrumented-insole pressure, foot-mounted inertial measurement units, surface electromyography, and OpenSim-compatible inverse dynamics. Primary outcomes were analyzed with participant-level linear mixed-effects models, Greenhouse-Geisser-corrected repeated-measures analysis of variance, Holm-adjusted paired contrasts, bootstrap confidence intervals, and one-dimensional waveform inference. The lateral-biased condition increased lateral forefoot peak pressure, medial-lateral center-of-pressure excursion, peak ankle inversion, peak inversion moment, time to stabilization, and peroneus longus activation compared with the balanced condition. The medial-biased condition shifted pressure to the medial forefoot and produced lower inversion-related loading. Waveform analysis identified condition-sensitive stance intervals for ankle inversion angle and inversion moment, especially during midstance and push-off. Lateralized plantar loading produced an acute laboratory pattern of reduced dynamic ankle stability and elevated ankle mechanical demand. These findings support follow-up intervention studies testing whether pressure-redistributing footwear, insoles, or coaching cues can improve ankle biomechanics or injury-related outcomes; they do not establish direct design, coaching, or injury-prevention recommendations.",
+   "doi": "10.37190/abb/236218",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43109505/",
+   "matched": [
+    {
+     "id": "inversion-kinematics",
+     "label": "Inversion injury kinematics & load paths",
+     "bucket": "research"
+    }
+   ],
+   "is_new": true,
+   "bucket": "research"
+  },
   {
    "pmid": "43067340",
    "title": "\"Train as You Play\" or \"Play as You Train\"? Rethinking the Role of Match Data in Guiding Training Prescription.",
@@ -93,34 +117,6 @@
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42958902",
-   "title": "A balancing act: passive ankle exoskeletons alter neuromuscular function and postural stability during balance.",
-   "journal": "J Appl Physiol (1985)",
-   "year": "2026",
-   "authors": [
-    "Po JCN",
-    "Williamson JL",
-    "Yee J",
-    "Farris DJ",
-    "et al."
-   ],
-   "abstract": "Spring-loaded passive ankle exoskeletons have the potential to modulate neuromuscular function during standing balance by altering the mechanical demands placed on the muscle-tendon units spanning the ankle joint. This study investigated the effect of exoskeleton assistance on postural stability and neuromuscular function across balance conditions of varying difficulty. We hypothesized that assistance would improve postural stability and reduce ankle plantar flexor muscle activity during balance tasks, although these benefits may vary with balance task complexity. Participants performed standing balance tasks of varying difficulty with and without rotational stiffness provided by spring-loaded ankle exoskeletons. Balance tasks included i) quiet standing with eyes open (EO), ii) eyes closed (EC), and iii) reduced base of support (RBOS). We recorded center of pressure (COP)-based postural sway measures, lower limb joint kinematics, muscle activation data from the medial (MG) and lateral gastrocnemii (LG), soleus (SOL), and tibialis anterior (TA), and MG fascicle behavior. Exoskeleton assistance not only reduced LG and SOL activation but also altered joint kinematics and coordination. Ankle-based adjustments were most evident with assistance during simpler balance tasks (EO and EC), whereas assistance during the most challenging task (RBOS) was associated with increases in COP sway velocity, COP variability, and TA activation. Our results suggest that despite the potential energetic benefits from offloading the plantar flexors, passive ankle exoskeletons may induce unintended effects that hinder the control of standing balance, particularly during more challenging conditions. Further work is needed to determine the mechanisms underlying these effects.NEW & NOTEWORTHY Spring-loaded passive ankle exoskeletons have the potential to modulate neuromuscular function during standing balance by altering the mechanical demands placed on the plantar flexors. We demonstrate that despite reducing the muscular effort of the plantar flexors, passive ankle exoskeletons also elicit whole body, joint kinematic, and neuromuscular responses that may be detrimental to the control of standing balance, particularly under more challenging conditions.",
-   "doi": "10.1152/japplphysiol.90316.2026",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42958902/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
      "bucket": "fieldnotes"
     }
    ],
@@ -689,35 +685,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42962209",
-   "title": "Conductive Composite-Based Wearable Sensors for Sports Science: Intelligent Data Analysis and Emerging Applications.",
-   "journal": "ACS Appl Mater Interfaces",
-   "year": "2026",
-   "authors": [
-    "Wang Y",
-    "Ji C",
-    "Shi H",
-    "Wang W",
-    "et al."
-   ],
-   "abstract": "Wearable sensors enable continuous acquisition of physiological, biochemical, and biomechanical signals during exercise, providing data to support sports performance assessment, training regulation, fatigue monitoring, and rehabilitation interventions. However, signal reliability and multidimensional data analysis under complex motion conditions remain constrained by device functionality. Conductive composites can improve sensor flexibility, interfacial conformability, and signal acquisition performance, while artificial intelligence (AI) enables movement pattern recognition, state assessment, and outcome prediction from complex data. Their integration is advancing wearable systems toward multimodal sensing and intelligent analysis. Guided by application needs in sports, this review summarizes emerging applications of wearable sensing technologies enabled by conductive composites and AI. First, the relevance to sports science and the data characteristics of physiological, biochemical, and biomechanical signals are introduced. The functional characteristics, representative applications, and major limitations of conductive polymer, carbon-based, MXene, and hydrogel composites are then summarized. Regarding algorithms, the fundamental principles of supervised learning, unsupervised learning, deep learning (DL), and large language models (LLMs) are discussed, with comparisons of their capabilities in feature extraction, temporal modeling, and multisource data analysis, as well as their input data requirements. On this basis, advances in the application of these systems to sports performance and sport-specific movement monitoring, exercise-induced fatigue monitoring and assessment, sports injury identification and evaluation, and intelligent monitoring of sports rehabilitation are reviewed followed by a discussion of current challenges and future directions. Through the coordinated integration of material design, signal acquisition, and intelligent analysis, wearable systems are expected to enable continuous, reliable, and individualized assessment of exercise-related states, with further applications in real-time feedback, risk alerts, and training decision support, providing a technological foundation for scientifically informed training, sports rehabilitation, and individual health management.",
-   "doi": "10.1021/acsami.6c16362",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42962209/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43032678",
    "title": "Detecting sleep deprivation from running biomechanics using machine learning classification: a comparison between wearable and laboratory motion capture.",
    "journal": "Front Bioeng Biotechnol",
@@ -793,34 +760,6 @@
     {
      "id": "burden-cost",
      "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42962545",
-   "title": "Dynamical systems-based metrics reveal fatigue-related biomechanical changes during running in endurance-trained male and female runners.",
-   "journal": "Gait Posture",
-   "year": "2027",
-   "authors": [
-    "Chen Y",
-    "Emmerzaal J",
-    "Fernandes GA",
-    "Lajeunesse H",
-    "et al."
-   ],
-   "abstract": "Linear and nonlinear metrics derived from a small number of accelerometers provide global insight into fatigue-related changes and injury risk. This study aimed to determine the effects of fatigue on movement dynamics estimated from lower-back accelerometry between endurance-trained male and female runners. Thirty-two endurance-trained runners (16 females) performed a fatiguing running task until volitional exhaustion (20 on the Borg CR20 scale), while wearing one inertial measurement unit (IMU) placed on their pelvis/lower back. Step and stride regularity (unbiased autocorrelation), root mean square (RMS)-based measures of variability (absolute RMS and RMS ratio), complexity (Sample Entropy), jerk-based measure of smoothness (Log Dimensionless Jerk; LDLJ), and stability (short- and long-term Lyapunov Exponent) were calculated from the raw accelerations. Significant main effects of fatigue were observed across both sexes for gait regularity, with an 8% reduction in anteroposterior step regularity and an 11% reduction in stride regularity. Fatigue also altered variability characteristics, resulting in a 12% increase in mediolateral absolute RMS, a 13% increase in anteroposterior absolute RMS, a 2% decrease in vertical RMS ratio, a 6% increase in mediolateral RMS ratio, and an 8% increase in anteroposterior RMS ratio. Fatigue increased movement complexity, as evidenced by a 14% increase in vertical Sample Entropy and an 11% increase in anteroposterior Sample Entropy. In addition to these overall fatigue effects, RMS-based measure of variability showed sex-specific responses. Interaction effects showed that males exhibited a 4% increase in the vertical absolute RMS of lower-back acceleration with fatigue, whereas females did not. Both male and female endurance-trained runners may adopt a less regular and less predictable whole-body movement pattern with fatigue, while RMS-based variability showed sex-specific responses, with increased fatigue-related changes in males. These findings highlight the importance of considering both general and sex-specific adaptations when monitoring fatigue.",
-   "doi": "10.1016/j.gaitpost.2026.110670",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42962545/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
      "bucket": "fieldnotes"
     }
    ],
@@ -2042,35 +1981,6 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43048706/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42959569",
-   "title": "Return to Sport After Foot and Ankle Surgery Is Inconsistently Defined and Assessed: A Systematic Review.",
-   "journal": "Arthrosc Sports Med Rehabil",
-   "year": "2026",
-   "authors": [
-    "Oikonomou K",
-    "Savsani K",
-    "Wyatt P",
-    "Cyrus J",
-    "et al."
-   ],
-   "abstract": "To conduct a systematic review of return-to-sport (RTS) definitions in the orthopaedic literature, addressing common operative athletic foot and ankle pathologies including ankle instability, Achilles tendon ruptures or tendinopathy, and fifth metatarsal fractures. A systematic review was performed in adherence to the Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. Cochrane, Embase, Medline, and CINAHL databases were searched for studies published through March 2024. Inclusion criteria were studies in which subjects were involved in some level of sports and received surgery for 1 of 3 common sports-related injuries: ankle instability, Achilles tendinopathy, and fifth metatarsal fracture. The primary outcome was each study's definition of RTS. There were 145 articles that met all inclusion criteria. Of these, 73 articles investigated ankle instability, 56 investigated Achilles tendinopathy, and 16 investigated fifth metatarsal fracture. Seventy-nine articles (54.5%) had an unclear definition of RTS with 66 articles (45.5%) reporting a precise definition. Sixty-four articles (44.1%) provided an isolated binary metric reporting whether a patient returned to sport or failed to provide a method for determining the timepoint for RTS. Thirty-eight (26.2%) of the articles used an objective start criterion (e.g., resumption of competition), followed by custom (n\u2009=\u200927, 18.6%) and standardized patient-reported questionnaire use (n\u2009=\u200921, 14.5%). Most articles included in this systematic review did not provide an explicit definition of RTS or a clearly defined assessment methodology. When specified, RTS was assessed using objective events, custom questionnaires, or standardized patient-reported outcome measures, highlighting substantial heterogeneity in both RTS definitions and assessment approaches across foot and ankle literature. Level IV, systematic review of Level I to IV studies.",
-   "doi": "10.1002/ars2.70100",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42959569/",
    "matched": [
     {
      "id": "return-to-play",

@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch (Research)</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom" rel="self"/>
-  <updated>2026-11-29T21:26:57Z</updated>
+  <updated>2026-12-01T04:10:23Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Effects of plantar pressure distribution on ankle stability and mechanical loading during lateral stepping in table tennis.</title>
+    <id>urn:pmid:43109505</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43109505/" rel="alternate"/>
+    <updated>2026-12-01T04:10:23Z</updated>
+    <published>2026-12-01T04:10:23Z</published>
+    <author><name>Huang B</name></author>
+    <category term="inversion-kinematics" label="Inversion injury kinematics &amp; load paths"/><category term="bucket:research"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Huang B · Acta Bioeng Biomech · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This study examined whether plantar-pressure distributions altered ankle stability and mechanical loading during a lateral table tennis stepping task. Twenty-four right-footed competitive collegiate players completed balanced, medial-biased, and lateral-biased plantar-pressure conditions during a lateral chasse-to-cross-step movement. The workflow linked three-dimensional kinematics, force-plate kinetics, instrumented-insole pressure, foot-mounted inertial measurement units, surface electromyography, and OpenSim-compatible inverse dynamics. Primary outcomes were analyzed with participant-level linear mixed-effects models, Greenhouse-Geisser-corrected repeated-measures analysis of variance, Holm-adjusted paired contrasts, bootstrap confidence intervals, and one-dimensional waveform inference. The lateral-biased condition increased lateral forefoot peak pressure, medial-lateral center-of-pressure excursion, peak ankle inversion, peak inversion moment, time to stabilization, and peroneus longus activation compared with the balanced condition. The medial-biased condition shifted pressure to the medial forefoot and produced lower inversion-related loading. Waveform analysis identified condition-sensitive stance intervals for ankle inversion angle and inversion moment, especially during midstance and push-off. Lateralized plantar loading produced an acute laboratory pattern of reduced dynamic ankle stability and elevated ankle mechanical demand. These findings support follow-up intervention studies testing whether pressure-redistributing footwear, insoles, or coaching cues can improve ankle biomechanics or injury-related outcomes; they do not establish direct design, coaching, or injury-prevention recommendations.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.37190/abb/236218&quot;&gt;10.37190/abb/236218&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43109505/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Biomechanical Correlates of Soccer-Related Lower-Extremity Injury Vulnerability with Foot-Ankle and Footwear-Surface Implications: Biomechanical Correlates of Soccer Injury Vulnerability.</title>
     <id>urn:pmid:43081621</id>
