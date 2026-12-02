@@ -1,5 +1,131 @@
 [
  {
+  "pmid": "43121521",
+  "title": "A 3PM-guided innovation for immune resilience and recovery in the elite athlete management.",
+  "journal": "EPMA J",
+  "year": "2026",
+  "authors": [
+   "Deng Q",
+   "Guo Z"
+  ],
+  "abstract": "Elite-athlete immune-health management remains largely reactive, and no validated pathway links early risk detection to targeted immunonutrition and personalized medical services. This narrative review evaluates exercise-related immune responses, candidate immunonutritional strategies, and biological and digital monitoring tools. We propose the Precision Immunonutrition Athlete Care Framework (PIACF) as a predictive, preventive, and personalized medicine (3PM)-guided decision-support model. Its predictive component uses persistent multimodal deviations from individual immune and recovery trajectories as candidate signals for predictive assessment, not validated tests. Targeted prevention begins with early practitioner review of training load, sleep, energy and carbohydrate availability, travel, environmental exposure, and symptoms before supplementation is considered. Personalization adapts medical and nutritional services to athlete history, sex-specific context, preferences, and longitudinal response. PIACF combines symptom and training records, wearables, salivary immunoglobulin A, and selected laboratory markers, while microbiome genomic profiling, omics, and algorithmic approaches remain exploratory research tools. Because these tools differ in validity and readiness, PIACF requires prospective evaluation and should not automate clinical or nutritional decisions. Decisions should prioritize longitudinal within-athlete trends over solitary values, and no one-size-fits-all immunonutritional approach is justified.",
+  "doi": "10.1007/s13167-026-00475-2",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121521/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-02T11:58:15Z"
+ },
+ {
+  "pmid": "43115582",
+  "title": "Energy-harvesting wearable patch for real-time athletes' risk detection.",
+  "journal": "Front Bioeng Biotechnol",
+  "year": "2026",
+  "authors": [
+   "Saleh H",
+   "Alfaraj R",
+   "Al-Jumaian N",
+   "Alqarrash B",
+   "et al."
+  ],
+  "abstract": "Athletes are often at high risk of sudden and severe injury or illness during training sessions due to a lack of safety measures. Failure to monitor health conditions and vital signs during training can result in serious consequences for athletes. Currently, several devices in the market measure vital signs and provide them as raw data; however, they do not prioritize the athlete's safety and often offer limited feedback on their health condition. Additionally, many of these devices lack ergonomic designs, which limit the athlete's mobility. This wearable health monitoring device was designed to be both lightweight and cost-effective. It collects and tracks health metrics while providing real-time feedback to the user via an application to support the athlete's safety. A key feature is the utilization of energy harvesting technology to power the system, which includes a heart rate sensor, core body temperature sensor, and sweat sensor. Furthermore, the acquired data are analyzed using a developed algorithm to detect abnormal and critical health conditions such as dehydration, overtraining syndrome, exertional heat illnesses, and heart attacks risk indicators. These critical data points, which exceed normal ranges, are classified into two alarm levels: Warning Level and Critical Level. Ultimately, the data are transmitted via Wi-Fi to a mobile application, which provides information about the athlete's health status and guidance to ensure their safety.",
+  "doi": "10.3389/fbioe.2026.1972461",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43115582/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-02T11:58:15Z"
+ },
+ {
+  "pmid": "43112774",
+  "title": "Lower-limb joint-work estimates during overground walking and running with a consumer hip exoskeleton.",
+  "journal": "J Biomech",
+  "year": "2026",
+  "authors": [
+   "Tang Y",
+   "Ding Y",
+   "Zhao X",
+   "Wang Z",
+   "et al."
+  ],
+  "abstract": "Consumer hip exoskeletons allow user-adjustable assistance, but how they affect lower-limb joint-work estimates during overground locomotion remains unclear. This fixed-order, short-term condition-comparison study examined net joint power, joint work and relative joint-work contributions during walking and running with a consumer hip exoskeleton. Sixteen healthy young adults completed four fixed-sequence conditions: device-free baseline (No-EXO), self-selected assistance (Self-AST), maximal tolerable assistance (Max-AST) and device-free post-assistance (Post-EXO). Three-dimensional motion capture and force-platform data were used to estimate right-limb sagittal hip, knee and ankle mechanics. Joint-power waveforms were analysed using maximum-F permutation tests, and discrete outcomes using repeated-measures ANOVA. During walking, hip positive work increased from 0.18\u202f\u00b1\u202f0.03\u202fJ/kg at baseline to 0.24\u202f\u00b1\u202f0.07\u202fJ/kg in both assisted conditions (paired differences: 0.061 and 0.064\u202fJ/kg for Self-AST and Max-AST, respectively; both Holm-adjusted P\u202f=\u202f0.004). Knee negative work magnitude increased from 0.25\u202f\u00b1\u202f0.05 to 0.32\u202f\u00b1\u202f0.06\u202fJ/kg in Self-AST and 0.32\u202f\u00b1\u202f0.06\u202fJ/kg in Max-AST (both Holm P\u202f<\u202f0.001), and ankle negative work magnitude increased by approximately 20\u202f% (both Holm P\u202f<\u202f0.005). Relative positive-work contribution shifted proximally during assisted walking, without decreased absolute ankle positive work. Running hip positive work also increased in Self-AST and Max-AST compared with No-EXO (Holm-adjusted P\u202f=\u202f0.005 and 0.011, respectively). Assisted conditions were associated with greater model-derived hip positive work during walking and running, accompanied by increased knee and ankle negative-work magnitudes during walking. These findings indicate joint-specific changes in estimated mechanical work with consumer hip assistance.",
+  "doi": "10.1016/j.jbiomech.2026.113706",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43112774/",
+  "matched": [
+   {
+    "id": "actuation-assistive",
+    "label": "Ankle actuation / assistive devices",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-02T11:58:15Z"
+ },
+ {
+  "pmid": "43121264",
+  "title": "Microanatomical Evaluation of the Human Lateral Ankle Ligament Entheses: Implications for Surgical Repair and Graft Design.",
+  "journal": "Clin Anat",
+  "year": "2026",
+  "authors": [
+   "Mok SJ",
+   "Tuomaala S",
+   "Simpson AHRW",
+   "Paxton JZ"
+  ],
+  "abstract": "The anterior talofibular (ATFL), calcaneofibular (CFL) and posterior talofibular (PTFL) ligaments collectively constitute the lateral ankle ligamentous support. Due to their stabilizing role, these ligaments are frequently injured, most commonly at their bony attachment site, the enthesis. Entheses are classified as fibrous or fibrocartilaginous. While limited studies have identified the ATFL to have a fibrocartilaginous enthesis, those of the CFL and PTFL remain unknown. Current surgical approaches to ligament injuries prioritize restoring ankle function and stability, rather than restoring the original anatomy and enthesis microstructure. Consequently, enthesis properties are not fully re-established, potentially impacting long-term healing and tissue function. This lack of anatomical precision may contribute to suboptimal recovery, re-injury or chronic instability, highlighting the need for improved, anatomically aligned techniques. This study therefore aims to identify the enthesis microstructure of the lateral ankle ligaments for improved surgical repair and to inform novel tissue-engineered design. Cadaveric dissection was performed on 14 fresh-frozen ankles to fully expose the ATFL, CFL and PTFL. The entheses and attached bone blocks were isolated, fixed and decalcified. After processing, each sample was wax embedded and sectioned. The entheses of the ATFL, CFL and PTFL were found to be fibrocartilaginous, exhibiting all four tissue zones. Fibroblasts were observed in the ligamentous region, fibrochondrocytes in the uncalcified fibrocartilage and hypertrophic fibrochondrocytes in the calcified fibrocartilage. A clear tidemark was noted between the uncalcified and calcified areas. The presence of glycosaminoglycans further confirmed the presence of fibrocartilage. These findings contribute to improving surgical repair strategies and inform the development anatomically accurate tissue-engineered replacements, potentially enhancing treatment outcomes for lateral ankle ligament injuries. All research using University of Edinburgh body donor material was carried out in compliance with the Human Tissue (Scotland) Act 2006.",
+  "doi": "10.1002/ca.70259",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121264/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-02T11:58:15Z"
+ },
+ {
+  "pmid": "43121033",
+  "title": "Time-loss injury incidence and burden in elite youth football players in Bangladesh: a three-season retrospective surveillance case study.",
+  "journal": "Sci Med Footb",
+  "year": "2026",
+  "authors": [
+   "Akash MAA",
+   "Saha J",
+   "Mondal A",
+   "Emon AR",
+   "et al."
+  ],
+  "abstract": "This retrospective surveillance case study described time-loss injury incidence and burden and examined the feasibility of sustained surveillance in elite male youth football players at Bangladesh Krira Shikkha Protishtan (BKSP), a national sports-development institution. Routine clinical and exposure records from 30 players across 2023-2025 were analysed at player-season and injury-event levels. A time-loss injury prevented full participation in the next planned training session or match. Incidence and time-loss burden were expressed per 1,000 exposure hours; recorded rehabilitation sessions were reported separately as a local service-use rate. Adjusted incidence rate ratios (IRRs) were estimated with negative binomial models using exposure offsets, with first-injury-per-player-season sensitivity analysis. Across 90 player-seasons and 42,639\u2009h, 396 injuries were recorded (9.29/1,000\u2009h, 95% CI 8.40-10.25). Match incidence was 27.63/1,000\u2009h versus 5.51/1,000\u2009h in training; adjusted IRR 4.82 (95% CI 2.87-8.10). Overall time-loss burden was 118.46\u2009days/1,000\u2009h and the recorded rehabilitation-session rate was 42.28/1,000\u2009h. Ankle sprain was most frequent, while ACL-related diagnoses contributed disproportionate time loss. The epidemiological pattern replicated established football findings, but sustained three-season surveillance using linked routine records was feasible in this national academy. These results support continued exposure-based monitoring, targeted prevention and rehabilitation review, and multi-centre confirmation because the single-programme sample limits generalisability.",
+  "doi": "10.1080/24733938.2026.2771575",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43121033/",
+  "matched": [
+   {
+    "id": "lateral-sprain-epi",
+    "label": "Lateral ankle sprain \u2014 epidemiology & incidence",
+    "bucket": "research"
+   },
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-02T11:58:15Z"
+ },
+ {
   "pmid": "43109505",
   "title": "Effects of plantar pressure distribution on ankle stability and mechanical loading during lateral stepping in table tennis.",
   "journal": "Acta Bioeng Biomech",

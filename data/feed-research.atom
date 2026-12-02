@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch (Research)</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom" rel="self"/>
-  <updated>2026-12-01T04:10:23Z</updated>
+  <updated>2026-12-02T11:58:15Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Time-loss injury incidence and burden in elite youth football players in Bangladesh: a three-season retrospective surveillance case study.</title>
+    <id>urn:pmid:43121033</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43121033/" rel="alternate"/>
+    <updated>2026-12-02T11:58:15Z</updated>
+    <published>2026-12-02T11:58:15Z</published>
+    <author><name>Akash MAA</name></author><author><name>Saha J</name></author><author><name>Mondal A</name></author><author><name>Emon AR</name></author><author><name>et al.</name></author>
+    <category term="lateral-sprain-epi" label="Lateral ankle sprain — epidemiology &amp; incidence"/><category term="burden-cost" label="Injury burden, cost &amp; time loss"/><category term="bucket:research"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Akash MAA, Saha J, Mondal A, Emon AR, et al. · Sci Med Footb · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This retrospective surveillance case study described time-loss injury incidence and burden and examined the feasibility of sustained surveillance in elite male youth football players at Bangladesh Krira Shikkha Protishtan (BKSP), a national sports-development institution. Routine clinical and exposure records from 30 players across 2023-2025 were analysed at player-season and injury-event levels. A time-loss injury prevented full participation in the next planned training session or match. Incidence and time-loss burden were expressed per 1,000 exposure hours; recorded rehabilitation sessions were reported separately as a local service-use rate. Adjusted incidence rate ratios (IRRs) were estimated with negative binomial models using exposure offsets, with first-injury-per-player-season sensitivity analysis. Across 90 player-seasons and 42,639 h, 396 injuries were recorded (9.29/1,000 h, 95% CI 8.40-10.25). Match incidence was 27.63/1,000 h versus 5.51/1,000 h in training; adjusted IRR 4.82 (95% CI 2.87-8.10). Overall time-loss burden was 118.46 days/1,000 h and the recorded rehabilitation-session rate was 42.28/1,000 h. Ankle sprain was most frequent, while ACL-related diagnoses contributed disproportionate time loss. The epidemiological pattern replicated established football findings, but sustained three-season surveillance using linked routine records was feasible in this national academy. These results support continued exposure-based monitoring, targeted prevention and rehabilitation review, and multi-centre confirmation because the single-programme sample limits generalisability.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.1080/24733938.2026.2771575&quot;&gt;10.1080/24733938.2026.2771575&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43121033/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Effects of plantar pressure distribution on ankle stability and mechanical loading during lateral stepping in table tennis.</title>
     <id>urn:pmid:43109505</id>
