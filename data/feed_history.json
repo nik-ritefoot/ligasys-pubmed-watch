@@ -1,5 +1,55 @@
 [
  {
+  "pmid": "43125690",
+  "title": "Distal muscle co-contraction, proximal joint stiffness, and joint moments during jump landing-cutting with cognitive loading in chronic ankle instability.",
+  "journal": "Gait Posture",
+  "year": "2026",
+  "authors": [
+   "Wang S",
+   "Lee SY",
+   "Song I",
+   "Kim N",
+   "et al."
+  ],
+  "abstract": "This study aimed to examine the effects of a visuospatial cognitive task on muscle co-contraction, joint stiffness, and joint moments during a jump landing-cutting task in individuals with chronic ankle instability (CAI) compared with healthy controls. Cross-sectional study. University research laboratory. A total of 32 individuals (16 with CAI and 16 healthy controls). Participants performed jump landing-cutting under single- and cognitive-task conditions. Lower-extremity kinematics, kinetics, and surface electromyography of the tibialis anterior (TA), peroneus longus (PL), medial gastrocnemius (MG), and soleus (SOL) were recorded. Data were analyzed using two-way mixed ANOVA and statistical parametric mapping. Sagittal- and frontal-plane ankle, knee, and hip stiffness and moments; co-contraction index (CCI) for TA/PL, TA/MG, and TA/SOL. The CAI group demonstrated greater TA/PL CCI during loading (p\u202f=\u202f0.049) and full phases (p\u202f=\u202f0.003), TA/MG CCI (p\u202f=\u202f0.018) and TA/SOL CCI (p\u202f=\u202f0.022) during the full phase, and sagittal hip stiffness (p\u202f=\u202f0.003). The CAI group showed greater hip extension and early-stance abduction moments but lower late-stance adduction moments (p\u202f<\u202f0.05). Cognitive loading reduced sagittal knee stiffness (p\u202f=\u202f0.009), with significant Group \u00d7 Condition interactions for frontal ankle (p\u202f=\u202f0.047) and sagittal hip stiffness (p\u202f=\u202f0.048). Individuals with CAI demonstrated increased distal muscle co-contraction and altered proximal mechanics during jump landing-cutting. Cognitive loading did not significantly affect co-contraction but altered joint stiffness, supporting assessment of neuromuscular and mechanical responses under cognitive demand.",
+  "doi": "10.1016/j.gaitpost.2026.110713",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43125690/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-03T16:02:51Z"
+ },
+ {
+  "pmid": "43122557",
+  "title": "Perception of surface slipperiness requires foot sliding when wearing shoes but not when barefoot.",
+  "journal": "J Physiol",
+  "year": "2026",
+  "authors": [
+   "Devecio\u011flu \u0130",
+   "Foong JY",
+   "Crane A",
+   "McDonald KA",
+   "et al."
+  ],
+  "abstract": "Little is known about feet friction sensing mechanisms and slipperiness perception, although they are crucial for human gait adaptation and fall prevention. We investigated the perception of surface slipperiness when participants were bare feet or wearing shoes. Participants stepped onto tempered glass surfaces with either low friction, high friction or mixed friction between feet (one low, one high). Twelve healthy participants rated frictional properties (slipperiness) of surfaces under their left and right feet immediately after feet made contact with the surface orthogonally and then when standing with the surface tilted in 2.5\u00b0 steps up to 25\u00b0. In the barefoot condition, participants could distinguish between surface friction already upon the initial contact. By contrast, when wearing shoes, they were not able to evaluate frictional properties of the surface nor perceive frictional differences between the two feet unless the platform tilted to \u223c10\u00b0 and the feet slid apart. This suggests that bare feet possess a sensory mechanism capable of evaluating slipperiness before the entire foot fully slips, enabling earlier recognition of slippery surfaces. With footwear, awareness of surface frictional properties depends primarily on detection of the sliding of the foot and on the availability of additional proprioceptive cues related to feet displacement, which may hinder adaptations in gait and balance strategies. These findings highlight the crucial role of plantar skin tactile afferents in signalling the frictional properties of the surface on which we stand before feet slip, thus helping to prevent falls and injuries. KEY POINTS: Perception of slipperiness during foot-surface interactions is crucial for human gait adaptation and fall prevention. This is the first study to demonstrate that humans can perceive surface slipperiness before the feet slip when barefoot, suggesting that plantar mechanoreceptors when bare feet can signal frictional properties of a surface, even under constrained tangential loading at the sole and absence of overt slip. When wearing shoes, the loss of direct glabrous skin contact with the surface caused loss of the ability to detect frictional information unless the entire foot sole slipped. These findings provide a framework for understanding the role of foot sensory function in adapting to surface slipperiness with implications for fall-prevention, balance control, footwear design and sensory augmentation technologies.",
+  "doi": "10.1113/JP291519",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43122557/",
+  "matched": [
+   {
+    "id": "footwear-interface",
+    "label": "Footwear / shoe-surface interface & traction",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-03T16:02:51Z"
+ },
+ {
   "pmid": "43121521",
   "title": "A 3PM-guided innovation for immune resilience and recovery in the elite athlete management.",
   "journal": "EPMA J",
