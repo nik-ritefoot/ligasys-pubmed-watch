@@ -1,5 +1,149 @@
 [
  {
+  "pmid": "43133539",
+  "title": "Artificial intelligence and wearable technology in athlete load management and injury prediction: a systematic literature review.",
+  "journal": "BMC Sports Sci Med Rehabil",
+  "year": "2026",
+  "authors": [
+   "Huang E"
+  ],
+  "abstract": "The emergence of sports science is marked by a change in the integration of the artificial intelligence segment to examine the high-rate burst of development of the wearable devices that is needed to decipher functional, physiological, and biomechanical areas of interest. The given review of literature performs the analysis of the status of artificial intelligence to summarize this information to facilitate proactive injury prevention and performance optimization. In this study, an attempt will be made to list the systematic, categorized approaches of existing predictive modelling solutions using AI, to trace the key methodological gaps and technical limitations to embark on the path of clinical adoption of AI-grounded predictive models. This review is based on strict adherence to the PRISMA principles and includes a thorough search of databases such as PubMed, Web of Science, and IEEE Xplore with the help of stringent requirements of including high-quality research. Deep learning (CNN, ResNet) models are superior to traditional models in the range of 87-91% and ROC-AUC up to 0.94 (analysis of 87 studies). Better predictive power was achieved with multimodal sensor configurations than with single sensor configurations. But the high data heterogeneity, class imbalance, and poor interpretability are major hurdles to real-time clinical implementation. The critical issues have been identified in this review, including inter-subject variability and class imbalance, and the need to standardize data acquisition protocols as a way of reducing the effect of feature noise on the generalizability of the model. Finally, this summary shows that longitudinal validation studies are desperately needed that do not focus on individual data sets to confirm whether AI-informed interventions are effective in high-performance sports settings.",
+  "doi": "10.1186/s13102-026-02016-w",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43133539/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-04T21:37:48Z"
+ },
+ {
+  "pmid": "43128740",
+  "title": "Bilateral postural deficits and contralateral cortical alterations in unilateral chronic ankle instability: a cross-sectional study.",
+  "journal": "Front Bioeng Biotechnol",
+  "year": "2026",
+  "authors": [
+   "Liu J",
+   "Miao Q",
+   "Liu N",
+   "Liu H",
+   "et al."
+  ],
+  "abstract": "Chronic ankle instability (CAI) is persistently accompanied by aberrant sensorimotor neuroplasticity. However, the neural mechanisms underlying bilateral postural control deficits in individuals with unilateral CAI remain unclear. To fill the gap, the study used a combined neuroimaging and biomechanical approach to investigate the cerebral cortical hemodynamics and postural stability during the stances. In this cross-sectional study, 48 participants (24 with unilateral CAI and 24 healthy matched Controls) completed three 30-s stance tasks on a force platform in random order: affected-side single-leg stance (AS-SLS), unaffected-side single-leg stance (US-SLS), and double-leg stance (DLS). The CAI group included 18 participants with the right ankle affected and 6 participants with the left ankle affected. Functional near-infrared spectroscopy (fNIRS) recorded sensorimotor cortex hemodynamics concurrently with center of pressure (COP) trajectories. Compared to the Control group, the CAI group showed significantly greater ML COP excursion across all tasks (AS-SLS: P < 0.001; US-SLS: P < 0.001; DLS: P = 0.010), with significant differences across tasks (AS-SLS > US-SLS > DLS) within the CAI group (all P < 0.001); the CAI group showed significantly greater cortical hemodynamic responses in the contralateral primary motor cortex (cM1) and contralateral primary somatosensory cortex (cS1) during the AS-SLS (cM1: P < 0.001; cS1: P = 0.036), and also in the cS1 during the DLS (P = 0.039), and correlation analyses showed significantly positive correlations between ML COP excursion and hemodynamic responses in the cM1 (r = 0.411, P = 0.046), cS1 (r = 0.557, P = 0.005), and iPMC/SMA (r = 0.499, P = 0.013) during AS-SLS, and between ML COP excursion and hemodynamic responses in the cM1 (r = 0.478, P = 0.018) and iS1 (r = 0.451, P = 0.027) during DLS. No significant correlations were observed in the Control group across the three stance tasks (all P > 0.05). Individuals with unilateral CAI exhibit mediolateral postural stability deficits in both bilateral single-leg and double-leg stances, but affected-leg contralateral cortical hemodynamic alterations, and a possible divergence in the unaffected leg between postural balance and cortical hemodynamic responses. These findings provide novel neuroimaging and biomechanical evidence that may suggest a potential central-peripheral interaction in CAI.",
+  "doi": "10.3389/fbioe.2026.1940660",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43128740/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-04T21:37:48Z"
+ },
+ {
+  "pmid": "43129522",
+  "title": "Epidemiology of Injuries Among Girls' High School Softball: 2014-2015 Through 2018-2019.",
+  "journal": "J Athl Train",
+  "year": "2026",
+  "authors": [
+   "Martin CL",
+   "Oliver GD",
+   "Friesen KB",
+   "Chandran A",
+   "et al."
+  ],
+  "abstract": "Fast-pitch softball is a popular sport among girls at the high school level. To inform evidence-based policy and injury-prevention programs, current injury epidemiologic data are needed. To describe injury incidence trends, mechanisms, and positional distributions among high school softball players. Descriptive epidemiology study. High schools in the United States. High school girls participating in fast-pitch softball. Data were collected from high schools participating in the National Athletic Treatment, Injury, and Outcomes Network Injury Surveillance Program during the 2013-2014 to 2018-2019 school years. Incidence rates (IRs) per 1000 athlete exposures (AEs) and incidence rate ratios (IRRs) were computed for event type (game versus practice) and seasonal segment (preseason/postseason versus regular season). A total of 283 injuries and 84\u2009442 AEs were reported among 43 high schools for an overall IR of 3.4 (95% CI = 3.0, 3.7) injuries per 1000 AEs, and 44% (n = 122) of injuries were non-time-loss. Incidence rates were higher during preseason compared with regular season (IRR: 1.3; 95% CI = 1.0, 1.6) and during competition compared with practice (IRR: 1.5; 95% CI = 1.2, 1.9). The most common body regions for injury were the head/face (n = 39; 14%), ankle (n = 37; 13%), and shoulder/clavicle (n = 33; 12%). Most injuries among high school softball players were non-time-loss injuries. Rates were higher in the preseason and during competitions. Future research is needed to identify and study prevention efforts focused on education to mitigate preseason injuries with programs that target position-specific injury presentation.",
+  "doi": "10.4085/1062-6050-0173.26",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129522/",
+  "matched": [
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-04T21:37:48Z"
+ },
+ {
+  "pmid": "43129938",
+  "title": "In vivo assessment of optimal fascicle length and force-fascicle length relationship of soleus and gastrocnemii muscles.",
+  "journal": "J Exp Biol",
+  "year": "2026",
+  "authors": [
+   "Mehley D",
+   "Smirnov Z",
+   "Mersmann F",
+   "Arampatzis A",
+   "et al."
+  ],
+  "abstract": "The force-fascicle length relationships and optimal fascicle lengths (L0) of the soleus (SOL), gastrocnemius medialis (GM), and gastrocnemius lateralis (GL) muscles are important properties. While the in vivo determination of the force-fascicle length curve and L0 of the monoarticular SOL is well-established, substantial challenges remain for the biarticular GM and GL muscles. The objective of the current study was to determine the L0 and force-fascicle length relationships of the SOL, GM and GL muscles in vivo. Fourteen participants performed maximal voluntary fixed-end plantarflexion contractions (MVC) at 120\u00b0 knee flexion and full knee extension. Ankle joint moment, fascicle length, and electromyographic (EMG) activity of SOL were measured simultaneously. Despite similar EMG activity, we found that the fascicle length of the monoarticular SOL muscle differed between the knee-flexed and knee-extended positions at the same dynamometer angle during the MVCs, which influenced the determination of L0 of GM and GL. Furthermore, our findings demonstrate that the L0 of the three synergistic muscles do not occur at the same ankle joint angle in the knee-extended position, contrary to assumptions in previous studies. This results in variable contributions of SOL, GM and GL to the triceps surae muscle force at different ankle joint angles. Finally, the differences in SOL fascicle length between the knee-flexed and knee-extended positions at a given ankle joint angle indicate the necessity of considering the actual SOL fascicle length to assess its contribution to plantarflexion MVCs in the knee-extended position. These findings can impact force-length-investigations, exoskeleton development and musculoskeletal models.",
+  "doi": "10.1242/jeb.252787",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129938/",
+  "matched": [
+   {
+    "id": "actuation-assistive",
+    "label": "Ankle actuation / assistive devices",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-04T21:37:48Z"
+ },
+ {
+  "pmid": "43135563",
+  "title": "Reporting Return-to-Sport Criteria After Anterior Cruciate Ligament Reconstruction Using StaRI: A Single-Site Retrospective Proof-of-Concept Study.",
+  "journal": "Cureus",
+  "year": "2026",
+  "authors": [
+   "Mentele P",
+   "Hoelscher SL",
+   "Chu J"
+  ],
+  "abstract": "Background More than half of athletes return to sport after anterior cruciate ligament (ACL) reconstruction without meeting return-to-sport (RTS) criteria, contributing to reinjury rates approaching 25%. While extensive literature recommends individual RTS assessment components, few studies document real-world implementation or provide systematic reporting frameworks for clinical protocols. Purpose The aim of this study was to demonstrate a systematic approach for reporting implemented RTS criteria using implementation reporting standards, providing healthcare systems a replicable framework for protocol review. Methods A retrospective observational study, utilizing the Standards for Reporting Implementation Studies (StaRI), analyzed de-identified electronic medical records from a single sport-specific rehabilitation clinic over a three-year period. Nineteen patient records met the following inclusion criteria: referral after ACL reconstruction, passing of comprehensive RTS criteria, and affiliation with a healthcare system sporting partner. The implemented protocol assessed anthropometric measures, movement screens, strength testing, gait analysis, jump performance, and psychological readiness. The prevalence of subsequent lower extremity injury at one-year follow-up was collected via practitioner phone contact. Results Patients achieved RTS clearance at 263 \u00b1 85 days (8.7 \u00b1 2.8 months) post-surgery. The mean age was 17.9 \u00b1 1.7 years, with 5 patients returning to collegiate athletics and 14 to high school athletics. At the one-year follow-up, subsequent injury prevalence was 10.5% (one contralateral ACL rupture, one ipsilateral meniscus injury). Discussion This proof-of-concept study demonstrates that comprehensive RTS criteria can be reported using StaRI, describing both the criteria and the clinical context in which they were delivered. While heterogeneity in RTS protocols will persist because of varying resources and populations, standardized reporting methodologies can provide healthcare systems with a replicable model for assessing protocol implementation and informing expansion decisions. Future prospective multi-site studies assessing RTS criteria using frameworks such as RE-AIM may elevate clinical practice and transform ACL rehabilitation toward feasible, evidence-informed care.",
+  "doi": "10.7759/cureus.119044",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43135563/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-04T21:37:48Z"
+ },
+ {
+  "pmid": "43129382",
+  "title": "Wearable sensors and artificial intelligence for proprioceptive assessment and rehabilitation after sports injuries: a narrative review.",
+  "journal": "Front Bioeng Biotechnol",
+  "year": "2026",
+  "authors": [
+   "Zhu X",
+   "Lou Z",
+   "Li G",
+   "Huang M",
+   "et al."
+  ],
+  "abstract": "Proprioceptive impairment is a common consequence of sports-related musculoskeletal injuries and is associated with altered neuromuscular control, impaired joint stability, delayed functional recovery, and an increased risk of reinjury. Conventional proprioceptive and sensorimotor assessments, including joint position sense testing, balance assessment, force-platform analysis, and isokinetic dynamometry, provide valuable clinical information, but they are often limited by laboratory dependence, intermittent measurement, cost, and reduced ecological validity. Wearable sensors, including inertial measurement units, pressure-sensing insoles, surface electromyography sensors, and sensor-integrated braces or smart textiles, provide portable quantitative measures of joint kinematics, postural control, gait, landing mechanics, and neuromuscular activation during functional tasks. This narrative review was informed by a structured, non-systematic literature search in PubMed, supplemented by targeted publisher searches and backward reference screening, updated through 31 August 2026, with an injury-focused PubMed update on 7 October 2026. English-language peer-reviewed studies and relevant reviews were prioritized, with direct evidence from sports-injury populations distinguished from indirect or transferable evidence from other populations. The review examines sensor modalities, their relationship to proprioceptive and broader sensorimotor outcomes, real-time biofeedback, home rehabilitation and remote monitoring, artificial intelligence-assisted analysis, and challenges in reliability, validity, and standardization. Current evidence supports technical feasibility and selected measurement and feedback applications, but many sensor-derived outcomes are influenced by pain, strength, fatigue, fear, attention, and compensatory strategies and should not be interpreted as direct measures of proprioceptive acuity. Evidence that wearable monitoring improves adherence, prevents reinjury, supports return-to-sport decisions, or enables clinically effective AI decision support remains limited. Clinical translation is further constrained by heterogeneous protocols, measurement error, limited external validation, small or selective datasets, privacy and usability concerns, and the absence of broadly accepted reference values. Future work should progress from analytical validation and reproducibility to prospective clinical validation, multicenter evaluation, and demonstration of athlete-relevant benefit.",
+  "doi": "10.3389/fbioe.2026.1972551",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43129382/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-04T21:37:48Z"
+ },
+ {
   "pmid": "43125690",
   "title": "Distal muscle co-contraction, proximal joint stiffness, and joint moments during jump landing-cutting with cognitive loading in chronic ankle instability.",
   "journal": "Gait Posture",
