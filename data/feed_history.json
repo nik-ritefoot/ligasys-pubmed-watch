@@ -1,5 +1,27 @@
 [
  {
+  "pmid": "43138764",
+  "title": "Effects of blood flow restriction combined with exercise on functional performance and muscle morphology in recreational runners with chronic ankle instability: A randomized controlled trial.",
+  "journal": "Phys Ther Sport",
+  "year": "2026",
+  "authors": [
+   "Yu J",
+   "Yim J"
+  ],
+  "abstract": "To investigate whether blood flow restriction (BFR) added to combined exercise improves functional performance and tibialis anterior muscle thickness in recreational runners with chronic ankle instability. Assessor-blinded, two-arm randomized controlled trial comparing combined exercise twice weekly for 4 weeks (8 supervised sessions), with or without BFR prescribed at 80% of each participant's palpation-estimated limb occlusion pressure. Physiotherapy clinic. Thirty-four recreational runners with chronic ankle instability were randomized; 33 were included in the complete-case analysis. Dynamic balance (primary outcome; Y-Balance Test), Side-Hop Test completion time, tibialis anterior muscle thickness (ultrasonography), and maximal absolute jump-reach height. Group\u202f\u00d7\u202ftime interactions favored BFR in Y-Balance Test composite scores (p\u202f=\u202f.015, \u03b7p2\u202f=\u202f0.177; between-group mean difference, 2.64 percentage points; 95% CI 0.55 to 4.74), Side-Hop Test completion time (p\u202f=\u202f.003, \u03b7p2\u202f=\u202f0.245), tibialis anterior thickness (p\u202f<\u202f.001, \u03b7p2\u202f=\u202f0.491), and maximal absolute jump-reach height (p\u202f<\u202f.001, \u03b7p2\u202f=\u202f0.682). Adding BFR to four weeks of combined exercise produced greater improvements in measured functional task outcomes and ultrasound-measured tibialis anterior thickness than exercise alone. The clinical significance and mechanisms of these short-term changes remain uncertain.",
+  "doi": "10.1016/j.ptsp.2026.102023",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43138764/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-05T21:28:11Z"
+ },
+ {
   "pmid": "43133539",
   "title": "Artificial intelligence and wearable technology in athlete load management and injury prediction: a systematic literature review.",
   "journal": "BMC Sports Sci Med Rehabil",

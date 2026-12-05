@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch (Research)</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom" rel="self"/>
-  <updated>2026-12-04T21:37:48Z</updated>
+  <updated>2026-12-05T21:28:11Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Effects of blood flow restriction combined with exercise on functional performance and muscle morphology in recreational runners with chronic ankle instability: A randomized controlled trial.</title>
+    <id>urn:pmid:43138764</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43138764/" rel="alternate"/>
+    <updated>2026-12-05T21:28:11Z</updated>
+    <published>2026-12-05T21:28:11Z</published>
+    <author><name>Yu J</name></author><author><name>Yim J</name></author>
+    <category term="ankle-instability-mechanism" label="Chronic ankle instability — mechanisms"/><category term="bucket:research"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Yu J, Yim J · Phys Ther Sport · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;To investigate whether blood flow restriction (BFR) added to combined exercise improves functional performance and tibialis anterior muscle thickness in recreational runners with chronic ankle instability. Assessor-blinded, two-arm randomized controlled trial comparing combined exercise twice weekly for 4 weeks (8 supervised sessions), with or without BFR prescribed at 80% of each participant&amp;#x27;s palpation-estimated limb occlusion pressure. Physiotherapy clinic. Thirty-four recreational runners with chronic ankle instability were randomized; 33 were included in the complete-case analysis. Dynamic balance (primary outcome; Y-Balance Test), Side-Hop Test completion time, tibialis anterior muscle thickness (ultrasonography), and maximal absolute jump-reach height. Group × time interactions favored BFR in Y-Balance Test composite scores (p = .015, ηp2 = 0.177; between-group mean difference, 2.64 percentage points; 95% CI 0.55 to 4.74), Side-Hop Test completion time (p = .003, ηp2 = 0.245), tibialis anterior thickness (p &amp;lt; .001, ηp2 = 0.491), and maximal absolute jump-reach height (p &amp;lt; .001, ηp2 = 0.682). Adding BFR to four weeks of combined exercise produced greater improvements in measured functional task outcomes and ultrasound-measured tibialis anterior thickness than exercise alone. The clinical significance and mechanisms of these short-term changes remain uncertain.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.1016/j.ptsp.2026.102023&quot;&gt;10.1016/j.ptsp.2026.102023&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43138764/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Bilateral postural deficits and contralateral cortical alterations in unilateral chronic ankle instability: a cross-sectional study.</title>
     <id>urn:pmid:43128740</id>
