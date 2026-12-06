@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch (Field Notes)</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-fieldnotes.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-fieldnotes.atom" rel="self"/>
-  <updated>2026-12-05T21:28:11Z</updated>
+  <updated>2026-12-06T21:28:38Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Injuries amongst elite floorball goalkeepers: a one-year monthly follow-up.</title>
+    <id>urn:pmid:43140565</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43140565/" rel="alternate"/>
+    <updated>2026-12-06T21:28:38Z</updated>
+    <published>2026-12-06T21:28:38Z</published>
+    <author><name>Tervo T</name></author><author><name>Tengman E</name></author>
+    <category term="return-to-play" label="Return-to-play &amp; reinjury risk"/><category term="bucket:fieldnotes"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Tervo T, Tengman E · Front Sports Act Living · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Floorball goalkeepers have unique movements and playing postures, and knowledge about goalkeepers&amp;#x27; specific injuries is limited. This longitudinal study aimed to describe injuries, their distribution over time, and impact on sports participation among floorball goalkeepers. Thirty-nine goalkeepers (20 male, 19 female; age: 25.8 ± 4.9 years) in the two highest floorball leagues in Sweden completed the baseline survey, and 22-29 responded to the monthly questionnaires over the 12-month period. Questions covered current injuries, injury mechanism (acute/overuse), anatomical location, and previous severe injuries. The Oslo Sports Trauma Research Center Overuse Injury Questionnaire (OSTRC-O2) assessed symptoms, severity, and impact on sports participation and performance. At baseline, 71.8% (28 of 39) of floorball goalkeepers reported at least one injury, of which 46% (13 of 28) were classified as substantial. No significant differences in the number of injuries were observed between sexes or between goalkeepers competing in different leagues. Lower extremity injuries accounted for the majority of cases (55%). Overuse injuries predominated, where knee and hip/groin problems were most frequent. Acute injuries mainly affected the upper extremities, especially hands and fingers. Longitudinally, injuries were most frequent in January, September, and November, and persistent symptoms from previous injuries were the most Common commonly reported problem. Floorball goalkeepers primarily sustain overuse injuries in the lower extremities and acute injuries involving the hands and fingers. Longitudinally, persistent symptoms and recurrent injuries are common, highlighting the importance of early injury management and adequate rehabilitation before return to play. Further research is needed to identify effective injury prevention programs for this group.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.3389/fspor.2026.1907384&quot;&gt;10.3389/fspor.2026.1907384&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43140565/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Artificial intelligence and wearable technology in athlete load management and injury prediction: a systematic literature review.</title>
     <id>urn:pmid:43133539</id>
