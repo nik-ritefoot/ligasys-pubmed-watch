@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T21:28:38+00:00",
+ "generated": "2026-12-08T03:09:16+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,31 +65,91 @@
   }
  ],
  "counts": {
-  "total": 83,
-  "new": 1,
+  "total": 80,
+  "new": 3,
   "research": 17,
-  "fieldnotes": 66
+  "fieldnotes": 63
  },
  "records": [
   {
-   "pmid": "43140565",
-   "title": "Injuries amongst elite floorball goalkeepers: a one-year monthly follow-up.",
-   "journal": "Front Sports Act Living",
+   "pmid": "43144794",
+   "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
+   "journal": "J Foot Ankle Surg",
    "year": "2026",
    "authors": [
-    "Tervo T",
-    "Tengman E"
+    "Hu T",
+    "Yan Z",
+    "Pan Y",
+    "Yang J",
+    "et al."
    ],
-   "abstract": "Floorball goalkeepers have unique movements and playing postures, and knowledge about goalkeepers' specific injuries is limited. This longitudinal study aimed to describe injuries, their distribution over time, and impact on sports participation among floorball goalkeepers. Thirty-nine goalkeepers (20 male, 19 female; age: 25.8\u2009\u00b1\u20094.9 years) in the two highest floorball leagues in Sweden completed the baseline survey, and 22-29 responded to the monthly questionnaires over the 12-month period. Questions covered current injuries, injury mechanism (acute/overuse), anatomical location, and previous severe injuries. The Oslo Sports Trauma Research Center Overuse Injury Questionnaire (OSTRC-O2) assessed symptoms, severity, and impact on sports participation and performance. At baseline, 71.8% (28 of 39) of floorball goalkeepers reported at least one injury, of which 46% (13 of 28) were classified as substantial. No significant differences in the number of injuries were observed between sexes or between goalkeepers competing in different leagues. Lower extremity injuries accounted for the majority of cases (55%). Overuse injuries predominated, where knee and hip/groin problems were most frequent. Acute injuries mainly affected the upper extremities, especially hands and fingers. Longitudinally, injuries were most frequent in January, September, and November, and persistent symptoms from previous injuries were the most Common commonly reported problem. Floorball goalkeepers primarily sustain overuse injuries in the lower extremities and acute injuries involving the hands and fingers. Longitudinally, persistent symptoms and recurrent injuries are common, highlighting the importance of early injury management and adequate rehabilitation before return to play. Further research is needed to identify effective injury prevention programs for this group.",
-   "doi": "10.3389/fspor.2026.1907384",
+   "abstract": "The optimal treatment for Haglund syndrome has not yet been established. This systematic review and meta-analysis aimed to provide evidence on whether endoscopic surgery is an alternative treatment for Haglund syndrome. Systematic review and meta-analysis of comparative studies. We conducted a meta-analysis of multiple databases (PubMed, Cochrane Library, and Embase) until May 1, 2025, for eligible comparative studies. Quality assessment was performed using the Methodological Index for Non-Randomized Studies (MINORS). The statistical analysis was performed using RevMan\u00ae software (version 5.4; Cochrane Collaboration, London, UK). Nine studies involving 455 participants who underwent 469 surgical procedures were included in this systematic review. Seven studies were included in the quantitative meta-analysis. No statistically significant differences were observed between the endoscopic and open groups in AOFAS ankle-hindfoot scores, EFAS Daily Life scores at 3 months, or VAS scores. The endoscopic group had significantly higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and fewer postoperative complications. The pooled calcaneal X/Y ratio was also significantly higher in the endoscopic group, but this finding was considered exploratory because of concerns about potential skewness in the reported data. Endoscopic surgery for Haglund syndrome was associated with higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and significantly fewer postoperative complications than open surgery. Level 3.",
+   "doi": "10.1053/j.jfas.2026.12.002",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43140565/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144794/",
    "matched": [
     {
      "id": "return-to-play",
      "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43147474",
+   "title": "Injury Patterns Across Competition Levels in Women's Artistic Gymnastics: A Systematic Review Comparing Club and Collegiate Gymnasts.",
+   "journal": "Curr Rev Musculoskelet Med",
+   "year": "2026",
+   "authors": [
+    "Lee JG",
+    "Touhey DC",
+    "Knapik DM"
+   ],
+   "abstract": "Women's artistic gymnastics is associated with a high injury burden, yet differences in injury patterns between club and collegiate athletes remain incompletely characterized. This systematic review compares injury rates, mechanisms, anatomic distribution, and diagnoses between club and collegiate female artistic gymnasts in the United States. Thirty studies were included. Aggregate injury rates were 2.63 injuries per 1,000 athletic exposures (AE) among club gymnasts and 1.07 injuries per 1,000 AE among collegiate gymnasts, although rates varied substantially across studies. Competition-related injury rates were greater than practice-related rates in both cohorts. Club gymnasts possessed a greater proportion of overuse injuries and injuries involving the ankle, knee, and wrist, as well as a higher proportion of fractures. Collegiate gymnasts sustained relatively more back/trunk, lower leg, and head/face injuries, including concussions. Interpretation of these findings is limited by heterogeneity in study design, injury definitions, and exposure reporting. Club and collegiate female artistic gymnasts exhibit distinct injury profiles that likely reflect differences in developmental stage and training demands. These findings support the need for further investigations evaluating tailored injury prevention strategies and underscore the need for standardized injury surveillance and reporting across gymnastics populations.",
+   "doi": "10.1007/s12178-026-10067-2",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147474/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43145879",
+   "title": "Mechanical and Neural Control Approaches for Lower-Limb Exoskeletons With Experimental Evaluation of the Muscle Cuff Regenerative Peripheral Nerve Interface.",
+   "journal": "Muscle Nerve",
+   "year": "2026",
+   "authors": [
+    "Kuperus H",
+    "Tian Y",
+    "Gillespie L",
+    "Lee CH",
+    "et al."
+   ],
+   "abstract": "Peripheral nerve interfaces such as targeted muscle reinnervation (TMR), regenerative peripheral nerve interfaces (RPNIs), and the muscle cuff regenerative peripheral nerve interface (MC-RPNI) provide new methods for accessing motor intent signals for assistive devices. However, exoskeleton performance depends not only on the availability of a control signal, but on how that signal is incorporated within a broader control strategy and mechanical architecture. Lower-limb exoskeleton control has demonstrated success across both mechanics-based and neural paradigms. In this work, we review these mechanics-based and neural control strategies to provide context for evaluating emerging peripheral nerve interfaces. We then evaluate the feasibility of MC-RPNI signals as a control signal source for exoskeleton actuation in an awake, volitional rodent model using a backdrivable rodent exoskeleton. Triggered actuation based on MC-RPNI electromyography was directly compared with extensor digitorum longus electromyography and ankle velocity. MC-RPNI signals initiated swing-phase actuation with successful trigger rates comparable to muscle- and velocity-based triggering. These findings situate MC-RPNI-based control within the established mechanics-based and neural control landscape and support continued investigation of peripheral nerve interfaces for assistive lower-limb systems.",
+   "doi": "10.1002/mus.70473",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145879/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
      "bucket": "fieldnotes"
     }
    ],
@@ -597,34 +657,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42991355",
-   "title": "Comparison of Soccer-Related Injuries at US Emergency Departments Between High School-Aged and College-Aged Athletes: A 10-Year NEISS Analysis, 2015-2024.",
-   "journal": "Orthop J Sports Med",
-   "year": "2026",
-   "authors": [
-    "Efron G",
-    "Tyler JR",
-    "Gamadia M",
-    "Atzmon R",
-    "et al."
-   ],
-   "abstract": "Soccer is widely played in the United States (US), yet contemporary national data comparing soccer-related emergency department (ED) injuries between high school-aged and college-aged athletes remain limited. To provide a comparative assessment of soccer-related injuries among high school-aged and college-aged athletes and to characterize the burden of these injuries on US EDs. Descriptive epidemiological study. The National Electronic Injury Surveillance System was queried for soccer-related injuries among patients aged 14 to 23 years from 2015 to 2024. Patients aged 14 to 18 years were categorized as high school-aged and those aged 19 to 23 years as college-aged. Weighted national estimates were calculated using National Electronic Injury Surveillance System (NEISS) sampling weights. Participation denominators were derived from National Federation of State High School Associations boys' and girls' soccer participation for the high school-aged group and National Collegiate Athletic Association men's and women's soccer participation across Divisions I, II, and III for the college-aged group. Incidence rates were expressed per 100 participants, and incidence rate ratios (IRRs) with 95% CIs were calculated. A total of 29,144 NEISS cases corresponded to a weighted national estimate of 877,548 soccer-related injuries treated in US EDs. High school-aged athletes accounted for 687,302 injuries, whereas college-aged athletes accounted for 190,246. The incidence rate was 8.19 per 100 participants among high school-aged athletes and 34.73 among college-aged athletes (IRR, 4.24; 95% CI, 4.22-4.26), indicating an approximately 4-fold higher per-participant rate among college-aged athletes. Per-participant rates were higher in the college-aged group in every study year and across all body region, diagnosis, and disposition categories. The ankle (157,321 injuries; 17.9%), knee (137,030; 15.6%), head (127,695; 14.6%), and wrist (52,940; 6%) were the most frequently injured body regions; strains and sprains were the most common diagnosis (262,189; 29.9%). Most injuries were treated and discharged (96.8%), whereas transfers or admissions were uncommon (1.9%). College-aged athletes had over a 4-fold higher rate of soccer-related ED injury than high school-aged athletes, despite high school-aged athletes accounting for most total ED visits. These findings highlight important differences between absolute ED burden and participation-indexed injury rates. They may help inform injury-prevention priorities, ED counseling, and postinjury follow-up strategies across scholastic and collegiate soccer populations.",
-   "doi": "10.1177/23259671261481596",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42991355/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43032678",
    "title": "Detecting sleep deprivation from running biomechanics using machine learning classification: a comparison between wearable and laboratory motion capture.",
    "journal": "Front Bioeng Biotechnol",
@@ -645,33 +677,6 @@
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42991180",
-   "title": "Diagnostic Musculoskeletal Ultrasound in the Evaluation of the Extensor Digitorum Longus.",
-   "journal": "Int J Sports Phys Ther",
-   "year": "2026",
-   "authors": [
-    "Manske RC",
-    "Wolfe C",
-    "Page P",
-    "Voight M"
-   ],
-   "abstract": "The extensor digitorum longus muscle and tendons are among the longer muscle-tendon units in the lower leg and foot. This feather-like, unipennate muscle is part of the anterior ankle group, attaching proximally along the lateral side of the lateral condyle of the tibia and the upper three-quarters of the fibula's inner surface. Near the ankle, the tendon narrows as it passes beneath the extensor retinacula and divides into four smaller tendons that connect to the toes. Since it crosses the ankle joint and attaches to the second through fifth toes, it facilitates dorsiflexion of the foot and extension of the toe joints. An accurate diagnosis of extensor digitorum longus tendonitis or rupture is crucial for appropriate treatment planning and optimal patient outcomes. Diagnostic musculoskeletal ultrasound (MSKUS) has become a widely used imaging modality for assessing many ankle and foot pathologies. It offers a portable, real-time, and cost-effective alternative that is gaining traction in rehabilitation and sports medicine settings. MSKUS has emerged as a valuable, non-invasive imaging modality for evaluating ankle and foot injuries. This manuscript reviews the utility of MSKUS in evaluating the quality, size, sonographic techniques, and clinical implications for rehabilitation professionals who need to visualize the extensor digitorum longus. By integrating MSKUS into clinical practice, providers can improve diagnostic accuracy, increase diagnostic confidence, monitor healing progression, and guide rehabilitation strategies to optimize outcomes for patients with ankle and foot injuries.",
-   "doi": "10.26603/001c.172997",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42991180/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
      "bucket": "fieldnotes"
     }
    ],
@@ -983,32 +988,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42992636",
-   "title": "Estrogen Receptor Expression Changes After Puberty in the Porcine Anterior Cruciate Ligament.",
-   "journal": "J Orthop Res",
-   "year": "2026",
-   "authors": [
-    "Thompson JD",
-    "Easson ME",
-    "Fisher MB"
-   ],
-   "abstract": "Anterior cruciate ligament (ACL) injuries disproportionately affect female adolescent athletes, with hormonal influences implicated in this sex disparity. However, the relationship between pubertal hormonal changes and ACL gene and protein expression remains poorly understood. This study characterized hormone receptor expression and transcriptional profiles in the anteromedial (AM) and posterolateral (PL) bundles of female porcine ACLs before and after puberty. ACL bundles were collected from pre-pubescent (8\u2009weeks) and post-pubescent (>\u20098\u2009months) female Yorkshire cross-breed pigs (n\u2009=\u20096/group) and analyzed using gene expression profiling, western blotting, and immunofluorescence. Pre-pubescent ACLs exhibited greater expression of primary matrix genes (COL1A1, COL1A2, ELN, TNMD), suggesting active matrix synthesis, while post-pubescent ACLs showed elevated secondary matrix genes (COL3A1, LUM, COMP), indicating a homeostatic state. Notably, estrogen receptor alpha (ER\u03b1) gene and protein expression were significantly greater in post-pubescent ACLs, particularly in AM bundles, whereas G protein-coupled estrogen receptor (GPR30) expression was elevated pre-puberty. Both receptors were distributed homogeneously throughout the tissue. Histologically, post-pubescent ACLs demonstrated decreased cellularity and thicker fascicles compared to pre-pubescent tissues. These findings indicate that ACL sensitivity to estrogen varies across development, with increased ER\u03b1 expression post-puberty potentially rendering the ligament more responsive to circulating estrogen. This work provides foundational evidence for age-dependent hormonal responsiveness in the ACL and motivates further investigation into how sex hormones influence ACL injury risk in adolescent females.",
-   "doi": "10.1002/jor.70301",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42992636/",
-   "matched": [
-    {
-     "id": "sex-hormones-connective-tissue",
-     "label": "Sex hormones & connective tissue (orthopedic / athletic)",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43034445",
    "title": "Evaluating effects of a new hip-knee-ankle-foot orthosis on gait parameters in healthy individuals.",
    "journal": "J Rehabil Assist Technol Eng",
@@ -1257,27 +1236,24 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42991122",
-   "title": "Long-term physical health needs of UK military veterans: evaluation of the Op RESTORE health navigation service.",
-   "journal": "BMJ Public Health",
+   "pmid": "43140565",
+   "title": "Injuries amongst elite floorball goalkeepers: a one-year monthly follow-up.",
+   "journal": "Front Sports Act Living",
    "year": "2026",
    "authors": [
-    "Sanchez-Thompson NL",
-    "Bhaskaran A",
-    "Brocklehurst N",
-    "Nimer A",
-    "et al."
+    "Tervo T",
+    "Tengman E"
    ],
-   "abstract": "The long-term physical health needs of UK veterans have not been well characterised. Veterans often present with physical health issues attributable to their time in service. Prior to 2016, no dedicated National Health Service (NHS) pathway existed to address these needs. Op RESTORE was established in 2016 to provide coordinated, specialist-led care for veterans with service-attributable physical health conditions. This study describes 10 years of service delivery. A retrospective cross-sectional observational analysis of prospectively collected registry data was performed (2016-2025). Data were analysed using descriptive statistics and statistical comparisons performed against national datasets and between internal subcohorts. A total of 1794 referrals were recorded. Most patients were male Army veterans and presented a median of 15 years after military discharge. Most pathology was non-operational and only 11% of 487 veterans with a documented injury setting had injuries related to combat. Musculoskeletal pathology predominated (79% of 1081 with a confirmed pathway), particularly lower-limb (56%) and spinal injuries (31%). Obesity was highly prevalent (55% of 174 recorded body mass indexes), exceeding national age-matched rates. Mental health comorbidity was common (69%). 64% required navigation to a new clinical pathway. EQ-5D-5L scores improved significantly between referral and discharge from Op RESTORE (p<0.001). Veterans accessing Op RESTORE predominantly present with delayed, chronic musculoskeletal and pain-related morbidity rather than acute combat-related injury. The long interval between military discharge and Op RESTORE presentation highlights a poorly documented and insufficiently monitored progression of service-related pathology over time. This represents missed opportunities for early identification, prevention and intervention. The high burden of multimorbidity and frequent need for specialist triage indicate gaps in standard NHS referral pathways for veterans. Coordinated healthcare navigation addresses unmet need and, in uncontrolled analysis, was associated with improved quality of life. Improved characterisation and longitudinal monitoring of veteran physical health could inform targeted, preventive and integrated service models.",
-   "doi": "10.1136/bmjph-2026-005180",
+   "abstract": "Floorball goalkeepers have unique movements and playing postures, and knowledge about goalkeepers' specific injuries is limited. This longitudinal study aimed to describe injuries, their distribution over time, and impact on sports participation among floorball goalkeepers. Thirty-nine goalkeepers (20 male, 19 female; age: 25.8\u2009\u00b1\u20094.9 years) in the two highest floorball leagues in Sweden completed the baseline survey, and 22-29 responded to the monthly questionnaires over the 12-month period. Questions covered current injuries, injury mechanism (acute/overuse), anatomical location, and previous severe injuries. The Oslo Sports Trauma Research Center Overuse Injury Questionnaire (OSTRC-O2) assessed symptoms, severity, and impact on sports participation and performance. At baseline, 71.8% (28 of 39) of floorball goalkeepers reported at least one injury, of which 46% (13 of 28) were classified as substantial. No significant differences in the number of injuries were observed between sexes or between goalkeepers competing in different leagues. Lower extremity injuries accounted for the majority of cases (55%). Overuse injuries predominated, where knee and hip/groin problems were most frequent. Acute injuries mainly affected the upper extremities, especially hands and fingers. Longitudinally, injuries were most frequent in January, September, and November, and persistent symptoms from previous injuries were the most Common commonly reported problem. Floorball goalkeepers primarily sustain overuse injuries in the lower extremities and acute injuries involving the hands and fingers. Longitudinally, persistent symptoms and recurrent injuries are common, highlighting the importance of early injury management and adequate rehabilitation before return to play. Further research is needed to identify effective injury prevention programs for this group.",
+   "doi": "10.3389/fspor.2026.1907384",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42991122/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43140565/",
    "matched": [
     {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
      "bucket": "fieldnotes"
     }
    ],
@@ -1581,33 +1557,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42994214",
-   "title": "Outcomes of open and endoscopic excision of a symptomatic os trigonum in athletes: a systematic review with exploratory analysis of prognostic factors.",
-   "journal": "Foot (Edinb)",
-   "year": "2026",
-   "authors": [
-    "Dey K",
-    "Sangha BKS",
-    "Norrish A"
-   ],
-   "abstract": "A symptomatic os trigonum causes posterior ankle impingement in athletes and is excised when conservative treatment fails. Previous syntheses have pooled mean outcomes across mixed populations, and poor outcomes have not been defined consistently. Six databases were searched for open or endoscopic os trigonum excision in athletes, following PRISMA 2020 and SWiM. Techniques were compared within comparative studies, with supplementary pooling. A composite poor-outcome profile and eight candidate factors were examined at study-arm level. Thirteen studies (17 arms, 440 participants) were included. Failure to return to prior level was uncommon (9 of 438; 0-6.2% by arm). In the randomised trial, return to prior sport level was 4.4 weeks faster after endoscopic excision (95% confidence interval [CI] 2.7-6.1); pooling two further non-randomised studies with imputed SDs gave 4.9 weeks (95% CI 3.3-6.6). Trial complications occurred in 1 of 26 endoscopic and 6 of 26 open patients (odds ratio 7.50, 95% CI 0.83-67.49); the two-study pooled odds ratio was 5.59 (95% CI 1.10-28.35) from 10 events. Both nerve injuries described as permanent followed open surgery. The composite depended on arm size and threshold choice, and five of eight candidate factors could not be tested. Poor outcomes are uncommon after either approach. Low-certainty evidence suggests faster return to sport after endoscopic excision; complication evidence is of very low certainty, though no nerve injury described as permanent followed endoscopic excision. A consensus definition of return to sport is needed.",
-   "doi": "10.1016/j.foot.2026.102314",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42994214/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43043623",
    "title": "Patient-Reported Outcomes Plateau at 1 Year Compared With 2 Years After Open Proximal Hamstring Repair.",
    "journal": "Arthroscopy",
@@ -1736,34 +1685,6 @@
     {
      "id": "burden-cost",
      "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42992615",
-   "title": "Post-Treatment Follow-up, Rehabilitation, and Return to Sport: Proceedings of the International Consensus Meetings on Cartilage Repair of the Ankle.",
-   "journal": "Foot Ankle Spec",
-   "year": "2026",
-   "authors": [
-    "Rubin J",
-    "Tham A",
-    "Butler JJ",
-    "Gauthier P",
-    "et al."
-   ],
-   "abstract": "BackgroundPostoperative follow-up, rehabilitation, and return to sport (RTS) are key components of recovery following surgical management of osteochondral lesions of the talus (OLT). However, substantial variability exists in postoperative protocols, with limited high-quality evidence guiding clinical practicesMethodsInternational experts convened during the International Congress on Cartilage Repair of the Ankle (ICCRA) in Pittsburgh, USA (2017), with subsequent ratification of recommendations in New York, USA (2025). The original consensus statements were developed using a modified Delphi process involving electronic surveys, structured questionnaires, and expert discussion. Consensus strength was defined as consensus (51%-74%), strong consensus (75%-99%), or unanimous (100%). The recommendations addressed postoperative follow-up, rehabilitation, and RTS following OLT management.ResultsA total of 16 consensus statements were developed and subsequently ratified, comprising 7 statements addressing post-treatment follow-up and 9 addressing rehabilitation and RTS. All statements achieved strong consensus, with agreement ranging from 75% to 98%. Follow-up recommendations emphasized standardized clinical assessment and patient-reported outcomes, with extended monitoring in select patients. Rehabilitation recommendations supported early controlled motion and progressive weightbearing, with individualized progression according to procedure and clinical performance. Return to sport recommendations emphasized functional recovery and individualized decision-making. Ten statements (63%) were classified exclusively as Grade E, highlighting the limited evidence supporting several recommendations.ConclusionThe ICCRA consensus statements establish a structured framework for postoperative follow-up, rehabilitation, and RTS following surgical management of OLT. Despite strong expert agreement, several recommendations remain supported by limited evidence, underlining the need for prospective studies to establish validated, procedure-specific rehabilitation protocols and objective RTS criteria.Level of Evidence:V, expert consensus.",
-   "doi": "10.1177/19386400261504161",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42992615/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
      "bucket": "fieldnotes"
     }
    ],

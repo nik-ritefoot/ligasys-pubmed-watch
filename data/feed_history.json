@@ -1,5 +1,78 @@
 [
  {
+  "pmid": "43144794",
+  "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
+  "journal": "J Foot Ankle Surg",
+  "year": "2026",
+  "authors": [
+   "Hu T",
+   "Yan Z",
+   "Pan Y",
+   "Yang J",
+   "et al."
+  ],
+  "abstract": "The optimal treatment for Haglund syndrome has not yet been established. This systematic review and meta-analysis aimed to provide evidence on whether endoscopic surgery is an alternative treatment for Haglund syndrome. Systematic review and meta-analysis of comparative studies. We conducted a meta-analysis of multiple databases (PubMed, Cochrane Library, and Embase) until May 1, 2025, for eligible comparative studies. Quality assessment was performed using the Methodological Index for Non-Randomized Studies (MINORS). The statistical analysis was performed using RevMan\u00ae software (version 5.4; Cochrane Collaboration, London, UK). Nine studies involving 455 participants who underwent 469 surgical procedures were included in this systematic review. Seven studies were included in the quantitative meta-analysis. No statistically significant differences were observed between the endoscopic and open groups in AOFAS ankle-hindfoot scores, EFAS Daily Life scores at 3 months, or VAS scores. The endoscopic group had significantly higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and fewer postoperative complications. The pooled calcaneal X/Y ratio was also significantly higher in the endoscopic group, but this finding was considered exploratory because of concerns about potential skewness in the reported data. Endoscopic surgery for Haglund syndrome was associated with higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and significantly fewer postoperative complications than open surgery. Level 3.",
+  "doi": "10.1053/j.jfas.2026.12.002",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43144794/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-08T03:09:16Z"
+ },
+ {
+  "pmid": "43147474",
+  "title": "Injury Patterns Across Competition Levels in Women's Artistic Gymnastics: A Systematic Review Comparing Club and Collegiate Gymnasts.",
+  "journal": "Curr Rev Musculoskelet Med",
+  "year": "2026",
+  "authors": [
+   "Lee JG",
+   "Touhey DC",
+   "Knapik DM"
+  ],
+  "abstract": "Women's artistic gymnastics is associated with a high injury burden, yet differences in injury patterns between club and collegiate athletes remain incompletely characterized. This systematic review compares injury rates, mechanisms, anatomic distribution, and diagnoses between club and collegiate female artistic gymnasts in the United States. Thirty studies were included. Aggregate injury rates were 2.63 injuries per 1,000 athletic exposures (AE) among club gymnasts and 1.07 injuries per 1,000 AE among collegiate gymnasts, although rates varied substantially across studies. Competition-related injury rates were greater than practice-related rates in both cohorts. Club gymnasts possessed a greater proportion of overuse injuries and injuries involving the ankle, knee, and wrist, as well as a higher proportion of fractures. Collegiate gymnasts sustained relatively more back/trunk, lower leg, and head/face injuries, including concussions. Interpretation of these findings is limited by heterogeneity in study design, injury definitions, and exposure reporting. Club and collegiate female artistic gymnasts exhibit distinct injury profiles that likely reflect differences in developmental stage and training demands. These findings support the need for further investigations evaluating tailored injury prevention strategies and underscore the need for standardized injury surveillance and reporting across gymnastics populations.",
+  "doi": "10.1007/s12178-026-10067-2",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43147474/",
+  "matched": [
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-08T03:09:16Z"
+ },
+ {
+  "pmid": "43145879",
+  "title": "Mechanical and Neural Control Approaches for Lower-Limb Exoskeletons With Experimental Evaluation of the Muscle Cuff Regenerative Peripheral Nerve Interface.",
+  "journal": "Muscle Nerve",
+  "year": "2026",
+  "authors": [
+   "Kuperus H",
+   "Tian Y",
+   "Gillespie L",
+   "Lee CH",
+   "et al."
+  ],
+  "abstract": "Peripheral nerve interfaces such as targeted muscle reinnervation (TMR), regenerative peripheral nerve interfaces (RPNIs), and the muscle cuff regenerative peripheral nerve interface (MC-RPNI) provide new methods for accessing motor intent signals for assistive devices. However, exoskeleton performance depends not only on the availability of a control signal, but on how that signal is incorporated within a broader control strategy and mechanical architecture. Lower-limb exoskeleton control has demonstrated success across both mechanics-based and neural paradigms. In this work, we review these mechanics-based and neural control strategies to provide context for evaluating emerging peripheral nerve interfaces. We then evaluate the feasibility of MC-RPNI signals as a control signal source for exoskeleton actuation in an awake, volitional rodent model using a backdrivable rodent exoskeleton. Triggered actuation based on MC-RPNI electromyography was directly compared with extensor digitorum longus electromyography and ankle velocity. MC-RPNI signals initiated swing-phase actuation with successful trigger rates comparable to muscle- and velocity-based triggering. These findings situate MC-RPNI-based control within the established mechanics-based and neural control landscape and support continued investigation of peripheral nerve interfaces for assistive lower-limb systems.",
+  "doi": "10.1002/mus.70473",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43145879/",
+  "matched": [
+   {
+    "id": "actuation-assistive",
+    "label": "Ankle actuation / assistive devices",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-08T03:09:16Z"
+ },
+ {
   "pmid": "43140565",
   "title": "Injuries amongst elite floorball goalkeepers: a one-year monthly follow-up.",
   "journal": "Front Sports Act Living",
