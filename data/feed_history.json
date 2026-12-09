@@ -1,5 +1,55 @@
 [
  {
+  "pmid": "43148442",
+  "title": "Investigation of the influence of lace-up ankle braces on in vivo kinematics of the medial longitudinal arch.",
+  "journal": "Gait Posture",
+  "year": "2026",
+  "authors": [
+   "Luo Y",
+   "Li F",
+   "Yang J",
+   "Hua L",
+   "et al."
+  ],
+  "abstract": "This study aimed to investigate the effects of lace-up ankle braces on the in vivo kinematics of the medial longitudinal arch (MLA) during landing using a high-speed dual fluoroscopic imaging system (DFIS) and magnetic resonance imaging (MRI). Fourteen healthy male participants were recruited. MRI-based three-dimensional (3D) models of the first metatarsal, navicular, and calcaneus were constructed. DFIS was used to capture fluoroscopic images of participants performing single-leg landings from a 40-cm platform, both with and without ankle braces. The 2D-to-3D registration technique was used to obtain normalized MLA angles and six-degree-of-freedom (6DOF) kinematics. Paired t-tests or Wilcoxon signed-rank tests with Benjamini-Hochberg false discovery rate correction and cluster-based permutation tests were used for scalar and time-series comparisons, respectively. Compared with the unbraced condition, ankle bracing increased the minimum normalized MLA angle (UB: 94.45\u202f\u00b1\u202f2.41%, BR: 96.66\u202f\u00b1\u202f2.98%; p\u202f=\u202f0.003, q\u202f=\u202f0.004) and reduced MLA angular range of motion (UB: 13.07 \u00b1 2.90 percentage points, BR: 9.62 \u00b1 1.66 percentage points; p\u202f=\u202f0.002, q\u202f=\u202f0.004). Significant differences in MLA and first-metatarsal-calcaneus kinematics were observed during early landing (cluster-corrected p\u202f<\u202f0.05), whereas peak 6DOF kinematic differences did not remain significant after FDR correction. The times to reach both vertical ground reaction force peaks were shortened (q\u202f=\u202f0.023 and 0.039), without significant changes in peak magnitudes. Lace-up ankle bracing reduced MLA angular range of motion and altered early foot kinematics during landing. It also shortened the time to both vertical ground reaction force peaks without changing their magnitudes.",
+  "doi": "10.1016/j.gaitpost.2026.110719",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148442/",
+  "matched": [
+   {
+    "id": "bracing-orthosis-efficacy",
+    "label": "Bracing / orthosis efficacy & performance cost",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-09T00:18:06Z"
+ },
+ {
+  "pmid": "43148430",
+  "title": "Shoe traction performance in restaurant environments: Identifying generalizable testing conditions.",
+  "journal": "Appl Ergon",
+  "year": "2026",
+  "authors": [
+   "Beschorner KE",
+   "Lombardo S",
+   "Kaboly M",
+   "Smith R",
+   "et al."
+  ],
+  "abstract": "Slip and fall injuries are a persistent burden in food service, where workers encounter oily, soapy, and other types of contaminants across varied floor surfaces. Shoe traction performance varies even among shoes labeled as slip resistant. A key challenge is identifying test conditions that effectively and efficiently characterize shoe traction while remaining relevant to food service environments. The purpose of this research is to identify relevant and specific test conditions for assessing footwear traction performance. We surveyed 203 food service workers to identify common flooring, contaminants, and footwear. Informed by the survey results, coefficient of friction was measured for 51 shoes across four common floors and five common contaminants. Principal component analysis revealed that two components explained 81% of traction variance. Two conditions (oil on quarry tile and tomato sauce on polished porcelain) correlated with these two components and served as surrogates that generalized well to 14 of 16 floor-contaminant conditions. These findings enable future research towards a scalable footwear traction database that supports informed decision-making by workers, employers, and brands.",
+  "doi": "10.1016/j.apergo.2026.104927",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43148430/",
+  "matched": [
+   {
+    "id": "footwear-interface",
+    "label": "Footwear / shoe-surface interface & traction",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-09T00:18:06Z"
+ },
+ {
   "pmid": "43144794",
   "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
   "journal": "J Foot Ankle Surg",

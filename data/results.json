@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:09:16+00:00",
+ "generated": "2026-12-09T00:18:05+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,96 +65,67 @@
   }
  ],
  "counts": {
-  "total": 80,
-  "new": 3,
-  "research": 17,
+  "total": 82,
+  "new": 2,
+  "research": 19,
   "fieldnotes": 63
  },
  "records": [
   {
-   "pmid": "43144794",
-   "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
-   "journal": "J Foot Ankle Surg",
+   "pmid": "43148442",
+   "title": "Investigation of the influence of lace-up ankle braces on in vivo kinematics of the medial longitudinal arch.",
+   "journal": "Gait Posture",
    "year": "2026",
    "authors": [
-    "Hu T",
-    "Yan Z",
-    "Pan Y",
+    "Luo Y",
+    "Li F",
     "Yang J",
+    "Hua L",
     "et al."
    ],
-   "abstract": "The optimal treatment for Haglund syndrome has not yet been established. This systematic review and meta-analysis aimed to provide evidence on whether endoscopic surgery is an alternative treatment for Haglund syndrome. Systematic review and meta-analysis of comparative studies. We conducted a meta-analysis of multiple databases (PubMed, Cochrane Library, and Embase) until May 1, 2025, for eligible comparative studies. Quality assessment was performed using the Methodological Index for Non-Randomized Studies (MINORS). The statistical analysis was performed using RevMan\u00ae software (version 5.4; Cochrane Collaboration, London, UK). Nine studies involving 455 participants who underwent 469 surgical procedures were included in this systematic review. Seven studies were included in the quantitative meta-analysis. No statistically significant differences were observed between the endoscopic and open groups in AOFAS ankle-hindfoot scores, EFAS Daily Life scores at 3 months, or VAS scores. The endoscopic group had significantly higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and fewer postoperative complications. The pooled calcaneal X/Y ratio was also significantly higher in the endoscopic group, but this finding was considered exploratory because of concerns about potential skewness in the reported data. Endoscopic surgery for Haglund syndrome was associated with higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and significantly fewer postoperative complications than open surgery. Level 3.",
-   "doi": "10.1053/j.jfas.2026.12.002",
+   "abstract": "This study aimed to investigate the effects of lace-up ankle braces on the in vivo kinematics of the medial longitudinal arch (MLA) during landing using a high-speed dual fluoroscopic imaging system (DFIS) and magnetic resonance imaging (MRI). Fourteen healthy male participants were recruited. MRI-based three-dimensional (3D) models of the first metatarsal, navicular, and calcaneus were constructed. DFIS was used to capture fluoroscopic images of participants performing single-leg landings from a 40-cm platform, both with and without ankle braces. The 2D-to-3D registration technique was used to obtain normalized MLA angles and six-degree-of-freedom (6DOF) kinematics. Paired t-tests or Wilcoxon signed-rank tests with Benjamini-Hochberg false discovery rate correction and cluster-based permutation tests were used for scalar and time-series comparisons, respectively. Compared with the unbraced condition, ankle bracing increased the minimum normalized MLA angle (UB: 94.45\u202f\u00b1\u202f2.41%, BR: 96.66\u202f\u00b1\u202f2.98%; p\u202f=\u202f0.003, q\u202f=\u202f0.004) and reduced MLA angular range of motion (UB: 13.07 \u00b1 2.90 percentage points, BR: 9.62 \u00b1 1.66 percentage points; p\u202f=\u202f0.002, q\u202f=\u202f0.004). Significant differences in MLA and first-metatarsal-calcaneus kinematics were observed during early landing (cluster-corrected p\u202f<\u202f0.05), whereas peak 6DOF kinematic differences did not remain significant after FDR correction. The times to reach both vertical ground reaction force peaks were shortened (q\u202f=\u202f0.023 and 0.039), without significant changes in peak magnitudes. Lace-up ankle bracing reduced MLA angular range of motion and altered early foot kinematics during landing. It also shortened the time to both vertical ground reaction force peaks without changing their magnitudes.",
+   "doi": "10.1016/j.gaitpost.2026.110719",
    "pubtypes": [
-    "Journal Article",
-    "Review"
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43144794/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148442/",
    "matched": [
     {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
     }
    ],
    "is_new": true,
-   "bucket": "fieldnotes"
+   "bucket": "research"
   },
   {
-   "pmid": "43147474",
-   "title": "Injury Patterns Across Competition Levels in Women's Artistic Gymnastics: A Systematic Review Comparing Club and Collegiate Gymnasts.",
-   "journal": "Curr Rev Musculoskelet Med",
+   "pmid": "43148430",
+   "title": "Shoe traction performance in restaurant environments: Identifying generalizable testing conditions.",
+   "journal": "Appl Ergon",
    "year": "2026",
    "authors": [
-    "Lee JG",
-    "Touhey DC",
-    "Knapik DM"
-   ],
-   "abstract": "Women's artistic gymnastics is associated with a high injury burden, yet differences in injury patterns between club and collegiate athletes remain incompletely characterized. This systematic review compares injury rates, mechanisms, anatomic distribution, and diagnoses between club and collegiate female artistic gymnasts in the United States. Thirty studies were included. Aggregate injury rates were 2.63 injuries per 1,000 athletic exposures (AE) among club gymnasts and 1.07 injuries per 1,000 AE among collegiate gymnasts, although rates varied substantially across studies. Competition-related injury rates were greater than practice-related rates in both cohorts. Club gymnasts possessed a greater proportion of overuse injuries and injuries involving the ankle, knee, and wrist, as well as a higher proportion of fractures. Collegiate gymnasts sustained relatively more back/trunk, lower leg, and head/face injuries, including concussions. Interpretation of these findings is limited by heterogeneity in study design, injury definitions, and exposure reporting. Club and collegiate female artistic gymnasts exhibit distinct injury profiles that likely reflect differences in developmental stage and training demands. These findings support the need for further investigations evaluating tailored injury prevention strategies and underscore the need for standardized injury surveillance and reporting across gymnastics populations.",
-   "doi": "10.1007/s12178-026-10067-2",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43147474/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43145879",
-   "title": "Mechanical and Neural Control Approaches for Lower-Limb Exoskeletons With Experimental Evaluation of the Muscle Cuff Regenerative Peripheral Nerve Interface.",
-   "journal": "Muscle Nerve",
-   "year": "2026",
-   "authors": [
-    "Kuperus H",
-    "Tian Y",
-    "Gillespie L",
-    "Lee CH",
+    "Beschorner KE",
+    "Lombardo S",
+    "Kaboly M",
+    "Smith R",
     "et al."
    ],
-   "abstract": "Peripheral nerve interfaces such as targeted muscle reinnervation (TMR), regenerative peripheral nerve interfaces (RPNIs), and the muscle cuff regenerative peripheral nerve interface (MC-RPNI) provide new methods for accessing motor intent signals for assistive devices. However, exoskeleton performance depends not only on the availability of a control signal, but on how that signal is incorporated within a broader control strategy and mechanical architecture. Lower-limb exoskeleton control has demonstrated success across both mechanics-based and neural paradigms. In this work, we review these mechanics-based and neural control strategies to provide context for evaluating emerging peripheral nerve interfaces. We then evaluate the feasibility of MC-RPNI signals as a control signal source for exoskeleton actuation in an awake, volitional rodent model using a backdrivable rodent exoskeleton. Triggered actuation based on MC-RPNI electromyography was directly compared with extensor digitorum longus electromyography and ankle velocity. MC-RPNI signals initiated swing-phase actuation with successful trigger rates comparable to muscle- and velocity-based triggering. These findings situate MC-RPNI-based control within the established mechanics-based and neural control landscape and support continued investigation of peripheral nerve interfaces for assistive lower-limb systems.",
-   "doi": "10.1002/mus.70473",
+   "abstract": "Slip and fall injuries are a persistent burden in food service, where workers encounter oily, soapy, and other types of contaminants across varied floor surfaces. Shoe traction performance varies even among shoes labeled as slip resistant. A key challenge is identifying test conditions that effectively and efficiently characterize shoe traction while remaining relevant to food service environments. The purpose of this research is to identify relevant and specific test conditions for assessing footwear traction performance. We surveyed 203 food service workers to identify common flooring, contaminants, and footwear. Informed by the survey results, coefficient of friction was measured for 51 shoes across four common floors and five common contaminants. Principal component analysis revealed that two components explained 81% of traction variance. Two conditions (oil on quarry tile and tomato sauce on polished porcelain) correlated with these two components and served as surrogates that generalized well to 14 of 16 floor-contaminant conditions. These findings enable future research towards a scalable footwear traction database that supports informed decision-making by workers, employers, and brands.",
+   "doi": "10.1016/j.apergo.2026.104927",
    "pubtypes": [
-    "Journal Article",
-    "Review"
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43145879/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148430/",
    "matched": [
     {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
+     "id": "footwear-interface",
+     "label": "Footwear / shoe-surface interface & traction",
+     "bucket": "research"
     }
    ],
    "is_new": true,
-   "bucket": "fieldnotes"
+   "bucket": "research"
   },
   {
    "pmid": "43067340",
@@ -650,6 +621,35 @@
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43144794",
+   "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
+   "journal": "J Foot Ankle Surg",
+   "year": "2026",
+   "authors": [
+    "Hu T",
+    "Yan Z",
+    "Pan Y",
+    "Yang J",
+    "et al."
+   ],
+   "abstract": "The optimal treatment for Haglund syndrome has not yet been established. This systematic review and meta-analysis aimed to provide evidence on whether endoscopic surgery is an alternative treatment for Haglund syndrome. Systematic review and meta-analysis of comparative studies. We conducted a meta-analysis of multiple databases (PubMed, Cochrane Library, and Embase) until May 1, 2025, for eligible comparative studies. Quality assessment was performed using the Methodological Index for Non-Randomized Studies (MINORS). The statistical analysis was performed using RevMan\u00ae software (version 5.4; Cochrane Collaboration, London, UK). Nine studies involving 455 participants who underwent 469 surgical procedures were included in this systematic review. Seven studies were included in the quantitative meta-analysis. No statistically significant differences were observed between the endoscopic and open groups in AOFAS ankle-hindfoot scores, EFAS Daily Life scores at 3 months, or VAS scores. The endoscopic group had significantly higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and fewer postoperative complications. The pooled calcaneal X/Y ratio was also significantly higher in the endoscopic group, but this finding was considered exploratory because of concerns about potential skewness in the reported data. Endoscopic surgery for Haglund syndrome was associated with higher EFAS Daily Life scores at 6 months, higher EFAS Sports Activities scores at 3 and 6 months, and significantly fewer postoperative complications than open surgery. Level 3.",
+   "doi": "10.1053/j.jfas.2026.12.002",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43144794/",
+   "matched": [
+    {
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
      "bucket": "fieldnotes"
     }
    ],
@@ -1261,6 +1261,33 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43147474",
+   "title": "Injury Patterns Across Competition Levels in Women's Artistic Gymnastics: A Systematic Review Comparing Club and Collegiate Gymnasts.",
+   "journal": "Curr Rev Musculoskelet Med",
+   "year": "2026",
+   "authors": [
+    "Lee JG",
+    "Touhey DC",
+    "Knapik DM"
+   ],
+   "abstract": "Women's artistic gymnastics is associated with a high injury burden, yet differences in injury patterns between club and collegiate athletes remain incompletely characterized. This systematic review compares injury rates, mechanisms, anatomic distribution, and diagnoses between club and collegiate female artistic gymnasts in the United States. Thirty studies were included. Aggregate injury rates were 2.63 injuries per 1,000 athletic exposures (AE) among club gymnasts and 1.07 injuries per 1,000 AE among collegiate gymnasts, although rates varied substantially across studies. Competition-related injury rates were greater than practice-related rates in both cohorts. Club gymnasts possessed a greater proportion of overuse injuries and injuries involving the ankle, knee, and wrist, as well as a higher proportion of fractures. Collegiate gymnasts sustained relatively more back/trunk, lower leg, and head/face injuries, including concussions. Interpretation of these findings is limited by heterogeneity in study design, injury definitions, and exposure reporting. Club and collegiate female artistic gymnasts exhibit distinct injury profiles that likely reflect differences in developmental stage and training demands. These findings support the need for further investigations evaluating tailored injury prevention strategies and underscore the need for standardized injury surveillance and reporting across gymnastics populations.",
+   "doi": "10.1007/s12178-026-10067-2",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43147474/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43025303",
    "title": "Lower extremity joint biomechanics from a single crossover drop task demonstrate superior predictive potential for secondary ACL injuries than drop vertical jump or single leg landing tasks.",
    "journal": "Gait Posture",
@@ -1306,6 +1333,35 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43112774/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43145879",
+   "title": "Mechanical and Neural Control Approaches for Lower-Limb Exoskeletons With Experimental Evaluation of the Muscle Cuff Regenerative Peripheral Nerve Interface.",
+   "journal": "Muscle Nerve",
+   "year": "2026",
+   "authors": [
+    "Kuperus H",
+    "Tian Y",
+    "Gillespie L",
+    "Lee CH",
+    "et al."
+   ],
+   "abstract": "Peripheral nerve interfaces such as targeted muscle reinnervation (TMR), regenerative peripheral nerve interfaces (RPNIs), and the muscle cuff regenerative peripheral nerve interface (MC-RPNI) provide new methods for accessing motor intent signals for assistive devices. However, exoskeleton performance depends not only on the availability of a control signal, but on how that signal is incorporated within a broader control strategy and mechanical architecture. Lower-limb exoskeleton control has demonstrated success across both mechanics-based and neural paradigms. In this work, we review these mechanics-based and neural control strategies to provide context for evaluating emerging peripheral nerve interfaces. We then evaluate the feasibility of MC-RPNI signals as a control signal source for exoskeleton actuation in an awake, volitional rodent model using a backdrivable rodent exoskeleton. Triggered actuation based on MC-RPNI electromyography was directly compared with extensor digitorum longus electromyography and ankle velocity. MC-RPNI signals initiated swing-phase actuation with successful trigger rates comparable to muscle- and velocity-based triggering. These findings situate MC-RPNI-based control within the established mechanics-based and neural control landscape and support continued investigation of peripheral nerve interfaces for assistive lower-limb systems.",
+   "doi": "10.1002/mus.70473",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43145879/",
    "matched": [
     {
      "id": "actuation-assistive",
