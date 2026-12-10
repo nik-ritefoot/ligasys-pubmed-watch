@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:18:05+00:00",
+ "generated": "2026-12-10T04:31:51+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,67 +65,91 @@
   }
  ],
  "counts": {
-  "total": 82,
-  "new": 2,
-  "research": 19,
+  "total": 81,
+  "new": 3,
+  "research": 18,
   "fieldnotes": 63
  },
  "records": [
   {
-   "pmid": "43148442",
-   "title": "Investigation of the influence of lace-up ankle braces on in vivo kinematics of the medial longitudinal arch.",
-   "journal": "Gait Posture",
+   "pmid": "43158451",
+   "title": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data.",
+   "journal": "Sports Biomech",
    "year": "2026",
    "authors": [
-    "Luo Y",
-    "Li F",
-    "Yang J",
-    "Hua L",
-    "et al."
+    "Andrew JD",
+    "Bargary N",
+    "Caulfield B",
+    "Simpkin AJ"
    ],
-   "abstract": "This study aimed to investigate the effects of lace-up ankle braces on the in vivo kinematics of the medial longitudinal arch (MLA) during landing using a high-speed dual fluoroscopic imaging system (DFIS) and magnetic resonance imaging (MRI). Fourteen healthy male participants were recruited. MRI-based three-dimensional (3D) models of the first metatarsal, navicular, and calcaneus were constructed. DFIS was used to capture fluoroscopic images of participants performing single-leg landings from a 40-cm platform, both with and without ankle braces. The 2D-to-3D registration technique was used to obtain normalized MLA angles and six-degree-of-freedom (6DOF) kinematics. Paired t-tests or Wilcoxon signed-rank tests with Benjamini-Hochberg false discovery rate correction and cluster-based permutation tests were used for scalar and time-series comparisons, respectively. Compared with the unbraced condition, ankle bracing increased the minimum normalized MLA angle (UB: 94.45\u202f\u00b1\u202f2.41%, BR: 96.66\u202f\u00b1\u202f2.98%; p\u202f=\u202f0.003, q\u202f=\u202f0.004) and reduced MLA angular range of motion (UB: 13.07 \u00b1 2.90 percentage points, BR: 9.62 \u00b1 1.66 percentage points; p\u202f=\u202f0.002, q\u202f=\u202f0.004). Significant differences in MLA and first-metatarsal-calcaneus kinematics were observed during early landing (cluster-corrected p\u202f<\u202f0.05), whereas peak 6DOF kinematic differences did not remain significant after FDR correction. The times to reach both vertical ground reaction force peaks were shortened (q\u202f=\u202f0.023 and 0.039), without significant changes in peak magnitudes. Lace-up ankle bracing reduced MLA angular range of motion and altered early foot kinematics during landing. It also shortened the time to both vertical ground reaction force peaks without changing their magnitudes.",
-   "doi": "10.1016/j.gaitpost.2026.110719",
+   "abstract": "Fatigue alters running kinematics, affecting athletes' performance and increasing injury risk. While objective fatigue detection is conducted in laboratory settings, this approach is costly and cannot provide real-time feedback. Wearable sensors offer an alternative, capturing running kinematics and enabling real-time analysis and feedback. Therefore, we aimed to develop machine learning (ML) models capable of differentiating fatigued from non-fatigued strides using wearable sensor data. We propose Multilevel Functional Principal Component Analysis as a feature generating approach for human biomechanics Inertial Measurement Unit (IMU) sensor data. We analysed IMU sensor data from 19 participants, who ran while non-fatigued and when fatigued. Each participant's data consisted of hundreds of longitudinal functional strides. We developed three machine learning models using the generated features as predictors to identify fatigued strides: Logistic Regression, Random Forest, and Artificial Neural Network (ANN). The Logistic Regression model performed better, but similarly to ANN, achieving accuracy, sensitivity, specificity and Area Under the Receiver Operating Characteristic curve of 95%, 94%, 95% and 99%, respectively. Among the signals analysed, the Y-direction acceleration emerged as a strong indicator of fatigue. These results show the potential of wearable sensors to inform athletes about fatigue-related biomechanical changes, thereby improving training efficiency and reducing injury risk.",
+   "doi": "10.1080/14763141.2026.2766970",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43148442/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158451/",
    "matched": [
     {
-     "id": "bracing-orthosis-efficacy",
-     "label": "Bracing / orthosis efficacy & performance cost",
-     "bucket": "research"
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
     }
    ],
    "is_new": true,
-   "bucket": "research"
+   "bucket": "fieldnotes"
   },
   {
-   "pmid": "43148430",
-   "title": "Shoe traction performance in restaurant environments: Identifying generalizable testing conditions.",
-   "journal": "Appl Ergon",
+   "pmid": "43153886",
+   "title": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
+   "journal": "J Biomech",
    "year": "2026",
    "authors": [
-    "Beschorner KE",
-    "Lombardo S",
-    "Kaboly M",
-    "Smith R",
+    "Rose MJ",
+    "Flanagan W",
+    "Peterson BT",
+    "Krockenberger N",
     "et al."
    ],
-   "abstract": "Slip and fall injuries are a persistent burden in food service, where workers encounter oily, soapy, and other types of contaminants across varied floor surfaces. Shoe traction performance varies even among shoes labeled as slip resistant. A key challenge is identifying test conditions that effectively and efficiently characterize shoe traction while remaining relevant to food service environments. The purpose of this research is to identify relevant and specific test conditions for assessing footwear traction performance. We surveyed 203 food service workers to identify common flooring, contaminants, and footwear. Informed by the survey results, coefficient of friction was measured for 51 shoes across four common floors and five common contaminants. Principal component analysis revealed that two components explained 81% of traction variance. Two conditions (oil on quarry tile and tomato sauce on polished porcelain) correlated with these two components and served as surrogates that generalized well to 14 of 16 floor-contaminant conditions. These findings enable future research towards a scalable footwear traction database that supports informed decision-making by workers, employers, and brands.",
-   "doi": "10.1016/j.apergo.2026.104927",
+   "abstract": "Ankle movement is important for normative walking. Although the ankle only moves through approximately 30\u2218 during level-ground walking, a larger range of motion (RoM) is typically observed during ramp and stair walking. In this study, we used a low-profile passive exoskeleton to restrict ankle RoM and evaluated the impact of these restrictions on ramp and stair ascent and descent in ten young adults with no ankle pathology. This work extends our previous study of level-ground walking to these new gait tasks. We found that participants contacted the hard stops more for these tasks than during level ground walking, reaching nearly 60% contact duration during stair descent in the \u00b110\u2218 condition. Restricted RoM produced task-dependent changes in lower-limb biomechanics, including reduced positive ankle work during ramp ascent and descent, increased knee flexion asymmetry and positive knee work during ramp ascent at \u00b110\u2218, and increased hip flexion work during ramp ascent under simulated fusion. Secondary analyses also showed increased affected-side peak hip adduction and unaffected-side peak hip abduction during stair walking. The +15\u2218/-10\u2218 (+dorsiflexion/-plantarflexion) condition produced lower mean hard-stop contact duration than the equally sized +10\u2218/-15\u2218 condition across all four tasks, although no significant kinematic or kinetic differences were detected between these conditions. Based on these findings, dorsiflexion bias may be favorable across a variety of gait tasks, and +15\u2218/-10\u2218 appears to be a promising option for clinical cases in which ankle RoM needs to be compromised in favor of other benefits.",
+   "doi": "10.1016/j.jbiomech.2026.113712",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43148430/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153886/",
    "matched": [
     {
-     "id": "footwear-interface",
-     "label": "Footwear / shoe-surface interface & traction",
-     "bucket": "research"
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
     }
    ],
    "is_new": true,
-   "bucket": "research"
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43158645",
+   "title": "Training-load changes are more strongly associated with running-related injury burden than common prevention practices among recreational runners: a cross-sectional study.",
+   "journal": "Res Sports Med",
+   "year": "2026",
+   "authors": [
+    "Saputra A",
+    "Chaikumarn M"
+   ],
+   "abstract": "Running-related injuries (RRIs) are common among recreational runners, but whether recommended prevention strategies reduce injury burden is unclear. This cross-sectional survey included 450 Thai recreational runners aged 18-40\u2009years who reported a running-related injury (RRI) in the previous six months. Current overuse-injury burden at the hip, knee, and ankle was measured with the Thai-validated Oslo Sports Trauma Research Centre Overuse Injury Questionnaire (OSTRC-OT). Substantial current burden by the Thai-validated\u2009\u2265\u200920 threshold was reported for the knee (94.7%), ankle (93.1%), and hip (55.6%). In exploratory adjusted linear models, self-reported training-load change explained substantially more variance in OSTRC-OT scores than prevention-strategy use (unique \u0394R2\u2009=\u20090.153-0.438 vs 0.002-0.008), and no individual prevention strategy was associated with scores. Associations of individual load dimensions varied in magnitude and direction across regions. These cross-sectional, self-reported associations in a selected sample do not indicate causation.",
+   "doi": "10.1080/15438627.2026.2776428",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158645/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43067340",
@@ -316,34 +340,6 @@
    ],
    "is_new": false,
    "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42997622",
-   "title": "Ankle Foot Orthosis Intervention Improves the Ground Reaction Forces During Walking in Patients with Peripheral Artery Disease (Randomized Clinical Trial).",
-   "journal": "Actuators",
-   "year": "2026",
-   "authors": [
-    "Salamifar Z",
-    "Fallahtafti F",
-    "Samson K",
-    "Pipinos II",
-    "et al."
-   ],
-   "abstract": "This study investigated the impact of walking with ankle-foot-orthoses (AFOs) and without AFOs (non-AFO) on ground reaction forces (GRFs) in patients with peripheral artery disease (PAD). Additionally, this study examined the effect of AFO intervention vs. no AFO intervention on GRFs while walking with and without AFOs. Fifty patients with PAD were randomly assigned to either a three-month intervention (AFO) or a control (standard-of-care) group. After three months, subjects crossed over to the alternate group and were evaluated after three additional months. GRF data (anterior-posterior, medial-lateral, and vertical) were collected during walking with and without AFOs at baseline, three, and six months. Peak discrete GRF points, braking and propulsion impulses were compared across conditions, groups, and time points using linear mixed models. The peak brake and propulsion GRF were significantly reduced while walking with AFOs versus non-AFO (p < 0.01). Compared to non-AFO, walking with AFOs significantly reduced lateral GRF magnitude (p = 0.03) and significantly increased medial GRF (p = 0.02). The first and second maximum (p < 0.01) vertical GRF were significantly increased with AFOs versus non-AFOs. Walking with AFOs helped patients with PAD achieve greater peak propulsion and vertical GRFs compared to non-AFO, with GRF values trending toward those previously reported in healthy individuals.",
-   "doi": "10.3390/act15040187",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42997622/",
-   "matched": [
-    {
-     "id": "bracing-orthosis-efficacy",
-     "label": "Bracing / orthosis efficacy & performance cost",
-     "bucket": "research"
-    }
-   ],
-   "is_new": false,
-   "bucket": "research"
   },
   {
    "pmid": "43047978",
@@ -1288,6 +1284,34 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43148442",
+   "title": "Investigation of the influence of lace-up ankle braces on in vivo kinematics of the medial longitudinal arch.",
+   "journal": "Gait Posture",
+   "year": "2026",
+   "authors": [
+    "Luo Y",
+    "Li F",
+    "Yang J",
+    "Hua L",
+    "et al."
+   ],
+   "abstract": "This study aimed to investigate the effects of lace-up ankle braces on the in vivo kinematics of the medial longitudinal arch (MLA) during landing using a high-speed dual fluoroscopic imaging system (DFIS) and magnetic resonance imaging (MRI). Fourteen healthy male participants were recruited. MRI-based three-dimensional (3D) models of the first metatarsal, navicular, and calcaneus were constructed. DFIS was used to capture fluoroscopic images of participants performing single-leg landings from a 40-cm platform, both with and without ankle braces. The 2D-to-3D registration technique was used to obtain normalized MLA angles and six-degree-of-freedom (6DOF) kinematics. Paired t-tests or Wilcoxon signed-rank tests with Benjamini-Hochberg false discovery rate correction and cluster-based permutation tests were used for scalar and time-series comparisons, respectively. Compared with the unbraced condition, ankle bracing increased the minimum normalized MLA angle (UB: 94.45\u202f\u00b1\u202f2.41%, BR: 96.66\u202f\u00b1\u202f2.98%; p\u202f=\u202f0.003, q\u202f=\u202f0.004) and reduced MLA angular range of motion (UB: 13.07 \u00b1 2.90 percentage points, BR: 9.62 \u00b1 1.66 percentage points; p\u202f=\u202f0.002, q\u202f=\u202f0.004). Significant differences in MLA and first-metatarsal-calcaneus kinematics were observed during early landing (cluster-corrected p\u202f<\u202f0.05), whereas peak 6DOF kinematic differences did not remain significant after FDR correction. The times to reach both vertical ground reaction force peaks were shortened (q\u202f=\u202f0.023 and 0.039), without significant changes in peak magnitudes. Lace-up ankle bracing reduced MLA angular range of motion and altered early foot kinematics during landing. It also shortened the time to both vertical ground reaction force peaks without changing their magnitudes.",
+   "doi": "10.1016/j.gaitpost.2026.110719",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148442/",
+   "matched": [
+    {
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
    "pmid": "43025303",
    "title": "Lower extremity joint biomechanics from a single crossover drop task demonstrate superior predictive potential for secondary ACL injuries than drop vertical jump or single leg landing tasks.",
    "journal": "Gait Posture",
@@ -1721,33 +1745,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42996983",
-   "title": "Positioning and Traction Application Technique in Patient with Below Knee Amputation Using the Patients Own Prosthesis for Intertrochanteric Femur Fracture Fixation Surgery: A Case Report with Review of Literature.",
-   "journal": "J Orthop Case Rep",
-   "year": "2026",
-   "authors": [
-    "Ranjankar MC",
-    "Pawar A",
-    "Thorat P"
-   ],
-   "abstract": "Surgical fixation of an intertrochanteric femur fracture in a patient with a below-knee amputation (BKA) is a challenging scenario for the orthopedic surgeon. Applying traction to reduce the fracture and maintaining it until definitive fixation is done with an implant is difficult, because the shortened limb cannot be secured to the foot attachment of a standard fracture table. Reported techniques are either invasive, requiring pins or wires, or need additional equipment. We describe a non-invasive alternative and discuss the various techniques available to address this problem. A 69-year-old woman with a right BKA presented with right hip pain and inability to bear weight following a fall at home. Before injury, she was independently ambulatory using a prosthesis. The stump was healthy and well healed. Radiographs revealed an intertrochanteric femur fracture with varus angulation. Closed reduction and internal fixation using a proximal femoral nail was planned. The prosthesis was secured to the stump using its velcro straps, additional bandages, and adhesive tapes and attached to the fracture table in the routine manner. Gradual traction was applied with internal rotation of the foot, and reduction was confirmed fluoroscopically. Fixation was performed using an 11 \u00d7 240 mm PFN with a 135\u00b0 neck-shaft angle. Post-operative radiographs showed satisfactory alignment and stable fixation. She mobilized non-weight-bearing with a walker on post-operative day 1 and resumed full weight-bearing using the prosthesis at one month. Six-month follow-up demonstrated satisfactory radiological and functional outcomes. Using the patient's own BK prosthesis for positioning, traction, and rotational control effectively achieved and maintained the lower limb traction required during surgery. It allowed satisfactory reduction and stable fixation while avoiding invasive procedures or soft-tissue complications, and is simple, available, and cost-effective because it relies on a device the patient already uses. It adds a non-invasive option to the reduction methods available for hip fractures in amputees.",
-   "doi": "10.13107/jocr.2026.v16.i11.8424",
-   "pubtypes": [
-    "Case Reports",
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42996983/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43091529",
    "title": "Prevalence and Functional Burden of Musculoskeletal Problems in Elite National Team Athletes: A Cross-Sectional Study.",
    "journal": "Medicina (Kaunas)",
@@ -2001,32 +1998,32 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "42998122",
-   "title": "Sex-Equitable Machine Learning Prediction of Ankle Reinjury in Individuals with Chronic Ankle Instability: A 2-Year Prospective Cohort Study with Fairness Audit.",
-   "journal": "Sports Med Open",
+   "pmid": "43148430",
+   "title": "Shoe traction performance in restaurant environments: Identifying generalizable testing conditions.",
+   "journal": "Appl Ergon",
    "year": "2026",
    "authors": [
-    "Hwang UJ",
-    "Son SJ",
-    "Fu SN",
-    "Wong AYL",
+    "Beschorner KE",
+    "Lombardo S",
+    "Kaboly M",
+    "Smith R",
     "et al."
    ],
-   "abstract": "Patients with chronic ankle instability (CAI) face a 2-year reinjury rate approaching 50%, but individualized prediction models that quantify which baseline impairments predict subsequent reinjury within an established CAI cohort remain scarce, and existing prediction models for ankle injury have not assessed sex-related fairness. The aim was to develop and internally validate sex-equitable machine learning (ML) models predicting 2-year ankle reinjury in individuals with CAI, identify the most influential baseline prognostic markers, and audit sex-stratified model performance. One hundred physically active individuals (50 male, 50 female) with CAI (mean age 21.8 \u00b1 2.3\u00a0years) were recruited from a university population between February 2017 and February 2018 and prospectively followed for 2\u00a0years; 96 (49 male, 47 female) with at least one follow-up response were retained for analysis (41 reinjury events, 43% reinjury rate). Fourteen baseline predictors spanning demographic, anthropometric, injury-history, patient-reported, biomechanical, postural-control, and functional-performance domains were collected. Six algorithms were trained with nested cross-validation: an unpenalized logistic regression baseline and five ML algorithms (Elastic Net, support vector machine, random forest, XGBoost, LightGBM). Predictive contribution of each feature was quantified using Shapley additive explanations and partial-dependence plots. A pre-specified fairness audit compared single global and sex-specific Youden thresholds derived out-of-fold using the equalized-odds gap and disproportionate-impact ratio. All algorithms achieved area under the curve (AUC) values above 0.70; Elastic Net was selected as the primary model (AUC = 0.807, 95% CI 0.714-0.893; calibration slope = 1.015). Sex, arch height index, previous sprains, dorsiflexion range of motion, and Biodex Overall Stability Index consistently emerged as the most influential prognostic markers. Within-sex discrimination was comparable between males and females, but a single global threshold produced an equalized-odds gap of 0.384 that was reduced by 57% (to 0.164) through sex-specific thresholding without retraining the model. ML models with a fairness-audited threshold strategy predicted 2-year ankle reinjury in individuals with CAI, reducing the equalized-odds gap by 57%, though the disproportionate-impact ratio (0.683) remained below the 0.80 benchmark. External validation is required before clinical deployment.",
-   "doi": "10.1186/s40798-026-01137-3",
+   "abstract": "Slip and fall injuries are a persistent burden in food service, where workers encounter oily, soapy, and other types of contaminants across varied floor surfaces. Shoe traction performance varies even among shoes labeled as slip resistant. A key challenge is identifying test conditions that effectively and efficiently characterize shoe traction while remaining relevant to food service environments. The purpose of this research is to identify relevant and specific test conditions for assessing footwear traction performance. We surveyed 203 food service workers to identify common flooring, contaminants, and footwear. Informed by the survey results, coefficient of friction was measured for 51 shoes across four common floors and five common contaminants. Principal component analysis revealed that two components explained 81% of traction variance. Two conditions (oil on quarry tile and tomato sauce on polished porcelain) correlated with these two components and served as surrogates that generalized well to 14 of 16 floor-contaminant conditions. These findings enable future research towards a scalable footwear traction database that supports informed decision-making by workers, employers, and brands.",
+   "doi": "10.1016/j.apergo.2026.104927",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42998122/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43148430/",
    "matched": [
     {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
+     "id": "footwear-interface",
+     "label": "Footwear / shoe-surface interface & traction",
+     "bucket": "research"
     }
    ],
    "is_new": false,
-   "bucket": "fieldnotes"
+   "bucket": "research"
   },
   {
    "pmid": "43055306",
@@ -2102,34 +2099,6 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43075119/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "42995283",
-   "title": "The impact of arthroscopic repair of the tibionavicular bundle of the deltoid ligament on ankle fractures.",
-   "journal": "Arch Orthop Trauma Surg",
-   "year": "2026",
-   "authors": [
-    "K\u00fcr\u00fcm H",
-    "Akcan A",
-    "\u00c7ak\u0131r M",
-    "\u0130pekten F"
-   ],
-   "abstract": "Notwithstanding well-established ligament repair with ankle arthroscopy and a thorough understanding of deltoid ligament anatomy, evidence supporting early arthroscopic repair of the deltoid ligament (EAR-DL) remains limited. The purpose of this study was to compare EAR-DL with conservative treatment following ankle fracture. This retrospective study evaluated 45 patients with deltoid ligament tears among 1165 ankle fractures. Patients were grouped based on the EAR-DL decision or conservative treatment. The EAR-DL decision is based on evidence gathered from clinical, radiological, and surgical findings. Patients with imaging-confirmed deltoid ligament injury and \u2265\u200912 months of follow-up were included; those with major concomitant injuries were excluded. Clinical and radiological outcomes, including instability, functional scores, return to sport, and medial clear space (MCS), were compared. The concomitant injury count (CIC) was developed to measure injury complexity; yet this exploratory score has not yet been validated or assessed for reliability. Final outcomes were evaluated using analysis of covariance (ANCOVA), controlling for baseline values. MCS\u2009\u2264\u20094\u00a0mm was considered normal, and ankle stability was assessed using anteromedial drawer and valgus stress tests. C3 was the most common fracture pattern in 14 patients (31.1%), followed by B3 in 9 patients (20.0%). The most common CIC level was 3, observed in 28 patients (62.2%). No recurrent instability occurred following EAR-DL, compared with 4 (15.4%) cases in the conservative group (p\u2009=\u20090.126). The return to sports was observed at an average of 33.04\u2009\u00b1\u20093.18 weeks in the conservative group and at 29.32\u2009\u00b1\u20091.60 weeks in the EAR-DL group (p\u2009<\u20090.001). In this retrospective cohort study, no statistically significant difference was found between the groups in recurrent instability. EAR-DL was associated with a smaller MCS and exploratory, unadjusted clinical outcomes compared with conservative management. Prospective, adequately powered studies are required to determine whether EAR-DL provides clinically meaningful benefits. Level III, retrospective cohort study.",
-   "doi": "10.1007/s00402-026-06564-1",
-   "pubtypes": [
-    "Journal Article",
-    "Comparative Study"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/42995283/",
    "matched": [
     {
      "id": "return-to-play",

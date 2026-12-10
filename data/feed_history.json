@@ -1,5 +1,76 @@
 [
  {
+  "pmid": "43158451",
+  "title": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data.",
+  "journal": "Sports Biomech",
+  "year": "2026",
+  "authors": [
+   "Andrew JD",
+   "Bargary N",
+   "Caulfield B",
+   "Simpkin AJ"
+  ],
+  "abstract": "Fatigue alters running kinematics, affecting athletes' performance and increasing injury risk. While objective fatigue detection is conducted in laboratory settings, this approach is costly and cannot provide real-time feedback. Wearable sensors offer an alternative, capturing running kinematics and enabling real-time analysis and feedback. Therefore, we aimed to develop machine learning (ML) models capable of differentiating fatigued from non-fatigued strides using wearable sensor data. We propose Multilevel Functional Principal Component Analysis as a feature generating approach for human biomechanics Inertial Measurement Unit (IMU) sensor data. We analysed IMU sensor data from 19 participants, who ran while non-fatigued and when fatigued. Each participant's data consisted of hundreds of longitudinal functional strides. We developed three machine learning models using the generated features as predictors to identify fatigued strides: Logistic Regression, Random Forest, and Artificial Neural Network (ANN). The Logistic Regression model performed better, but similarly to ANN, achieving accuracy, sensitivity, specificity and Area Under the Receiver Operating Characteristic curve of 95%, 94%, 95% and 99%, respectively. Among the signals analysed, the Y-direction acceleration emerged as a strong indicator of fatigue. These results show the potential of wearable sensors to inform athletes about fatigue-related biomechanical changes, thereby improving training efficiency and reducing injury risk.",
+  "doi": "10.1080/14763141.2026.2766970",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43158451/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-10T04:31:51Z"
+ },
+ {
+  "pmid": "43153886",
+  "title": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
+  "journal": "J Biomech",
+  "year": "2026",
+  "authors": [
+   "Rose MJ",
+   "Flanagan W",
+   "Peterson BT",
+   "Krockenberger N",
+   "et al."
+  ],
+  "abstract": "Ankle movement is important for normative walking. Although the ankle only moves through approximately 30\u2218 during level-ground walking, a larger range of motion (RoM) is typically observed during ramp and stair walking. In this study, we used a low-profile passive exoskeleton to restrict ankle RoM and evaluated the impact of these restrictions on ramp and stair ascent and descent in ten young adults with no ankle pathology. This work extends our previous study of level-ground walking to these new gait tasks. We found that participants contacted the hard stops more for these tasks than during level ground walking, reaching nearly 60% contact duration during stair descent in the \u00b110\u2218 condition. Restricted RoM produced task-dependent changes in lower-limb biomechanics, including reduced positive ankle work during ramp ascent and descent, increased knee flexion asymmetry and positive knee work during ramp ascent at \u00b110\u2218, and increased hip flexion work during ramp ascent under simulated fusion. Secondary analyses also showed increased affected-side peak hip adduction and unaffected-side peak hip abduction during stair walking. The +15\u2218/-10\u2218 (+dorsiflexion/-plantarflexion) condition produced lower mean hard-stop contact duration than the equally sized +10\u2218/-15\u2218 condition across all four tasks, although no significant kinematic or kinetic differences were detected between these conditions. Based on these findings, dorsiflexion bias may be favorable across a variety of gait tasks, and +15\u2218/-10\u2218 appears to be a promising option for clinical cases in which ankle RoM needs to be compromised in favor of other benefits.",
+  "doi": "10.1016/j.jbiomech.2026.113712",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43153886/",
+  "matched": [
+   {
+    "id": "actuation-assistive",
+    "label": "Ankle actuation / assistive devices",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-10T04:31:51Z"
+ },
+ {
+  "pmid": "43158645",
+  "title": "Training-load changes are more strongly associated with running-related injury burden than common prevention practices among recreational runners: a cross-sectional study.",
+  "journal": "Res Sports Med",
+  "year": "2026",
+  "authors": [
+   "Saputra A",
+   "Chaikumarn M"
+  ],
+  "abstract": "Running-related injuries (RRIs) are common among recreational runners, but whether recommended prevention strategies reduce injury burden is unclear. This cross-sectional survey included 450 Thai recreational runners aged 18-40\u2009years who reported a running-related injury (RRI) in the previous six months. Current overuse-injury burden at the hip, knee, and ankle was measured with the Thai-validated Oslo Sports Trauma Research Centre Overuse Injury Questionnaire (OSTRC-OT). Substantial current burden by the Thai-validated\u2009\u2265\u200920 threshold was reported for the knee (94.7%), ankle (93.1%), and hip (55.6%). In exploratory adjusted linear models, self-reported training-load change explained substantially more variance in OSTRC-OT scores than prevention-strategy use (unique \u0394R2\u2009=\u20090.153-0.438 vs 0.002-0.008), and no individual prevention strategy was associated with scores. Associations of individual load dimensions varied in magnitude and direction across regions. These cross-sectional, self-reported associations in a selected sample do not indicate causation.",
+  "doi": "10.1080/15438627.2026.2776428",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43158645/",
+  "matched": [
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-10T04:31:51Z"
+ },
+ {
   "pmid": "43148442",
   "title": "Investigation of the influence of lace-up ankle braces on in vivo kinematics of the medial longitudinal arch.",
   "journal": "Gait Posture",
