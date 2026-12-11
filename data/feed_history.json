@@ -1,5 +1,102 @@
 [
  {
+  "pmid": "43164212",
+  "title": "A novel insole for plantar fasciosis: A single-case feasibility study.",
+  "journal": "Prosthet Orthot Int",
+  "year": "2026",
+  "authors": [
+   "Al Qaroot B",
+   "Sakkijha R",
+   "Suliman R",
+   "Aljondob M",
+   "et al."
+  ],
+  "abstract": "The plantar fascia is a connective tissue essential for supporting the medial longitudinal arch and facilitating gait, with plantar fasciosis being a common painful condition that significantly impairs daily activities and quality of life. This preliminary single-case feasibility study describes the design and initial clinical application of a novel custom-made foot orthosis designed to alleviate plantar fasciosis symptoms and improve functional outcomes tested on a single individual. To assess the feasibility and initial outcomes of a novel insole for alleviating symptoms of plantar fasciosis in a single individual. A-B phase single-case design. The novel custom-made foot orthosis incorporates a full-length footplate, cushioned with multi-foam, and features a heel hole, transverse fascia bar, medial arch support, and roll-over mechanism. It was tested on a 43-year-old woman with bilateral plantar fasciosis to assess its feasibility and initial effectiveness using radiographic investigation and the Foot and Ankle Outcome Score. The participant demonstrated substantial improvements in the Foot and Ankle Outcome Score across all subscales, with the overall score increasing from 45% (without the insole) to 89% (with the insole), indicating enhanced foot and ankle function and improved daily activity performance. However, no quantifiable changes were observed in radiographic outcomes. This case report indicates that the novel custom-made insole may be clinically effective in alleviating symptoms of plantar fasciosis and enhancing functional outcomes. Although radiographic evidence did not show quantitative changes, the preliminary findings suggest significant therapeutic potential and underscore the necessity for larger, controlled studies to validate these results.",
+  "doi": "10.1097/PXR.0000000000000507",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164212/",
+  "matched": [
+   {
+    "id": "bracing-orthosis-efficacy",
+    "label": "Bracing / orthosis efficacy & performance cost",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-11T06:46:49Z"
+ },
+ {
+  "pmid": "43162584",
+  "title": "Altered temporal organization of ankle mechanics during the braking-to-propulsion transition of countermovement jumping in male basketball players with chronic ankle instability: a study using discrete metrics and one-dimensional statistical parametric mapping.",
+  "journal": "Front Psychol",
+  "year": "2026",
+  "authors": [
+   "Chen CF",
+   "He Y",
+   "Sun W",
+   "Wang Z",
+   "et al."
+  ],
+  "abstract": "To determine whether chronic ankle instability (CAI) is associated with altered temporal organization of ankle mechanics during the braking-to-propulsion transition of the countermovement jump (CMJ) in systematically trained male basketball players, and whether these local mechanical differences are accompanied by reductions in overall CMJ performance and whole-propulsion mechanical output. 40 Tier 2 or higher male basketball players (20 with CAI and 20 healthy controls) were included. Kinematic data (200 Hz) and ground reaction forces (2,000 Hz) were collected synchronously. The lowest center of mass (COM) was defined as 0 ms. Mean ankle net joint power, net joint moment, angular velocity, and net joint moment rate were compared over 0-50 ms post-transition, and one-dimensional statistical parametric mapping (SPM) was used to analyze continuous waveforms from -100 to +150 ms. Discrete outcomes were tested using Welch's t tests with within-family Holm correction. No statistically significant between-group differences were detected in CMJ movement time, jump height, or whole-propulsion positive work and peak positive power. During 0-50 ms post-transition, the CAI group showed more negative mean ankle net joint power and higher mean angular velocity and net joint moment rate (all Holm-adjusted p = 0.0435; Hedges' g = -0.84, 0.80, and 0.84, respectively); mean ankle net joint moment did not differ significantly. Bonferroni-adjusted exploratory SPM identified significant clusters for ankle net joint power (-19.4 to +10.6 ms, p = 0.0072) and angular velocity (-27.4 to +8.6 ms, p = 0.0092), but not net joint moment. Male basketball players with CAI exhibited localized ankle mechanical differences around the CMJ braking-to-propulsion transition, although no statistically significant between-group differences were detected in overall CMJ performance or whole-propulsion mechanical output. Transition-specific mechanical measures may complement conventional CMJ performance measures.",
+  "doi": "10.3389/fpsyg.2026.2003163",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43162584/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-11T06:46:49Z"
+ },
+ {
+  "pmid": "43164425",
+  "title": "Early-Phase Biomechanics of Ecologically Enhanced Single-Leg Jump-Header Landings in Male ACL-Reconstructed and Uninjured Soccer Players.",
+  "journal": "Scand J Med Sci Sports",
+  "year": "2026",
+  "authors": [
+   "Woergoetter S",
+   "Scharbert J",
+   "AminiAghdam S",
+   "Fink C",
+   "et al."
+  ],
+  "abstract": "Single-leg landing after heading is a recognized non-contact ACL injury mechanism in soccer. Yet, jump-landing tasks in return-to-sport (RTS) testing have limited ecological validity for capturing landing demands. Extended reality (XR) may improve testing by embedding soccer-specific task constraints. This study compared unilateral landing mechanics during single-leg countermovement jumps (SLL) and XR-based heading tasks (XR-SLL) between ACL-reconstructed (ACLR) and non-injured athletes. Competitive male soccer players (ACLR: n\u2009=\u200921, 6-12\u2009months post-surgery; controls: n\u2009=\u200932) performed three SLL and three XR-SLL measured by a three-dimensional motion capture system and force plates. Analyses focused on the first 100\u2009ms post-initial contact. Inter-joint coordination was quantified using vector coding. Peak joint angles, external moments, and vertical ground reaction force (vGRF) were analyzed using mixed-factor ANOVAs (p\u2009<\u20090.05). No group \u00d7 task interactions were found for landing mechanics. Although kinematics and coordination did not differ significantly, ACLR players demonstrated higher hip flexion moments, lower knee flexion moments, and greater hip internal-rotation and knee external-rotation moments. XR-SLL elicited reduced hip and knee flexion, less knee adduction, higher peak vGRF, more ankle-dominant coordination, greater ankle dorsiflexion and eversion moments, greater knee abduction moments, and lower hip flexion moments. Despite non-significant differences in isokinetic strength and external force outputs, ACLR players exhibited altered joint-level landing mechanics, while XR-SLL elicited task-dependent strategies, potentially providing complementary biomechanical information. Task-matched studies should isolate XR-specific perceptual-motor effects, assess neurocognitive performance, and incorporate post-landing actions. Longitudinal studies should evaluate the incremental value of XR-based assessments for return-to-sport decisions and reinjury-risk assessment.",
+  "doi": "10.1111/sms.70413",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164425/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-11T06:46:49Z"
+ },
+ {
+  "pmid": "43164956",
+  "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice.",
+  "journal": "Sports Med",
+  "year": "2026",
+  "authors": [
+   "Smeets A",
+   "Vanrenterghem J"
+  ],
+  "abstract": "Persistent movement compensations are common after anterior cruciate ligament injury and may increase the risk of re-injuries, (overuse) injuries at other locations, and long-term comorbidities such as post-traumatic osteoarthritis. At the same time, rapid advances in technology, including wearable sensors, markerless motion capture, and machine learning are making movement assessments increasingly feasible within clinical environments. However, guidance on which movement characteristics should be evaluated, how these can be assessed, and how movement assessment can be integrated into clinical decision making remains limited. In this narrative review, we synthesize current evidence on movement compensations post-anterior cruciate ligament injury, explore the capabilities and limitations of existing and emerging screening tools, and propose an evidence-informed framework for integrating movement assessment throughout rehabilitation. Four key categories of movement compensations are described: between-limb load shifts, within-limb load shifts, altered muscle activation, and persistent biomechanical injury-risk patterns. Furthermore, currently available assessment approaches (including observational assessment, two-dimensional video analysis, force plates, wearable sensors, marker-based motion capture, and markerless motion capture) are critically discussed with respect to their clinical applicability. Finally, a staged framework is presented to support the implementation of movement assessment across different phases of anterior cruciate ligament rehabilitation. Rather than functioning as a single return-to-sport assessment, movement assessment should be viewed as a longitudinal tool that supports clinical reasoning and individualized rehabilitation throughout recovery. The proposed framework aims to bridge current biomechanical evidence with clinical practice and may provide a foundation for future research to validate movement assessment strategies and establish clinically meaningful progression criteria.",
+  "doi": "10.1007/s40279-026-02563-9",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43164956/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-11T06:46:49Z"
+ },
+ {
   "pmid": "43158451",
   "title": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data.",
   "journal": "Sports Biomech",

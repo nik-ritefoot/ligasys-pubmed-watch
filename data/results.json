@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T04:31:51+00:00",
+ "generated": "2026-12-11T06:46:49+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,86 +65,117 @@
   }
  ],
  "counts": {
-  "total": 81,
-  "new": 3,
-  "research": 18,
-  "fieldnotes": 63
+  "total": 83,
+  "new": 4,
+  "research": 19,
+  "fieldnotes": 64
  },
  "records": [
   {
-   "pmid": "43158451",
-   "title": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data.",
-   "journal": "Sports Biomech",
+   "pmid": "43164212",
+   "title": "A novel insole for plantar fasciosis: A single-case feasibility study.",
+   "journal": "Prosthet Orthot Int",
    "year": "2026",
    "authors": [
-    "Andrew JD",
-    "Bargary N",
-    "Caulfield B",
-    "Simpkin AJ"
+    "Al Qaroot B",
+    "Sakkijha R",
+    "Suliman R",
+    "Aljondob M",
+    "et al."
    ],
-   "abstract": "Fatigue alters running kinematics, affecting athletes' performance and increasing injury risk. While objective fatigue detection is conducted in laboratory settings, this approach is costly and cannot provide real-time feedback. Wearable sensors offer an alternative, capturing running kinematics and enabling real-time analysis and feedback. Therefore, we aimed to develop machine learning (ML) models capable of differentiating fatigued from non-fatigued strides using wearable sensor data. We propose Multilevel Functional Principal Component Analysis as a feature generating approach for human biomechanics Inertial Measurement Unit (IMU) sensor data. We analysed IMU sensor data from 19 participants, who ran while non-fatigued and when fatigued. Each participant's data consisted of hundreds of longitudinal functional strides. We developed three machine learning models using the generated features as predictors to identify fatigued strides: Logistic Regression, Random Forest, and Artificial Neural Network (ANN). The Logistic Regression model performed better, but similarly to ANN, achieving accuracy, sensitivity, specificity and Area Under the Receiver Operating Characteristic curve of 95%, 94%, 95% and 99%, respectively. Among the signals analysed, the Y-direction acceleration emerged as a strong indicator of fatigue. These results show the potential of wearable sensors to inform athletes about fatigue-related biomechanical changes, thereby improving training efficiency and reducing injury risk.",
-   "doi": "10.1080/14763141.2026.2766970",
+   "abstract": "The plantar fascia is a connective tissue essential for supporting the medial longitudinal arch and facilitating gait, with plantar fasciosis being a common painful condition that significantly impairs daily activities and quality of life. This preliminary single-case feasibility study describes the design and initial clinical application of a novel custom-made foot orthosis designed to alleviate plantar fasciosis symptoms and improve functional outcomes tested on a single individual. To assess the feasibility and initial outcomes of a novel insole for alleviating symptoms of plantar fasciosis in a single individual. A-B phase single-case design. The novel custom-made foot orthosis incorporates a full-length footplate, cushioned with multi-foam, and features a heel hole, transverse fascia bar, medial arch support, and roll-over mechanism. It was tested on a 43-year-old woman with bilateral plantar fasciosis to assess its feasibility and initial effectiveness using radiographic investigation and the Foot and Ankle Outcome Score. The participant demonstrated substantial improvements in the Foot and Ankle Outcome Score across all subscales, with the overall score increasing from 45% (without the insole) to 89% (with the insole), indicating enhanced foot and ankle function and improved daily activity performance. However, no quantifiable changes were observed in radiographic outcomes. This case report indicates that the novel custom-made insole may be clinically effective in alleviating symptoms of plantar fasciosis and enhancing functional outcomes. Although radiographic evidence did not show quantitative changes, the preliminary findings suggest significant therapeutic potential and underscore the necessity for larger, controlled studies to validate these results.",
+   "doi": "10.1097/PXR.0000000000000507",
+   "pubtypes": [
+    "Journal Article",
+    "Case Reports"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43164212/",
+   "matched": [
+    {
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": true,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43162584",
+   "title": "Altered temporal organization of ankle mechanics during the braking-to-propulsion transition of countermovement jumping in male basketball players with chronic ankle instability: a study using discrete metrics and one-dimensional statistical parametric mapping.",
+   "journal": "Front Psychol",
+   "year": "2026",
+   "authors": [
+    "Chen CF",
+    "He Y",
+    "Sun W",
+    "Wang Z",
+    "et al."
+   ],
+   "abstract": "To determine whether chronic ankle instability (CAI) is associated with altered temporal organization of ankle mechanics during the braking-to-propulsion transition of the countermovement jump (CMJ) in systematically trained male basketball players, and whether these local mechanical differences are accompanied by reductions in overall CMJ performance and whole-propulsion mechanical output. 40 Tier 2 or higher male basketball players (20 with CAI and 20 healthy controls) were included. Kinematic data (200 Hz) and ground reaction forces (2,000 Hz) were collected synchronously. The lowest center of mass (COM) was defined as 0 ms. Mean ankle net joint power, net joint moment, angular velocity, and net joint moment rate were compared over 0-50 ms post-transition, and one-dimensional statistical parametric mapping (SPM) was used to analyze continuous waveforms from -100 to +150 ms. Discrete outcomes were tested using Welch's t tests with within-family Holm correction. No statistically significant between-group differences were detected in CMJ movement time, jump height, or whole-propulsion positive work and peak positive power. During 0-50 ms post-transition, the CAI group showed more negative mean ankle net joint power and higher mean angular velocity and net joint moment rate (all Holm-adjusted p = 0.0435; Hedges' g = -0.84, 0.80, and 0.84, respectively); mean ankle net joint moment did not differ significantly. Bonferroni-adjusted exploratory SPM identified significant clusters for ankle net joint power (-19.4 to +10.6 ms, p = 0.0072) and angular velocity (-27.4 to +8.6 ms, p = 0.0092), but not net joint moment. Male basketball players with CAI exhibited localized ankle mechanical differences around the CMJ braking-to-propulsion transition, although no statistically significant between-group differences were detected in overall CMJ performance or whole-propulsion mechanical output. Transition-specific mechanical measures may complement conventional CMJ performance measures.",
+   "doi": "10.3389/fpsyg.2026.2003163",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43158451/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43162584/",
+   "matched": [
+    {
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
+     "bucket": "research"
+    }
+   ],
+   "is_new": true,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43164425",
+   "title": "Early-Phase Biomechanics of Ecologically Enhanced Single-Leg Jump-Header Landings in Male ACL-Reconstructed and Uninjured Soccer Players.",
+   "journal": "Scand J Med Sci Sports",
+   "year": "2026",
+   "authors": [
+    "Woergoetter S",
+    "Scharbert J",
+    "AminiAghdam S",
+    "Fink C",
+    "et al."
+   ],
+   "abstract": "Single-leg landing after heading is a recognized non-contact ACL injury mechanism in soccer. Yet, jump-landing tasks in return-to-sport (RTS) testing have limited ecological validity for capturing landing demands. Extended reality (XR) may improve testing by embedding soccer-specific task constraints. This study compared unilateral landing mechanics during single-leg countermovement jumps (SLL) and XR-based heading tasks (XR-SLL) between ACL-reconstructed (ACLR) and non-injured athletes. Competitive male soccer players (ACLR: n\u2009=\u200921, 6-12\u2009months post-surgery; controls: n\u2009=\u200932) performed three SLL and three XR-SLL measured by a three-dimensional motion capture system and force plates. Analyses focused on the first 100\u2009ms post-initial contact. Inter-joint coordination was quantified using vector coding. Peak joint angles, external moments, and vertical ground reaction force (vGRF) were analyzed using mixed-factor ANOVAs (p\u2009<\u20090.05). No group \u00d7 task interactions were found for landing mechanics. Although kinematics and coordination did not differ significantly, ACLR players demonstrated higher hip flexion moments, lower knee flexion moments, and greater hip internal-rotation and knee external-rotation moments. XR-SLL elicited reduced hip and knee flexion, less knee adduction, higher peak vGRF, more ankle-dominant coordination, greater ankle dorsiflexion and eversion moments, greater knee abduction moments, and lower hip flexion moments. Despite non-significant differences in isokinetic strength and external force outputs, ACLR players exhibited altered joint-level landing mechanics, while XR-SLL elicited task-dependent strategies, potentially providing complementary biomechanical information. Task-matched studies should isolate XR-specific perceptual-motor effects, assess neurocognitive performance, and incorporate post-landing actions. Longitudinal studies should evaluate the incremental value of XR-based assessments for return-to-sport decisions and reinjury-risk assessment.",
+   "doi": "10.1111/sms.70413",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43164425/",
+   "matched": [
+    {
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43164956",
+   "title": "Movement Assessment to Inform Rehabilitation After Anterior Cruciate Ligament Injury: from Biomechanical Evidence to Clinical Practice.",
+   "journal": "Sports Med",
+   "year": "2026",
+   "authors": [
+    "Smeets A",
+    "Vanrenterghem J"
+   ],
+   "abstract": "Persistent movement compensations are common after anterior cruciate ligament injury and may increase the risk of re-injuries, (overuse) injuries at other locations, and long-term comorbidities such as post-traumatic osteoarthritis. At the same time, rapid advances in technology, including wearable sensors, markerless motion capture, and machine learning are making movement assessments increasingly feasible within clinical environments. However, guidance on which movement characteristics should be evaluated, how these can be assessed, and how movement assessment can be integrated into clinical decision making remains limited. In this narrative review, we synthesize current evidence on movement compensations post-anterior cruciate ligament injury, explore the capabilities and limitations of existing and emerging screening tools, and propose an evidence-informed framework for integrating movement assessment throughout rehabilitation. Four key categories of movement compensations are described: between-limb load shifts, within-limb load shifts, altered muscle activation, and persistent biomechanical injury-risk patterns. Furthermore, currently available assessment approaches (including observational assessment, two-dimensional video analysis, force plates, wearable sensors, marker-based motion capture, and markerless motion capture) are critically discussed with respect to their clinical applicability. Finally, a staged framework is presented to support the implementation of movement assessment across different phases of anterior cruciate ligament rehabilitation. Rather than functioning as a single return-to-sport assessment, movement assessment should be viewed as a longitudinal tool that supports clinical reasoning and individualized rehabilitation throughout recovery. The proposed framework aims to bridge current biomechanical evidence with clinical practice and may provide a foundation for future research to validate movement assessment strategies and establish clinically meaningful progression criteria.",
+   "doi": "10.1007/s40279-026-02563-9",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43164956/",
    "matched": [
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43153886",
-   "title": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
-   "journal": "J Biomech",
-   "year": "2026",
-   "authors": [
-    "Rose MJ",
-    "Flanagan W",
-    "Peterson BT",
-    "Krockenberger N",
-    "et al."
-   ],
-   "abstract": "Ankle movement is important for normative walking. Although the ankle only moves through approximately 30\u2218 during level-ground walking, a larger range of motion (RoM) is typically observed during ramp and stair walking. In this study, we used a low-profile passive exoskeleton to restrict ankle RoM and evaluated the impact of these restrictions on ramp and stair ascent and descent in ten young adults with no ankle pathology. This work extends our previous study of level-ground walking to these new gait tasks. We found that participants contacted the hard stops more for these tasks than during level ground walking, reaching nearly 60% contact duration during stair descent in the \u00b110\u2218 condition. Restricted RoM produced task-dependent changes in lower-limb biomechanics, including reduced positive ankle work during ramp ascent and descent, increased knee flexion asymmetry and positive knee work during ramp ascent at \u00b110\u2218, and increased hip flexion work during ramp ascent under simulated fusion. Secondary analyses also showed increased affected-side peak hip adduction and unaffected-side peak hip abduction during stair walking. The +15\u2218/-10\u2218 (+dorsiflexion/-plantarflexion) condition produced lower mean hard-stop contact duration than the equally sized +10\u2218/-15\u2218 condition across all four tasks, although no significant kinematic or kinetic differences were detected between these conditions. Based on these findings, dorsiflexion bias may be favorable across a variety of gait tasks, and +15\u2218/-10\u2218 appears to be a promising option for clinical cases in which ankle RoM needs to be compromised in favor of other benefits.",
-   "doi": "10.1016/j.jbiomech.2026.113712",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43153886/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43158645",
-   "title": "Training-load changes are more strongly associated with running-related injury burden than common prevention practices among recreational runners: a cross-sectional study.",
-   "journal": "Res Sports Med",
-   "year": "2026",
-   "authors": [
-    "Saputra A",
-    "Chaikumarn M"
-   ],
-   "abstract": "Running-related injuries (RRIs) are common among recreational runners, but whether recommended prevention strategies reduce injury burden is unclear. This cross-sectional survey included 450 Thai recreational runners aged 18-40\u2009years who reported a running-related injury (RRI) in the previous six months. Current overuse-injury burden at the hip, knee, and ankle was measured with the Thai-validated Oslo Sports Trauma Research Centre Overuse Injury Questionnaire (OSTRC-OT). Substantial current burden by the Thai-validated\u2009\u2265\u200920 threshold was reported for the knee (94.7%), ankle (93.1%), and hip (55.6%). In exploratory adjusted linear models, self-reported training-load change explained substantially more variance in OSTRC-OT scores than prevention-strategy use (unique \u0394R2\u2009=\u20090.153-0.438 vs 0.002-0.008), and no individual prevention strategy was associated with scores. Associations of individual load dimensions varied in magnitude and direction across regions. These cross-sectional, self-reported associations in a selected sample do not indicate causation.",
-   "doi": "10.1080/15438627.2026.2776428",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43158645/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
      "bucket": "fieldnotes"
     }
    ],
@@ -195,6 +226,33 @@
     "Review"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121521/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43158451",
+   "title": "A functional data analysis approach for differentiating fatigue from non-fatigue in outdoor running using wearable sensor data.",
+   "journal": "Sports Biomech",
+   "year": "2026",
+   "authors": [
+    "Andrew JD",
+    "Bargary N",
+    "Caulfield B",
+    "Simpkin AJ"
+   ],
+   "abstract": "Fatigue alters running kinematics, affecting athletes' performance and increasing injury risk. While objective fatigue detection is conducted in laboratory settings, this approach is costly and cannot provide real-time feedback. Wearable sensors offer an alternative, capturing running kinematics and enabling real-time analysis and feedback. Therefore, we aimed to develop machine learning (ML) models capable of differentiating fatigued from non-fatigued strides using wearable sensor data. We propose Multilevel Functional Principal Component Analysis as a feature generating approach for human biomechanics Inertial Measurement Unit (IMU) sensor data. We analysed IMU sensor data from 19 participants, who ran while non-fatigued and when fatigued. Each participant's data consisted of hundreds of longitudinal functional strides. We developed three machine learning models using the generated features as predictors to identify fatigued strides: Logistic Regression, Random Forest, and Artificial Neural Network (ANN). The Logistic Regression model performed better, but similarly to ANN, achieving accuracy, sensitivity, specificity and Area Under the Receiver Operating Characteristic curve of 95%, 94%, 95% and 99%, respectively. Among the signals analysed, the Y-direction acceleration emerged as a strong indicator of fatigue. These results show the potential of wearable sensors to inform athletes about fatigue-related biomechanical changes, thereby improving training efficiency and reducing injury risk.",
+   "doi": "10.1080/14763141.2026.2766970",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158451/",
    "matched": [
     {
      "id": "wearable-prevention",
@@ -599,31 +657,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43005330",
-   "title": "Comparison of Different Coracoclavicular Stabilization Techniques in Acute Acromioclavicular Injury With Augmented Acromioclavicular Ligament Repair: A Whole-Body Cadaveric Study.",
-   "journal": "Orthop J Sports Med",
-   "year": "2026",
-   "authors": [
-    "Chirattikalwong S",
-    "Phornphutkul C"
-   ],
-   "abstract": "Acute acromioclavicular (AC) joint injuries account for approximately half of all shoulder injuries in sports trauma, and the optimal surgical strategy remains controversial. Contemporary surgical management increasingly combines coracoclavicular (CC) stabilization with augmented AC ligament repair. However, the relative kinematic performance of different CC stabilization techniques in the presence of AC repair has not been previously investigated. To compare 3 CC stabilization techniques-coracoclavicular loop, single clavicular tunnel, and double clavicular tunnel-each combined with double-row AC ligament repair, to determine which technique most closely restores physiologic scapular and clavicular motion. Controlled laboratory study. Eight shoulders from 4 fresh-frozen whole-body cadavers were assessed. Each shoulder was passively taken through forward flexion, abduction, and horizontal adduction by a single operator at a standardized cadence, while 3-dimensional scapular and clavicular motions were recorded using an inertial measurement unit-based system. Kinematics were evaluated under intact conditions, after sequential ligament transections, and following each reconstruction technique, analyzed using mixed-effects models and polynomial regression. Significant kinematic deviations were observed following AC and CC ligament transection, particularly beyond 120\u00b0 of elevation. None of the techniques fully restored native motion. The double-tunnel construct showed the smallest deviation from intact scapular external rotation, while all 3 repair techniques produced similar reductions in clavicular motion. The single-tunnel construct showed the greatest deviation, while the loop technique produced intermediate results. All reconstructions showed persistent scapular rotation increases and reduced clavicular dynamics at higher elevation angles. When combined with AC ligament repair, the double-tunnel CC stabilization most closely approximated physiologic scapular and clavicular motion. However, kinematic deviations beyond 120\u00b0 of arm elevation suggest a zone of mechanical vulnerability across all techniques. Among the 3 CC stabilization techniques tested with concurrent AC ligament repair, the double-tunnel construct most closely restored physiologic scapular and clavicular motion and may be considered the preferred technique. Surgeons may consider restricting arm elevation to <120\u00b0 during early rehabilitation, as kinematic deviations beyond this range may reflect patterns consistent with scapular dyskinesis.",
-   "doi": "10.1177/23259671261481000",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43005330/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43144794",
    "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
    "journal": "J Foot Ankle Surg",
@@ -750,34 +783,6 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43138764/",
-   "matched": [
-    {
-     "id": "ankle-instability-mechanism",
-     "label": "Chronic ankle instability \u2014 mechanisms",
-     "bucket": "research"
-    }
-   ],
-   "is_new": false,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43005175",
-   "title": "Effects of chronic ankle instability on ipsilateral knee cartilage degeneration in mouse model.",
-   "journal": "Front Med Technol",
-   "year": "2026",
-   "authors": [
-    "Chen Z",
-    "Xu F",
-    "Chen B",
-    "Wang Z",
-    "et al."
-   ],
-   "abstract": "To explore the effects of chronic ankle instability (CAI) on ipsilateral knee cartilage degeneration and the coupling relationship between the two joints through mouse model. Thirty C57BL/6J mice were divided into the Sham group, the CAI group, and the destabilization of medial meniscus (DMM) group. They were respectively subjected to sham surgery, anterior talofibular ligament and calcaneofibular ligament transection, and medial meniscus resection. The degeneration of knee cartilage was evaluated through kinematic experiments, imaging examinations and histopathological analysis within 12 weeks post-operation. The kinematic experiments exhibited significantly increased passing time and number of slips for CAI group compared to DMM group and Sham group during crossing the balance beam; the step length and step width of CAI group were also larger. Imaging examination revealed obvious osteochondral defects and osteosclerosis of the femoral condyles both in CAI group and DMM group at 12 weeks post-operation. However, the DMM group was more severely affected than CAI group, as its bone mineral density and bone volume fraction were both higher than CAI group. Histopathological analysis exhibited thinner cartilage layer, less chondrocytes and more disordered collagen fibers in DMM group than CAI group at 6 and 12 weeks post-operation. The modified Mankin score and OARSI score of DMM group were also significantly higher than CAI group, while both groups were higher than Sham group. CAI can cause cartilage degeneration of ipsilateral knee joint in mouse model, there is a coupling relationship between ankle joint and knee joint.",
-   "doi": "10.3389/fmedt.2026.1854284",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43005175/",
    "matched": [
     {
      "id": "ankle-instability-mechanism",
@@ -2110,6 +2115,34 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43153886",
+   "title": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
+   "journal": "J Biomech",
+   "year": "2026",
+   "authors": [
+    "Rose MJ",
+    "Flanagan W",
+    "Peterson BT",
+    "Krockenberger N",
+    "et al."
+   ],
+   "abstract": "Ankle movement is important for normative walking. Although the ankle only moves through approximately 30\u2218 during level-ground walking, a larger range of motion (RoM) is typically observed during ramp and stair walking. In this study, we used a low-profile passive exoskeleton to restrict ankle RoM and evaluated the impact of these restrictions on ramp and stair ascent and descent in ten young adults with no ankle pathology. This work extends our previous study of level-ground walking to these new gait tasks. We found that participants contacted the hard stops more for these tasks than during level ground walking, reaching nearly 60% contact duration during stair descent in the \u00b110\u2218 condition. Restricted RoM produced task-dependent changes in lower-limb biomechanics, including reduced positive ankle work during ramp ascent and descent, increased knee flexion asymmetry and positive knee work during ramp ascent at \u00b110\u2218, and increased hip flexion work during ramp ascent under simulated fusion. Secondary analyses also showed increased affected-side peak hip adduction and unaffected-side peak hip abduction during stair walking. The +15\u2218/-10\u2218 (+dorsiflexion/-plantarflexion) condition produced lower mean hard-stop contact duration than the equally sized +10\u2218/-15\u2218 condition across all four tasks, although no significant kinematic or kinetic differences were detected between these conditions. Based on these findings, dorsiflexion bias may be favorable across a variety of gait tasks, and +15\u2218/-10\u2218 appears to be a promising option for clinical cases in which ankle RoM needs to be compromised in favor of other benefits.",
+   "doi": "10.1016/j.jbiomech.2026.113712",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43153886/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43030608",
    "title": "The Relationship Between Kinesiophobia and Psychological Readiness to Return to Sport After Lateral Ankle Ligament Surgery.",
    "journal": "J Clin Med",
@@ -2169,6 +2202,31 @@
    ],
    "is_new": false,
    "bucket": "research"
+  },
+  {
+   "pmid": "43158645",
+   "title": "Training-load changes are more strongly associated with running-related injury burden than common prevention practices among recreational runners: a cross-sectional study.",
+   "journal": "Res Sports Med",
+   "year": "2026",
+   "authors": [
+    "Saputra A",
+    "Chaikumarn M"
+   ],
+   "abstract": "Running-related injuries (RRIs) are common among recreational runners, but whether recommended prevention strategies reduce injury burden is unclear. This cross-sectional survey included 450 Thai recreational runners aged 18-40\u2009years who reported a running-related injury (RRI) in the previous six months. Current overuse-injury burden at the hip, knee, and ankle was measured with the Thai-validated Oslo Sports Trauma Research Centre Overuse Injury Questionnaire (OSTRC-OT). Substantial current burden by the Thai-validated\u2009\u2265\u200920 threshold was reported for the knee (94.7%), ankle (93.1%), and hip (55.6%). In exploratory adjusted linear models, self-reported training-load change explained substantially more variance in OSTRC-OT scores than prevention-strategy use (unique \u0394R2\u2009=\u20090.153-0.438 vs 0.002-0.008), and no individual prevention strategy was associated with scores. Associations of individual load dimensions varied in magnitude and direction across regions. These cross-sectional, self-reported associations in a selected sample do not indicate causation.",
+   "doi": "10.1080/15438627.2026.2776428",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43158645/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43094659",
