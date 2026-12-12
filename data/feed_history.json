@@ -1,5 +1,130 @@
 [
  {
+  "pmid": "43170933",
+  "title": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment.",
+  "journal": "Discov Nano",
+  "year": "2026",
+  "authors": [
+   "Cai J",
+   "Zhang Z"
+  ],
+  "abstract": "Flexible self-powered sensors are highly desirable for real-time biomechanical monitoring and injury prevention in sports applications. Herein, we propose a SA: PAm/CuNPs-18 hydrogel based triboelectric nanogenerator (SA-TENG) for running gait perception and injury risk assessment. A double-network conductive hydrogel functions as a flexible electrode, while FEP and PMMA act as the triboelectric pair. Benefiting from covalent crosslinking, Ca2+-mediated ionic coordination, hydrogen bonding, and nanoparticle-enhanced conductive pathways, the hydrogel exhibits excellent stretchability, mechanical robustness, and stable conductivity under repeated deformation. Under a load of 6\u00a0N at 4\u00a0Hz, the SA-TENG delivers a peak open-circuit voltage (VOC) of 30.1\u00a0V, a short-circuit current (ISC) of 7.1 \u00b5A, and a transferred charge (QSC) of 16.1 nC. The device maintains stable output under varying frequencies, separation distances, humidity levels, and prolonged cyclic operation. Integrated into footwear and attached to joints, the SA-TENG clearly differentiates walking, running, and jumping, and identifies gait asymmetry under injury conditions. This work provides a robust self-powered platform for continuous gait monitoring and quantitative injury risk evaluation.",
+  "doi": "10.1186/s11671-026-05115-2",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43170933/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-12T06:44:06Z"
+ },
+ {
+  "pmid": "43169479",
+  "title": "Discordance Between Patient-Reported and Objective Functional Recovery Two Years After Simultaneous Bilateral Robotic-Assisted Total Knee Arthroplasty: A Case Report.",
+  "journal": "Cureus",
+  "year": "2026",
+  "authors": [
+   "Koukoulias D",
+   "Tsaklis PV",
+   "Kenanidis E",
+   "Potoupnis ME",
+   "et al."
+  ],
+  "abstract": "Bilateral simultaneous total knee arthroplasty (BSTKA) offers advantages including single anesthesia and reduced recovery time, yet long-term objective outcomes with robotic assistance remain incompletely established. This case report evaluates two-year functional, patient-reported, and objective biomechanical outcomes following robotic-assisted BSTKA. A 58-year-old male with end-stage bilateral knee osteoarthritis underwent BSTKA using the ROSA robotic system. Outcomes were assessed preoperatively, at three months, and at two years using the Knee Injury and Osteoarthritis Outcome Score (KOOS), Timed Up and Go (TUG) test, hand-held dynamometry, weight-bearing measurement, and wearable inertial measurement unit (IMU) sensors for gait analysis. KOOS scores exceeded minimal clinically important thresholds in all subscales. TUG improved by 24.1% and postural symmetry was restored (49.1% L/50.9% R). However, severe quadriceps strength asymmetry (symmetry index: 43.4%) emerged at two years, with the left limb declining by 16.1% from its three-month peak. The acceleration of the center of mass (CoM), estimated from the sacral-mounted IMU, reached 0.397 g. However, the clinical significance of this value could not be established from the available data, and no universally accepted normative threshold for sacral-estimated CoM acceleration during walking was identified. Fibula acceleration asymmetry persisted at 27.7%. Robotic-assisted BSTKA yielded excellent clinical outcomes sustained at two years. Objective assessment revealed significant long-term muscular strength and fibular acceleration asymmetry, which was not apparent in subjective scores, highlighting the importance of prolonged symmetrical strength training beyond standard rehabilitation.",
+  "doi": "10.7759/cureus.120966",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169479/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-12T06:44:06Z"
+ },
+ {
+  "pmid": "43167882",
+  "title": "Effects of adding gait retraining with visual feedback to resistance-balance training on kinematics, centers of pressure, and proprioception in individuals with chronic ankle instability: a randomized controlled trial.",
+  "journal": "BMC Sports Sci Med Rehabil",
+  "year": "2026",
+  "authors": [
+   "Abbasi A",
+   "Shojaedin SS",
+   "Hosseini SM"
+  ],
+  "abstract": "Chronic ankle instability (CAI) causes biomechanical alterations and leads to repeated ankle injuries, impairing daily activities and sports performance. Limited evidence exists on the combined effects of gait retraining with visual feedback added to resistance-balance training; however, this combination shows promise in enhancing proprioceptive retraining and recovery in individuals with CAI. This study examined the effects of adding gait retraining with visual feedback to resistance-balance training on kinematics, centers of pressure, and proprioception in individuals with CAI. Forty-five participants with CAI (aged 20-30 years) were randomly assigned to three groups (n\u2009=\u200915 per group): resistance-balance training, resistance-balance training with gait retraining using visual feedback, or control. A force plate (Bertec, USA), motion analyzer (Vicon, UK), and isokinetic device (Biodex, USA) were used to assess outcomes. The experimental groups were trained for eight weeks, three times weekly. Data were analyzed with SPSS and mixed ANOVA. Significant time-by-group interactions were observed for proprioception outcomes, including joint position sense error at 15\u00b0 (p\u2009=\u20090.001, \u03b7\u00b2=0.34) and maximum inversion minus 5\u00b0 (p\u2009=\u20090.007, \u03b7\u00b2=0.21), mediolateral center of pressure displacement (COP-X) (p\u2009=\u20090.001, \u03b7\u00b2=0.42), and walking kinematics, including dorsiflexion (p\u2009=\u20090.001, \u03b7\u00b2=0.33), plantarflexion (p\u2009=\u20090.002, \u03b7\u00b2=0.26), inversion (p\u2009=\u20090.001, \u03b7\u00b2=0.39), eversion (p\u2009=\u20090.001, \u03b7\u00b2=0.28), and step length (p\u2009=\u20090.001, \u03b7\u00b2=0.41). Post-hoc analyses revealed that the significant differences were primarily observed between the training groups and the control group, while significant differences among the training groups were only found for joint position sense error at 15\u00b0. No significant time-by-group interaction was observed for anteroposterior center of pressure displacement (COP-Y) (p\u2009>\u20090.05). Adding gait retraining with visual feedback to resistance-balance training significantly improves proprioception, center of pressure during walking, and ankle kinematics during walking in individuals with CAI, suggesting its potential value in clinical rehabilitation. Future studies should explore long-term effects with larger samples. Iranian Registry of Clinical Trials (IRCT20230910059398N1), registered on 12 April 2024. Available at: https://irct.behdasht.gov.ir .",
+  "doi": "10.1186/s13102-026-02061-5",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43167882/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   },
+   {
+    "id": "inversion-kinematics",
+    "label": "Inversion injury kinematics & load paths",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-12T06:44:06Z"
+ },
+ {
+  "pmid": "43169475",
+  "title": "Nurse-in-the-Loop clinical intelligence for sports-injury rehabilitation: a human-centered nursing mediation framework.",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "authors": [
+   "Zhou D",
+   "Li J",
+   "Chen X",
+   "Chen G",
+   "et al."
+  ],
+  "abstract": "Sports-injury rehabilitation spans hospital, home, community, and sport settings, where symptoms, function, and adherence may change between scheduled assessments. Wearable sensors, computer vision, and artificial intelligence can extend monitoring beyond clinical encounters, but their outputs do not independently establish clinical meaning or appropriate action. To address this gap, this conceptual narrative review draws on targeted literature searches and iterative evidence mapping to propose a Nurse-in-the-Loop framework for multidisciplinary sports-injury rehabilitation. The framework organizes established nursing functions into three interacting modes: Clinical Monitoring-Contextualization, Implementation Support-Coaching, and Coordination-Escalation. Together, these modes define a pathway from data-quality verification and patient-context interpretation to implementation support for agreed rehabilitation plans, coordinated escalation, and reassessment, while preserving professional boundaries. By linking longitudinal digital information with accountable clinical actions across care settings, the framework provides an operational basis for developing and evaluating human-centered, digitally supported rehabilitation pathways. As the integrated framework remains conceptual, its feasibility, safety, and clinical effectiveness require prospective evaluation.",
+  "doi": "10.3389/fpubh.2026.1983528",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43169475/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-12T06:44:06Z"
+ },
+ {
+  "pmid": "43172795",
+  "title": "Workplace tripping risk identification via millimeter-wave radar-based contactless gait analysis.",
+  "journal": "J Safety Res",
+  "year": "2026",
+  "authors": [
+   "Wang L",
+   "Zhang M",
+   "Han S",
+   "Zhang J",
+   "et al."
+  ],
+  "abstract": "Trips arising from gait instability constitute a leading cause of nonfatal injury on complex construction sites. Reliable detection of pre-trip gait perturbations is essential for mitigating tripping risk. Previous wearable sensor methods require direct contact with workers and may be inconvenient for continuous monitoring, whereas vision-based methods are sensitive to lighting conditions and raise privacy concerns. To address these limitations, this study investigates non-contact millimeter wave (mmw) radar for identifying tripping risk levels in construction. Gait data were collected during controlled tripping experiments in a simulated construction environment across multiple ranges and angles. Tripping risk levels were assigned based on participants' post-trial perceived instability, with synchronized video records used to verify the corresponding postural responses. The micro-Doppler method was adopted to process raw data and generate time-frequency (T-F) spectrograms. A Convolutional Neural Network-Long Short-Term Memory (CNN-LSTM) network was then developed to explore the nonlinear relationship between T-F spectrograms and tripping risk levels. The CNN-LSTM network achieved an accuracy of 95.1% and outperformed the baseline and ablation models, indicating that velocity domain feature extraction and temporal sequence modeling jointly contribute to tripping risk identification. Moreover, mmw radar effectively identified multiple tripping risk levels at different distances and angles, with all evaluation metrics exceeding 90%. This study facilitates construction site safety management and inspection by providing a convenient, non-contact, and privacy-preserving solution for identifying workplace tripping risk.",
+  "doi": "10.1016/j.jsr.2026.10.003",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43172795/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-12T06:44:06Z"
+ },
+ {
   "pmid": "43164212",
   "title": "A novel insole for plantar fasciosis: A single-case feasibility study.",
   "journal": "Prosthet Orthot Int",
