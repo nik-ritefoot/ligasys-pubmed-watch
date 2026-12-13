@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:44:06+00:00",
+ "generated": "2026-12-13T05:21:34+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,116 +65,29 @@
   }
  ],
  "counts": {
-  "total": 86,
-  "new": 5,
+  "total": 85,
+  "new": 2,
   "research": 19,
-  "fieldnotes": 67
+  "fieldnotes": 66
  },
  "records": [
   {
-   "pmid": "43170933",
-   "title": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment.",
-   "journal": "Discov Nano",
+   "pmid": "43174722",
+   "title": "Triboelectric Nanogenerator-Based Wearable Sensors for Sports and Health Management: Advances, Challenges and Perspectives.",
+   "journal": "Materials (Basel)",
    "year": "2026",
    "authors": [
-    "Cai J",
-    "Zhang Z"
+    "Wang J",
+    "Mao J",
+    "Mao Y"
    ],
-   "abstract": "Flexible self-powered sensors are highly desirable for real-time biomechanical monitoring and injury prevention in sports applications. Herein, we propose a SA: PAm/CuNPs-18 hydrogel based triboelectric nanogenerator (SA-TENG) for running gait perception and injury risk assessment. A double-network conductive hydrogel functions as a flexible electrode, while FEP and PMMA act as the triboelectric pair. Benefiting from covalent crosslinking, Ca2+-mediated ionic coordination, hydrogen bonding, and nanoparticle-enhanced conductive pathways, the hydrogel exhibits excellent stretchability, mechanical robustness, and stable conductivity under repeated deformation. Under a load of 6\u00a0N at 4\u00a0Hz, the SA-TENG delivers a peak open-circuit voltage (VOC) of 30.1\u00a0V, a short-circuit current (ISC) of 7.1 \u00b5A, and a transferred charge (QSC) of 16.1 nC. The device maintains stable output under varying frequencies, separation distances, humidity levels, and prolonged cyclic operation. Integrated into footwear and attached to joints, the SA-TENG clearly differentiates walking, running, and jumping, and identifies gait asymmetry under injury conditions. This work provides a robust self-powered platform for continuous gait monitoring and quantitative injury risk evaluation.",
-   "doi": "10.1186/s11671-026-05115-2",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43170933/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43169479",
-   "title": "Discordance Between Patient-Reported and Objective Functional Recovery Two Years After Simultaneous Bilateral Robotic-Assisted Total Knee Arthroplasty: A Case Report.",
-   "journal": "Cureus",
-   "year": "2026",
-   "authors": [
-    "Koukoulias D",
-    "Tsaklis PV",
-    "Kenanidis E",
-    "Potoupnis ME",
-    "et al."
-   ],
-   "abstract": "Bilateral simultaneous total knee arthroplasty (BSTKA) offers advantages including single anesthesia and reduced recovery time, yet long-term objective outcomes with robotic assistance remain incompletely established. This case report evaluates two-year functional, patient-reported, and objective biomechanical outcomes following robotic-assisted BSTKA. A 58-year-old male with end-stage bilateral knee osteoarthritis underwent BSTKA using the ROSA robotic system. Outcomes were assessed preoperatively, at three months, and at two years using the Knee Injury and Osteoarthritis Outcome Score (KOOS), Timed Up and Go (TUG) test, hand-held dynamometry, weight-bearing measurement, and wearable inertial measurement unit (IMU) sensors for gait analysis. KOOS scores exceeded minimal clinically important thresholds in all subscales. TUG improved by 24.1% and postural symmetry was restored (49.1% L/50.9% R). However, severe quadriceps strength asymmetry (symmetry index: 43.4%) emerged at two years, with the left limb declining by 16.1% from its three-month peak. The acceleration of the center of mass (CoM), estimated from the sacral-mounted IMU, reached 0.397 g. However, the clinical significance of this value could not be established from the available data, and no universally accepted normative threshold for sacral-estimated CoM acceleration during walking was identified. Fibula acceleration asymmetry persisted at 27.7%. Robotic-assisted BSTKA yielded excellent clinical outcomes sustained at two years. Objective assessment revealed significant long-term muscular strength and fibular acceleration asymmetry, which was not apparent in subjective scores, highlighting the importance of prolonged symmetrical strength training beyond standard rehabilitation.",
-   "doi": "10.7759/cureus.120966",
-   "pubtypes": [
-    "Case Reports",
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43169479/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43167882",
-   "title": "Effects of adding gait retraining with visual feedback to resistance-balance training on kinematics, centers of pressure, and proprioception in individuals with chronic ankle instability: a randomized controlled trial.",
-   "journal": "BMC Sports Sci Med Rehabil",
-   "year": "2026",
-   "authors": [
-    "Abbasi A",
-    "Shojaedin SS",
-    "Hosseini SM"
-   ],
-   "abstract": "Chronic ankle instability (CAI) causes biomechanical alterations and leads to repeated ankle injuries, impairing daily activities and sports performance. Limited evidence exists on the combined effects of gait retraining with visual feedback added to resistance-balance training; however, this combination shows promise in enhancing proprioceptive retraining and recovery in individuals with CAI. This study examined the effects of adding gait retraining with visual feedback to resistance-balance training on kinematics, centers of pressure, and proprioception in individuals with CAI. Forty-five participants with CAI (aged 20-30 years) were randomly assigned to three groups (n\u2009=\u200915 per group): resistance-balance training, resistance-balance training with gait retraining using visual feedback, or control. A force plate (Bertec, USA), motion analyzer (Vicon, UK), and isokinetic device (Biodex, USA) were used to assess outcomes. The experimental groups were trained for eight weeks, three times weekly. Data were analyzed with SPSS and mixed ANOVA. Significant time-by-group interactions were observed for proprioception outcomes, including joint position sense error at 15\u00b0 (p\u2009=\u20090.001, \u03b7\u00b2=0.34) and maximum inversion minus 5\u00b0 (p\u2009=\u20090.007, \u03b7\u00b2=0.21), mediolateral center of pressure displacement (COP-X) (p\u2009=\u20090.001, \u03b7\u00b2=0.42), and walking kinematics, including dorsiflexion (p\u2009=\u20090.001, \u03b7\u00b2=0.33), plantarflexion (p\u2009=\u20090.002, \u03b7\u00b2=0.26), inversion (p\u2009=\u20090.001, \u03b7\u00b2=0.39), eversion (p\u2009=\u20090.001, \u03b7\u00b2=0.28), and step length (p\u2009=\u20090.001, \u03b7\u00b2=0.41). Post-hoc analyses revealed that the significant differences were primarily observed between the training groups and the control group, while significant differences among the training groups were only found for joint position sense error at 15\u00b0. No significant time-by-group interaction was observed for anteroposterior center of pressure displacement (COP-Y) (p\u2009>\u20090.05). Adding gait retraining with visual feedback to resistance-balance training significantly improves proprioception, center of pressure during walking, and ankle kinematics during walking in individuals with CAI, suggesting its potential value in clinical rehabilitation. Future studies should explore long-term effects with larger samples. Iranian Registry of Clinical Trials (IRCT20230910059398N1), registered on 12 April 2024. Available at: https://irct.behdasht.gov.ir .",
-   "doi": "10.1186/s13102-026-02061-5",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43167882/",
-   "matched": [
-    {
-     "id": "ankle-instability-mechanism",
-     "label": "Chronic ankle instability \u2014 mechanisms",
-     "bucket": "research"
-    },
-    {
-     "id": "inversion-kinematics",
-     "label": "Inversion injury kinematics & load paths",
-     "bucket": "research"
-    }
-   ],
-   "is_new": true,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43169475",
-   "title": "Nurse-in-the-Loop clinical intelligence for sports-injury rehabilitation: a human-centered nursing mediation framework.",
-   "journal": "Front Public Health",
-   "year": "2026",
-   "authors": [
-    "Zhou D",
-    "Li J",
-    "Chen X",
-    "Chen G",
-    "et al."
-   ],
-   "abstract": "Sports-injury rehabilitation spans hospital, home, community, and sport settings, where symptoms, function, and adherence may change between scheduled assessments. Wearable sensors, computer vision, and artificial intelligence can extend monitoring beyond clinical encounters, but their outputs do not independently establish clinical meaning or appropriate action. To address this gap, this conceptual narrative review draws on targeted literature searches and iterative evidence mapping to propose a Nurse-in-the-Loop framework for multidisciplinary sports-injury rehabilitation. The framework organizes established nursing functions into three interacting modes: Clinical Monitoring-Contextualization, Implementation Support-Coaching, and Coordination-Escalation. Together, these modes define a pathway from data-quality verification and patient-context interpretation to implementation support for agreed rehabilitation plans, coordinated escalation, and reassessment, while preserving professional boundaries. By linking longitudinal digital information with accountable clinical actions across care settings, the framework provides an operational basis for developing and evaluating human-centered, digitally supported rehabilitation pathways. As the integrated framework remains conceptual, its feasibility, safety, and clinical effectiveness require prospective evaluation.",
-   "doi": "10.3389/fpubh.2026.1983528",
+   "abstract": "Triboelectric nanogenerators (TENGs) are a rapidly developing technology that converts mechanical energy into electricity. The ability to generate sensing signals directly from movement, together with high sensitivity and mechanical flexibility, makes TENGs promising wearable sensors for sports and health management. This review introduces the operating principles and five working modes of TENGs, then examines the use of TENG-based sensors for action recognition, injury monitoring and protection, as well as rehabilitation assessment. Representative examples cover running, tai chi and badminton, as well as the monitoring of joint sprains, anterior cruciate ligament injuries and gait abnormalities. Particular attention is given to the materials, device designs and sensing performance reported for these applications, linking technological developments to specific monitoring needs. The review also discusses current limitations in environmental tolerance, biocompatibility and integration with machine learning that constrain practical use. Future directions focus on improving environmental adaptability, integrating multimodal sensing technologies and supporting personalized health management. By bringing these applications and challenges together, this review provides a reference for developing TENG-based wearable sensors for action recognition, injury prevention and rehabilitation assessment.",
+   "doi": "10.3390/ma19235097",
    "pubtypes": [
     "Journal Article",
     "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43169475/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43174722/",
    "matched": [
     {
      "id": "wearable-prevention",
@@ -186,27 +99,27 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43172795",
-   "title": "Workplace tripping risk identification via millimeter-wave radar-based contactless gait analysis.",
-   "journal": "J Safety Res",
+   "pmid": "43177023",
+   "title": "Validation of View-Specific Markerless Motion Analysis for Lower-Extremity Kinematics After Anterior Cruciate Ligament Reconstruction.",
+   "journal": "Sensors (Basel)",
    "year": "2026",
    "authors": [
-    "Wang L",
-    "Zhang M",
-    "Han S",
-    "Zhang J",
+    "Tanaka A",
+    "Ogasawara I",
+    "Tsujii A",
+    "Kinoshita S",
     "et al."
    ],
-   "abstract": "Trips arising from gait instability constitute a leading cause of nonfatal injury on complex construction sites. Reliable detection of pre-trip gait perturbations is essential for mitigating tripping risk. Previous wearable sensor methods require direct contact with workers and may be inconvenient for continuous monitoring, whereas vision-based methods are sensitive to lighting conditions and raise privacy concerns. To address these limitations, this study investigates non-contact millimeter wave (mmw) radar for identifying tripping risk levels in construction. Gait data were collected during controlled tripping experiments in a simulated construction environment across multiple ranges and angles. Tripping risk levels were assigned based on participants' post-trial perceived instability, with synchronized video records used to verify the corresponding postural responses. The micro-Doppler method was adopted to process raw data and generate time-frequency (T-F) spectrograms. A Convolutional Neural Network-Long Short-Term Memory (CNN-LSTM) network was then developed to explore the nonlinear relationship between T-F spectrograms and tripping risk levels. The CNN-LSTM network achieved an accuracy of 95.1% and outperformed the baseline and ablation models, indicating that velocity domain feature extraction and temporal sequence modeling jointly contribute to tripping risk identification. Moreover, mmw radar effectively identified multiple tripping risk levels at different distances and angles, with all evaluation metrics exceeding 90%. This study facilitates construction site safety management and inspection by providing a convenient, non-contact, and privacy-preserving solution for identifying workplace tripping risk.",
-   "doi": "10.1016/j.jsr.2026.10.003",
+   "abstract": "Accurate evaluation of lower-extremity kinematics after anterior cruciate ligament (ACL) reconstruction is important for return-to-sport assessment. Markerless motion capture offers a portable alternative to optical motion capture, but its accuracy across joint rotations and tasks remains uncertain. We compared a markerless system (SPLYZA Motion) with optical motion capture (OptiTrack) during single-leg squat (SQ; 15 patients) and single-leg drop-jump landing (DJL; seven patients) after ACL reconstruction. Sagittal- and frontal-plane angles were analyzed from lateral and anterior camera views, respectively; thus, accuracy reflects view-specific conditions. Root mean square error (RMSE), intraclass correlation coefficients (ICC(A,1)) for range of motion (ROM), and waveform Pearson correlations (r) were evaluated for five joint rotations. Without offset correction, ICC values were 0.78-0.93 for hip and knee flexion/extension, 0.47-0.79 for ankle dorsiflexion/plantarflexion, and 0.03-0.30 for hip adduction/abduction and knee varus/valgus. Pearson's r values were 0.77-0.99 for sagittal-plane rotations and 0.07-0.58 for frontal-plane rotations. Trial-specific offset correction reduced RMSE without changing ROM-based ICC, but the RMSE improvement was largely lost when offsets were estimated from other participants. Markerless analysis shows clinical potential for sagittal-plane ROM during SQ and hip flexion/extension during DJL, whereas other measurements, particularly frontal-plane ROM, require caution.",
+   "doi": "10.3390/s26237436",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43172795/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43177023/",
    "matched": [
     {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
      "bucket": "fieldnotes"
     }
    ],
@@ -257,6 +170,31 @@
     "Review"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43121521/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43170933",
+   "title": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment.",
+   "journal": "Discov Nano",
+   "year": "2026",
+   "authors": [
+    "Cai J",
+    "Zhang Z"
+   ],
+   "abstract": "Flexible self-powered sensors are highly desirable for real-time biomechanical monitoring and injury prevention in sports applications. Herein, we propose a SA: PAm/CuNPs-18 hydrogel based triboelectric nanogenerator (SA-TENG) for running gait perception and injury risk assessment. A double-network conductive hydrogel functions as a flexible electrode, while FEP and PMMA act as the triboelectric pair. Benefiting from covalent crosslinking, Ca2+-mediated ionic coordination, hydrogen bonding, and nanoparticle-enhanced conductive pathways, the hydrogel exhibits excellent stretchability, mechanical robustness, and stable conductivity under repeated deformation. Under a load of 6\u00a0N at 4\u00a0Hz, the SA-TENG delivers a peak open-circuit voltage (VOC) of 30.1\u00a0V, a short-circuit current (ISC) of 7.1 \u00b5A, and a transferred charge (QSC) of 16.1 nC. The device maintains stable output under varying frequencies, separation distances, humidity levels, and prolonged cyclic operation. Integrated into footwear and attached to joints, the SA-TENG clearly differentiates walking, running, and jumping, and identifies gait asymmetry under injury conditions. This work provides a robust self-powered platform for continuous gait monitoring and quantitative injury risk evaluation.",
+   "doi": "10.1186/s11671-026-05115-2",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43170933/",
    "matched": [
     {
      "id": "wearable-prevention",
@@ -771,6 +709,35 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43169479",
+   "title": "Discordance Between Patient-Reported and Objective Functional Recovery Two Years After Simultaneous Bilateral Robotic-Assisted Total Knee Arthroplasty: A Case Report.",
+   "journal": "Cureus",
+   "year": "2026",
+   "authors": [
+    "Koukoulias D",
+    "Tsaklis PV",
+    "Kenanidis E",
+    "Potoupnis ME",
+    "et al."
+   ],
+   "abstract": "Bilateral simultaneous total knee arthroplasty (BSTKA) offers advantages including single anesthesia and reduced recovery time, yet long-term objective outcomes with robotic assistance remain incompletely established. This case report evaluates two-year functional, patient-reported, and objective biomechanical outcomes following robotic-assisted BSTKA. A 58-year-old male with end-stage bilateral knee osteoarthritis underwent BSTKA using the ROSA robotic system. Outcomes were assessed preoperatively, at three months, and at two years using the Knee Injury and Osteoarthritis Outcome Score (KOOS), Timed Up and Go (TUG) test, hand-held dynamometry, weight-bearing measurement, and wearable inertial measurement unit (IMU) sensors for gait analysis. KOOS scores exceeded minimal clinically important thresholds in all subscales. TUG improved by 24.1% and postural symmetry was restored (49.1% L/50.9% R). However, severe quadriceps strength asymmetry (symmetry index: 43.4%) emerged at two years, with the left limb declining by 16.1% from its three-month peak. The acceleration of the center of mass (CoM), estimated from the sacral-mounted IMU, reached 0.397 g. However, the clinical significance of this value could not be established from the available data, and no universally accepted normative threshold for sacral-estimated CoM acceleration during walking was identified. Fibula acceleration asymmetry persisted at 27.7%. Robotic-assisted BSTKA yielded excellent clinical outcomes sustained at two years. Objective assessment revealed significant long-term muscular strength and fibular acceleration asymmetry, which was not apparent in subjective scores, highlighting the importance of prolonged symmetrical strength training beyond standard rehabilitation.",
+   "doi": "10.7759/cureus.120966",
+   "pubtypes": [
+    "Case Reports",
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169479/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43125690",
    "title": "Distal muscle co-contraction, proximal joint stiffness, and joint moments during jump landing-cutting with cognitive loading in chronic ankle instability.",
    "journal": "Gait Posture",
@@ -799,34 +766,6 @@
    "bucket": "research"
   },
   {
-   "pmid": "43017701",
-   "title": "Does six weeks of neuromuscular training lead to fewer lower limb injuries in New Zealand Army recruits? A cluster RCT.",
-   "journal": "J Mil Veteran Fam Health",
-   "year": "2026",
-   "authors": [
-    "Hall N",
-    "Kuys S",
-    "Brown M",
-    "Beck B",
-    "et al."
-   ],
-   "abstract": "Neuromuscular training can help to prevent musculoskeletal injury among sports populations; however, it requires further investigation with military recruits. This study investigated whether six weeks of neuromuscular training, compared with usual training, leads to fewer lower limb injuries among New Zealand Army recruits undertaking basic training. This double-blind cluster-randomized controlled trial included army recruits from two consecutive intakes. Recruits received six weeks of neuromuscular or usual training two to five times per week. The primary outcome was incidence of lower limb injuries during basic training. Secondary outcomes included total health care encounters for injury, occupational endpoint achieved, and accumulated light-duty days because of injury. Participants were 248 recruits (228 males, 20 females, mean age 20.28 years). Cumulative injury incidence in the control and neuromuscular training groups was 63.2% and 52.8%, respectively (p = 0.10). There was no between-groups difference in average number of injuries per recruit (control, 1.31, intervention, 1.10, p = 0.22). Average total health care encounters for injury per recruit was higher in the control group (control, mean 4.83 intervention, mean 3.45, p = 0.041). No statistically significant difference was found in occupational endpoint achieved (p = 0.21). Accumulated light-duty days totaled 964 and 725 in the control and intervention groups respectively (p = 0.10). Simple, low-cost neuromuscular lower limb exercises did not change overall injury incidence but lowered number of health care encounters for injuries sustained by New Zealand Army recruits during basic training.",
-   "doi": "10.1093/milmed/usaa027",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43017701/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43164425",
    "title": "Early-Phase Biomechanics of Ecologically Enhanced Single-Leg Jump-Header Landings in Male ACL-Reconstructed and Uninjured Soccer Players.",
    "journal": "Scand J Med Sci Sports",
@@ -853,6 +792,37 @@
    ],
    "is_new": false,
    "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43167882",
+   "title": "Effects of adding gait retraining with visual feedback to resistance-balance training on kinematics, centers of pressure, and proprioception in individuals with chronic ankle instability: a randomized controlled trial.",
+   "journal": "BMC Sports Sci Med Rehabil",
+   "year": "2026",
+   "authors": [
+    "Abbasi A",
+    "Shojaedin SS",
+    "Hosseini SM"
+   ],
+   "abstract": "Chronic ankle instability (CAI) causes biomechanical alterations and leads to repeated ankle injuries, impairing daily activities and sports performance. Limited evidence exists on the combined effects of gait retraining with visual feedback added to resistance-balance training; however, this combination shows promise in enhancing proprioceptive retraining and recovery in individuals with CAI. This study examined the effects of adding gait retraining with visual feedback to resistance-balance training on kinematics, centers of pressure, and proprioception in individuals with CAI. Forty-five participants with CAI (aged 20-30 years) were randomly assigned to three groups (n\u2009=\u200915 per group): resistance-balance training, resistance-balance training with gait retraining using visual feedback, or control. A force plate (Bertec, USA), motion analyzer (Vicon, UK), and isokinetic device (Biodex, USA) were used to assess outcomes. The experimental groups were trained for eight weeks, three times weekly. Data were analyzed with SPSS and mixed ANOVA. Significant time-by-group interactions were observed for proprioception outcomes, including joint position sense error at 15\u00b0 (p\u2009=\u20090.001, \u03b7\u00b2=0.34) and maximum inversion minus 5\u00b0 (p\u2009=\u20090.007, \u03b7\u00b2=0.21), mediolateral center of pressure displacement (COP-X) (p\u2009=\u20090.001, \u03b7\u00b2=0.42), and walking kinematics, including dorsiflexion (p\u2009=\u20090.001, \u03b7\u00b2=0.33), plantarflexion (p\u2009=\u20090.002, \u03b7\u00b2=0.26), inversion (p\u2009=\u20090.001, \u03b7\u00b2=0.39), eversion (p\u2009=\u20090.001, \u03b7\u00b2=0.28), and step length (p\u2009=\u20090.001, \u03b7\u00b2=0.41). Post-hoc analyses revealed that the significant differences were primarily observed between the training groups and the control group, while significant differences among the training groups were only found for joint position sense error at 15\u00b0. No significant time-by-group interaction was observed for anteroposterior center of pressure displacement (COP-Y) (p\u2009>\u20090.05). Adding gait retraining with visual feedback to resistance-balance training significantly improves proprioception, center of pressure during walking, and ankle kinematics during walking in individuals with CAI, suggesting its potential value in clinical rehabilitation. Future studies should explore long-term effects with larger samples. Iranian Registry of Clinical Trials (IRCT20230910059398N1), registered on 12 April 2024. Available at: https://irct.behdasht.gov.ir .",
+   "doi": "10.1186/s13102-026-02061-5",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43167882/",
+   "matched": [
+    {
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
+     "bucket": "research"
+    },
+    {
+     "id": "inversion-kinematics",
+     "label": "Inversion injury kinematics & load paths",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
   },
   {
    "pmid": "43138764",
@@ -1670,6 +1640,35 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43169475",
+   "title": "Nurse-in-the-Loop clinical intelligence for sports-injury rehabilitation: a human-centered nursing mediation framework.",
+   "journal": "Front Public Health",
+   "year": "2026",
+   "authors": [
+    "Zhou D",
+    "Li J",
+    "Chen X",
+    "Chen G",
+    "et al."
+   ],
+   "abstract": "Sports-injury rehabilitation spans hospital, home, community, and sport settings, where symptoms, function, and adherence may change between scheduled assessments. Wearable sensors, computer vision, and artificial intelligence can extend monitoring beyond clinical encounters, but their outputs do not independently establish clinical meaning or appropriate action. To address this gap, this conceptual narrative review draws on targeted literature searches and iterative evidence mapping to propose a Nurse-in-the-Loop framework for multidisciplinary sports-injury rehabilitation. The framework organizes established nursing functions into three interacting modes: Clinical Monitoring-Contextualization, Implementation Support-Coaching, and Coordination-Escalation. Together, these modes define a pathway from data-quality verification and patient-context interpretation to implementation support for agreed rehabilitation plans, coordinated escalation, and reassessment, while preserving professional boundaries. By linking longitudinal digital information with accountable clinical actions across care settings, the framework provides an operational basis for developing and evaluating human-centered, digitally supported rehabilitation pathways. As the integrated framework remains conceptual, its feasibility, safety, and clinical effectiveness require prospective evaluation.",
+   "doi": "10.3389/fpubh.2026.1983528",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43169475/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43063934",
    "title": "Optimal Wearing Position of Accelerometers for Monitoring Energy Expenditure in Tennis.",
    "journal": "Int J Sports Physiol Perform",
@@ -1799,34 +1798,6 @@
     {
      "id": "actuation-assistive",
      "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43017539",
-   "title": "Physical Examination of Chronic Ankle Instability: Current Concepts.",
-   "journal": "Orthop Res Rev",
-   "year": "2026",
-   "authors": [
-    "Lopes R",
-    "D'Hooghe P",
-    "Padiolleau G",
-    "Carrozzo A"
-   ],
-   "abstract": "Chronic ankle instability is a common condition with a substantial public health burden. When non-operative treatment fails, surgery should address both the ligament injury and associated lesions. Their identification relies on a comprehensive physical examination, which remains challenging and has limited reproducibility. This narrative Current Concepts review summarizes the mechanical and structural physical examination findings, the clinical tests used to assess the lateral ligament complex, medial ligamentous structures, the distal tibiofibular syndesmosis, the subtalar joint, associated impingement lesions, and generalized joint hypermobility, that inform surgical planning. For the lateral ligament complex, the anterior drawer and talar tilt tests demonstrate high specificity but limited sensitivity. Modified maneuvers, including the anterolateral and reverse anterolateral drawer tests, may improve diagnostic accuracy. However, reported reliability and accuracy remain inconsistent, and no single test is both highly sensitive and specific, supporting a bilateral, comparative, multi-test examination. A secondary aim of this review is to evaluate how patient positioning influences examination feasibility. No single position enables complete assessment, and comparative reliability studies are lacking. Based on biomechanical rationale and clinical experience rather than comparative evidence, the prone position may offer practical advantages, allowing a lateral ankle view and isolated subtalar assessment, but these potential advantages have not been confirmed by comparative studies. Current best practice remains a systematic, bilateral examination using complementary tests while recognizing the limitations of each maneuver.",
-   "doi": "10.2147/ORR.S639424",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43017539/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
      "bucket": "fieldnotes"
     }
    ],
@@ -2143,34 +2114,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43019219",
-   "title": "Superior canal dehiscence syndrome alters kinematics of head and postural control during standing.",
-   "journal": "Sci Rep",
-   "year": "2026",
-   "authors": [
-    "Aryan R",
-    "Millar JL",
-    "Carey JP",
-    "Schubert MC",
-    "et al."
-   ],
-   "abstract": "Superior canal dehiscence syndrome (SCDS) is a peripheral vestibular disorder caused by a defect in the bony roof of the superior semicircular canal that alters inner-ear mechanics and produces abnormal vestibular stimulation and imbalance. Although postural instability is a prominent complaint in SCDS, how this disorder alters the kinematics of standing balance remains unclear. Here, we quantified how unilateral SCDS affects head and postural control during quiet standing using wearable inertial measurement units (IMUs). Angular velocities and linear accelerations were recorded from head and waist IMUs, enabling measurement of six-dimensional kinematics during seven standing balance tasks that systematically varied visual input and surface compliance. These measures revealed greater range and variability of head and waist motion in individuals with SCDS than in controls, indicating reduced stability during quiet standing. Group differences were greatest when visual and somatosensory feedback were degraded (e.g., standing on a foam surface with eyes closed), conditions that increase reliance on vestibular cues. Between-group differences were most consistently observed in pitch and roll kinematics, with increased yaw variability in several tasks. Variability in yaw head velocity correlated with oscillopsia and persistent postural-perceptual dizziness, whereas variability of waist vertical acceleration and yaw velocity mainly correlated with greater contra-lesional amplitude of cervical vestibular myogenic potential and impaired gait function, respectively. Global kinematic scores derived from IMU data significantly differentiated individuals with SCDS from healthy controls. Together, these findings demonstrate that unilateral SCDS produces multiplanar balance impairments, and that wearable kinematic analysis may provide a sensitive approach for quantifying postural instability and identifying underlying mechanisms of balance difficulties, complementing current standard functional balance assessments. In addition, our findings have the potential to inform future balance rehabilitation and fall prevention research in individuals with SCDS. The online version contains supplementary material available at https://doi.org/10.1038/s41598-026-63082-1.",
-   "doi": "10.1038/s41598-026-63082-1",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43019219/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43075119",
    "title": "Surgically treated major lower-extremity tendon injuries in NBA players: a selected public-source case series.",
    "journal": "Front Sports Act Living",
@@ -2441,6 +2384,34 @@
     "Review"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43129382/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43172795",
+   "title": "Workplace tripping risk identification via millimeter-wave radar-based contactless gait analysis.",
+   "journal": "J Safety Res",
+   "year": "2026",
+   "authors": [
+    "Wang L",
+    "Zhang M",
+    "Han S",
+    "Zhang J",
+    "et al."
+   ],
+   "abstract": "Trips arising from gait instability constitute a leading cause of nonfatal injury on complex construction sites. Reliable detection of pre-trip gait perturbations is essential for mitigating tripping risk. Previous wearable sensor methods require direct contact with workers and may be inconvenient for continuous monitoring, whereas vision-based methods are sensitive to lighting conditions and raise privacy concerns. To address these limitations, this study investigates non-contact millimeter wave (mmw) radar for identifying tripping risk levels in construction. Gait data were collected during controlled tripping experiments in a simulated construction environment across multiple ranges and angles. Tripping risk levels were assigned based on participants' post-trial perceived instability, with synchronized video records used to verify the corresponding postural responses. The micro-Doppler method was adopted to process raw data and generate time-frequency (T-F) spectrograms. A Convolutional Neural Network-Long Short-Term Memory (CNN-LSTM) network was then developed to explore the nonlinear relationship between T-F spectrograms and tripping risk levels. The CNN-LSTM network achieved an accuracy of 95.1% and outperformed the baseline and ablation models, indicating that velocity domain feature extraction and temporal sequence modeling jointly contribute to tripping risk identification. Moreover, mmw radar effectively identified multiple tripping risk levels at different distances and angles, with all evaluation metrics exceeding 90%. This study facilitates construction site safety management and inspection by providing a convenient, non-contact, and privacy-preserving solution for identifying workplace tripping risk.",
+   "doi": "10.1016/j.jsr.2026.10.003",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43172795/",
    "matched": [
     {
      "id": "wearable-prevention",

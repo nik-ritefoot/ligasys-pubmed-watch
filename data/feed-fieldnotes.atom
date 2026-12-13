@@ -3,8 +3,28 @@
   <title>LigaSys — PubMed Watch (Field Notes)</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-fieldnotes.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-fieldnotes.atom" rel="self"/>
-  <updated>2026-12-12T06:44:06Z</updated>
+  <updated>2026-12-13T05:21:34Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Triboelectric Nanogenerator-Based Wearable Sensors for Sports and Health Management: Advances, Challenges and Perspectives.</title>
+    <id>urn:pmid:43174722</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43174722/" rel="alternate"/>
+    <updated>2026-12-13T05:21:34Z</updated>
+    <published>2026-12-13T05:21:34Z</published>
+    <author><name>Wang J</name></author><author><name>Mao J</name></author><author><name>Mao Y</name></author>
+    <category term="wearable-prevention" label="Wearables &amp; sensors for injury prevention"/><category term="bucket:fieldnotes"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Wang J, Mao J, Mao Y · Materials (Basel) · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Triboelectric nanogenerators (TENGs) are a rapidly developing technology that converts mechanical energy into electricity. The ability to generate sensing signals directly from movement, together with high sensitivity and mechanical flexibility, makes TENGs promising wearable sensors for sports and health management. This review introduces the operating principles and five working modes of TENGs, then examines the use of TENG-based sensors for action recognition, injury monitoring and protection, as well as rehabilitation assessment. Representative examples cover running, tai chi and badminton, as well as the monitoring of joint sprains, anterior cruciate ligament injuries and gait abnormalities. Particular attention is given to the materials, device designs and sensing performance reported for these applications, linking technological developments to specific monitoring needs. The review also discusses current limitations in environmental tolerance, biocompatibility and integration with machine learning that constrain practical use. Future directions focus on improving environmental adaptability, integrating multimodal sensing technologies and supporting personalized health management. By bringing these applications and challenges together, this review provides a reference for developing TENG-based wearable sensors for action recognition, injury prevention and rehabilitation assessment.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.3390/ma19235097&quot;&gt;10.3390/ma19235097&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43174722/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Validation of View-Specific Markerless Motion Analysis for Lower-Extremity Kinematics After Anterior Cruciate Ligament Reconstruction.</title>
+    <id>urn:pmid:43177023</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43177023/" rel="alternate"/>
+    <updated>2026-12-13T05:21:34Z</updated>
+    <published>2026-12-13T05:21:34Z</published>
+    <author><name>Tanaka A</name></author><author><name>Ogasawara I</name></author><author><name>Tsujii A</name></author><author><name>Kinoshita S</name></author><author><name>et al.</name></author>
+    <category term="return-to-play" label="Return-to-play &amp; reinjury risk"/><category term="bucket:fieldnotes"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Tanaka A, Ogasawara I, Tsujii A, Kinoshita S, et al. · Sensors (Basel) · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Accurate evaluation of lower-extremity kinematics after anterior cruciate ligament (ACL) reconstruction is important for return-to-sport assessment. Markerless motion capture offers a portable alternative to optical motion capture, but its accuracy across joint rotations and tasks remains uncertain. We compared a markerless system (SPLYZA Motion) with optical motion capture (OptiTrack) during single-leg squat (SQ; 15 patients) and single-leg drop-jump landing (DJL; seven patients) after ACL reconstruction. Sagittal- and frontal-plane angles were analyzed from lateral and anterior camera views, respectively; thus, accuracy reflects view-specific conditions. Root mean square error (RMSE), intraclass correlation coefficients (ICC(A,1)) for range of motion (ROM), and waveform Pearson correlations (r) were evaluated for five joint rotations. Without offset correction, ICC values were 0.78-0.93 for hip and knee flexion/extension, 0.47-0.79 for ankle dorsiflexion/plantarflexion, and 0.03-0.30 for hip adduction/abduction and knee varus/valgus. Pearson&amp;#x27;s r values were 0.77-0.99 for sagittal-plane rotations and 0.07-0.58 for frontal-plane rotations. Trial-specific offset correction reduced RMSE without changing ROM-based ICC, but the RMSE improvement was largely lost when offsets were estimated from other participants. Markerless analysis shows clinical potential for sagittal-plane ROM during SQ and hip flexion/extension during DJL, whereas other measurements, particularly frontal-plane ROM, require caution.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.3390/s26237436&quot;&gt;10.3390/s26237436&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43177023/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment.</title>
     <id>urn:pmid:43170933</id>

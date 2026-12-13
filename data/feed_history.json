@@ -1,5 +1,53 @@
 [
  {
+  "pmid": "43174722",
+  "title": "Triboelectric Nanogenerator-Based Wearable Sensors for Sports and Health Management: Advances, Challenges and Perspectives.",
+  "journal": "Materials (Basel)",
+  "year": "2026",
+  "authors": [
+   "Wang J",
+   "Mao J",
+   "Mao Y"
+  ],
+  "abstract": "Triboelectric nanogenerators (TENGs) are a rapidly developing technology that converts mechanical energy into electricity. The ability to generate sensing signals directly from movement, together with high sensitivity and mechanical flexibility, makes TENGs promising wearable sensors for sports and health management. This review introduces the operating principles and five working modes of TENGs, then examines the use of TENG-based sensors for action recognition, injury monitoring and protection, as well as rehabilitation assessment. Representative examples cover running, tai chi and badminton, as well as the monitoring of joint sprains, anterior cruciate ligament injuries and gait abnormalities. Particular attention is given to the materials, device designs and sensing performance reported for these applications, linking technological developments to specific monitoring needs. The review also discusses current limitations in environmental tolerance, biocompatibility and integration with machine learning that constrain practical use. Future directions focus on improving environmental adaptability, integrating multimodal sensing technologies and supporting personalized health management. By bringing these applications and challenges together, this review provides a reference for developing TENG-based wearable sensors for action recognition, injury prevention and rehabilitation assessment.",
+  "doi": "10.3390/ma19235097",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43174722/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-13T05:21:34Z"
+ },
+ {
+  "pmid": "43177023",
+  "title": "Validation of View-Specific Markerless Motion Analysis for Lower-Extremity Kinematics After Anterior Cruciate Ligament Reconstruction.",
+  "journal": "Sensors (Basel)",
+  "year": "2026",
+  "authors": [
+   "Tanaka A",
+   "Ogasawara I",
+   "Tsujii A",
+   "Kinoshita S",
+   "et al."
+  ],
+  "abstract": "Accurate evaluation of lower-extremity kinematics after anterior cruciate ligament (ACL) reconstruction is important for return-to-sport assessment. Markerless motion capture offers a portable alternative to optical motion capture, but its accuracy across joint rotations and tasks remains uncertain. We compared a markerless system (SPLYZA Motion) with optical motion capture (OptiTrack) during single-leg squat (SQ; 15 patients) and single-leg drop-jump landing (DJL; seven patients) after ACL reconstruction. Sagittal- and frontal-plane angles were analyzed from lateral and anterior camera views, respectively; thus, accuracy reflects view-specific conditions. Root mean square error (RMSE), intraclass correlation coefficients (ICC(A,1)) for range of motion (ROM), and waveform Pearson correlations (r) were evaluated for five joint rotations. Without offset correction, ICC values were 0.78-0.93 for hip and knee flexion/extension, 0.47-0.79 for ankle dorsiflexion/plantarflexion, and 0.03-0.30 for hip adduction/abduction and knee varus/valgus. Pearson's r values were 0.77-0.99 for sagittal-plane rotations and 0.07-0.58 for frontal-plane rotations. Trial-specific offset correction reduced RMSE without changing ROM-based ICC, but the RMSE improvement was largely lost when offsets were estimated from other participants. Markerless analysis shows clinical potential for sagittal-plane ROM during SQ and hip flexion/extension during DJL, whereas other measurements, particularly frontal-plane ROM, require caution.",
+  "doi": "10.3390/s26237436",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43177023/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-13T05:21:34Z"
+ },
+ {
   "pmid": "43170933",
   "title": "A flexible hydrogel triboelectric nanogenerator for self-powered running gait monitoring and injury risk assessment.",
   "journal": "Discov Nano",
