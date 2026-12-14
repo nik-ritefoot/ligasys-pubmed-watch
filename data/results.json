@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T05:21:34+00:00",
+ "generated": "2026-12-14T04:33:58+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,61 +65,34 @@
   }
  ],
  "counts": {
-  "total": 85,
-  "new": 2,
+  "total": 86,
+  "new": 1,
   "research": 19,
-  "fieldnotes": 66
+  "fieldnotes": 67
  },
  "records": [
   {
-   "pmid": "43174722",
-   "title": "Triboelectric Nanogenerator-Based Wearable Sensors for Sports and Health Management: Advances, Challenges and Perspectives.",
-   "journal": "Materials (Basel)",
+   "pmid": "43180398",
+   "title": "The burden of foot, ankle, and lower leg fractures in Germany: nationwide age- and sex-stratified incidence trends using statutory health insurance data.",
+   "journal": "Arch Orthop Trauma Surg",
    "year": "2026",
    "authors": [
-    "Wang J",
-    "Mao J",
-    "Mao Y"
-   ],
-   "abstract": "Triboelectric nanogenerators (TENGs) are a rapidly developing technology that converts mechanical energy into electricity. The ability to generate sensing signals directly from movement, together with high sensitivity and mechanical flexibility, makes TENGs promising wearable sensors for sports and health management. This review introduces the operating principles and five working modes of TENGs, then examines the use of TENG-based sensors for action recognition, injury monitoring and protection, as well as rehabilitation assessment. Representative examples cover running, tai chi and badminton, as well as the monitoring of joint sprains, anterior cruciate ligament injuries and gait abnormalities. Particular attention is given to the materials, device designs and sensing performance reported for these applications, linking technological developments to specific monitoring needs. The review also discusses current limitations in environmental tolerance, biocompatibility and integration with machine learning that constrain practical use. Future directions focus on improving environmental adaptability, integrating multimodal sensing technologies and supporting personalized health management. By bringing these applications and challenges together, this review provides a reference for developing TENG-based wearable sensors for action recognition, injury prevention and rehabilitation assessment.",
-   "doi": "10.3390/ma19235097",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43174722/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43177023",
-   "title": "Validation of View-Specific Markerless Motion Analysis for Lower-Extremity Kinematics After Anterior Cruciate Ligament Reconstruction.",
-   "journal": "Sensors (Basel)",
-   "year": "2026",
-   "authors": [
-    "Tanaka A",
-    "Ogasawara I",
-    "Tsujii A",
-    "Kinoshita S",
+    "Gerhardinger K",
+    "Popp D",
+    "Klute L",
+    "Krueckel J",
     "et al."
    ],
-   "abstract": "Accurate evaluation of lower-extremity kinematics after anterior cruciate ligament (ACL) reconstruction is important for return-to-sport assessment. Markerless motion capture offers a portable alternative to optical motion capture, but its accuracy across joint rotations and tasks remains uncertain. We compared a markerless system (SPLYZA Motion) with optical motion capture (OptiTrack) during single-leg squat (SQ; 15 patients) and single-leg drop-jump landing (DJL; seven patients) after ACL reconstruction. Sagittal- and frontal-plane angles were analyzed from lateral and anterior camera views, respectively; thus, accuracy reflects view-specific conditions. Root mean square error (RMSE), intraclass correlation coefficients (ICC(A,1)) for range of motion (ROM), and waveform Pearson correlations (r) were evaluated for five joint rotations. Without offset correction, ICC values were 0.78-0.93 for hip and knee flexion/extension, 0.47-0.79 for ankle dorsiflexion/plantarflexion, and 0.03-0.30 for hip adduction/abduction and knee varus/valgus. Pearson's r values were 0.77-0.99 for sagittal-plane rotations and 0.07-0.58 for frontal-plane rotations. Trial-specific offset correction reduced RMSE without changing ROM-based ICC, but the RMSE improvement was largely lost when offsets were estimated from other participants. Markerless analysis shows clinical potential for sagittal-plane ROM during SQ and hip flexion/extension during DJL, whereas other measurements, particularly frontal-plane ROM, require caution.",
-   "doi": "10.3390/s26237436",
+   "abstract": "Fractures of the foot, ankle, and lower leg are among the most frequent musculoskeletal injuries, yet German epidemiologic data derive largely from inpatient cohorts and underrepresent nonoperatively managed cases. We quantified their nationwide burden from 2015 to 2022 using outpatient statutory health insurance data. This was a retrospective analysis of nationwide outpatient billing data from the Central Institute for Statutory Health Insurance Physicians (ZI), covering approximately 88% of the German population. All ICD-10 diagnoses of the lower leg, ankle, and foot (S82.3-S82.9, S92.0-S92.9) from 2015 to 2022 were included; identical diagnoses repeated within 4 quarters were excluded. Incidence was calculated per 100,000 inhabitants using Federal Statistical Office population data and analyzed by anatomic site, age, and sex. Overall, 4,132,848 fractures were identified. In 2022, 540,929 were recorded (incidence 641.22/100,000; +6.04% since 2015). Foot fractures accounted for 62.0% and lower leg/ankle fractures for 38.0%; the most frequent were lesser-toe (150.11), metatarsal (116.75), and lateral malleolar (92.32) fractures. Resolved across individual age bands, the rise was driven predominantly by patients aged 50 to 64 years (+\u200914.6%; 55.6% of the net increase), whereas incidence changed little in those 65 years or older (+\u20092.5%) and declined in children and adolescents. Only 22.2% of cases occurred in patients aged 65 years or older (incidence ratio 65 years or older/younger than 65 years: 1.00). Incidence was higher in women (732.29 vs. 547.44/100,000; ratio 1.34). A transient 6.9% decline occurred in 2020. Foot, ankle, and lower leg fractures impose a substantial, gradually rising burden that affects working-age and older adults comparably, with the increase concentrated in late-working-age adults and a gradient from forefoot injuries in the young to ankle fractures in older adults. Outpatient data complement inpatient registries for epidemiologic and health-policy planning.",
+   "doi": "10.1007/s00402-026-06590-z",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43177023/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180398/",
    "matched": [
     {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
      "bucket": "fieldnotes"
     }
    ],
@@ -2256,6 +2229,33 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43174722",
+   "title": "Triboelectric Nanogenerator-Based Wearable Sensors for Sports and Health Management: Advances, Challenges and Perspectives.",
+   "journal": "Materials (Basel)",
+   "year": "2026",
+   "authors": [
+    "Wang J",
+    "Mao J",
+    "Mao Y"
+   ],
+   "abstract": "Triboelectric nanogenerators (TENGs) are a rapidly developing technology that converts mechanical energy into electricity. The ability to generate sensing signals directly from movement, together with high sensitivity and mechanical flexibility, makes TENGs promising wearable sensors for sports and health management. This review introduces the operating principles and five working modes of TENGs, then examines the use of TENG-based sensors for action recognition, injury monitoring and protection, as well as rehabilitation assessment. Representative examples cover running, tai chi and badminton, as well as the monitoring of joint sprains, anterior cruciate ligament injuries and gait abnormalities. Particular attention is given to the materials, device designs and sensing performance reported for these applications, linking technological developments to specific monitoring needs. The review also discusses current limitations in environmental tolerance, biocompatibility and integration with machine learning that constrain practical use. Future directions focus on improving environmental adaptability, integrating multimodal sensing technologies and supporting personalized health management. By bringing these applications and challenges together, this review provides a reference for developing TENG-based wearable sensors for action recognition, injury prevention and rehabilitation assessment.",
+   "doi": "10.3390/ma19235097",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43174722/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43094659",
    "title": "Trustworthy AI for multimodal load-response modelling in team sports: a scoping review and full-text validation audit.",
    "journal": "Front Sports Act Living",
@@ -2276,6 +2276,34 @@
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43177023",
+   "title": "Validation of View-Specific Markerless Motion Analysis for Lower-Extremity Kinematics After Anterior Cruciate Ligament Reconstruction.",
+   "journal": "Sensors (Basel)",
+   "year": "2026",
+   "authors": [
+    "Tanaka A",
+    "Ogasawara I",
+    "Tsujii A",
+    "Kinoshita S",
+    "et al."
+   ],
+   "abstract": "Accurate evaluation of lower-extremity kinematics after anterior cruciate ligament (ACL) reconstruction is important for return-to-sport assessment. Markerless motion capture offers a portable alternative to optical motion capture, but its accuracy across joint rotations and tasks remains uncertain. We compared a markerless system (SPLYZA Motion) with optical motion capture (OptiTrack) during single-leg squat (SQ; 15 patients) and single-leg drop-jump landing (DJL; seven patients) after ACL reconstruction. Sagittal- and frontal-plane angles were analyzed from lateral and anterior camera views, respectively; thus, accuracy reflects view-specific conditions. Root mean square error (RMSE), intraclass correlation coefficients (ICC(A,1)) for range of motion (ROM), and waveform Pearson correlations (r) were evaluated for five joint rotations. Without offset correction, ICC values were 0.78-0.93 for hip and knee flexion/extension, 0.47-0.79 for ankle dorsiflexion/plantarflexion, and 0.03-0.30 for hip adduction/abduction and knee varus/valgus. Pearson's r values were 0.77-0.99 for sagittal-plane rotations and 0.07-0.58 for frontal-plane rotations. Trial-specific offset correction reduced RMSE without changing ROM-based ICC, but the RMSE improvement was largely lost when offsets were estimated from other participants. Markerless analysis shows clinical potential for sagittal-plane ROM during SQ and hip flexion/extension during DJL, whereas other measurements, particularly frontal-plane ROM, require caution.",
+   "doi": "10.3390/s26237436",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43177023/",
+   "matched": [
+    {
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
      "bucket": "fieldnotes"
     }
    ],

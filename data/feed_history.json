@@ -1,5 +1,30 @@
 [
  {
+  "pmid": "43180398",
+  "title": "The burden of foot, ankle, and lower leg fractures in Germany: nationwide age- and sex-stratified incidence trends using statutory health insurance data.",
+  "journal": "Arch Orthop Trauma Surg",
+  "year": "2026",
+  "authors": [
+   "Gerhardinger K",
+   "Popp D",
+   "Klute L",
+   "Krueckel J",
+   "et al."
+  ],
+  "abstract": "Fractures of the foot, ankle, and lower leg are among the most frequent musculoskeletal injuries, yet German epidemiologic data derive largely from inpatient cohorts and underrepresent nonoperatively managed cases. We quantified their nationwide burden from 2015 to 2022 using outpatient statutory health insurance data. This was a retrospective analysis of nationwide outpatient billing data from the Central Institute for Statutory Health Insurance Physicians (ZI), covering approximately 88% of the German population. All ICD-10 diagnoses of the lower leg, ankle, and foot (S82.3-S82.9, S92.0-S92.9) from 2015 to 2022 were included; identical diagnoses repeated within 4 quarters were excluded. Incidence was calculated per 100,000 inhabitants using Federal Statistical Office population data and analyzed by anatomic site, age, and sex. Overall, 4,132,848 fractures were identified. In 2022, 540,929 were recorded (incidence 641.22/100,000; +6.04% since 2015). Foot fractures accounted for 62.0% and lower leg/ankle fractures for 38.0%; the most frequent were lesser-toe (150.11), metatarsal (116.75), and lateral malleolar (92.32) fractures. Resolved across individual age bands, the rise was driven predominantly by patients aged 50 to 64 years (+\u200914.6%; 55.6% of the net increase), whereas incidence changed little in those 65 years or older (+\u20092.5%) and declined in children and adolescents. Only 22.2% of cases occurred in patients aged 65 years or older (incidence ratio 65 years or older/younger than 65 years: 1.00). Incidence was higher in women (732.29 vs. 547.44/100,000; ratio 1.34). A transient 6.9% decline occurred in 2020. Foot, ankle, and lower leg fractures impose a substantial, gradually rising burden that affects working-age and older adults comparably, with the increase concentrated in late-working-age adults and a gradient from forefoot injuries in the young to ankle fractures in older adults. Outpatient data complement inpatient registries for epidemiologic and health-policy planning.",
+  "doi": "10.1007/s00402-026-06590-z",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43180398/",
+  "matched": [
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-14T04:33:58Z"
+ },
+ {
   "pmid": "43174722",
   "title": "Triboelectric Nanogenerator-Based Wearable Sensors for Sports and Health Management: Advances, Challenges and Perspectives.",
   "journal": "Materials (Basel)",
