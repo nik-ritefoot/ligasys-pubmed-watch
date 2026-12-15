@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T04:33:58+00:00",
+ "generated": "2026-12-15T10:58:49+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,40 +65,12 @@
   }
  ],
  "counts": {
-  "total": 86,
-  "new": 1,
-  "research": 19,
-  "fieldnotes": 67
+  "total": 83,
+  "new": 0,
+  "research": 18,
+  "fieldnotes": 65
  },
  "records": [
-  {
-   "pmid": "43180398",
-   "title": "The burden of foot, ankle, and lower leg fractures in Germany: nationwide age- and sex-stratified incidence trends using statutory health insurance data.",
-   "journal": "Arch Orthop Trauma Surg",
-   "year": "2026",
-   "authors": [
-    "Gerhardinger K",
-    "Popp D",
-    "Klute L",
-    "Krueckel J",
-    "et al."
-   ],
-   "abstract": "Fractures of the foot, ankle, and lower leg are among the most frequent musculoskeletal injuries, yet German epidemiologic data derive largely from inpatient cohorts and underrepresent nonoperatively managed cases. We quantified their nationwide burden from 2015 to 2022 using outpatient statutory health insurance data. This was a retrospective analysis of nationwide outpatient billing data from the Central Institute for Statutory Health Insurance Physicians (ZI), covering approximately 88% of the German population. All ICD-10 diagnoses of the lower leg, ankle, and foot (S82.3-S82.9, S92.0-S92.9) from 2015 to 2022 were included; identical diagnoses repeated within 4 quarters were excluded. Incidence was calculated per 100,000 inhabitants using Federal Statistical Office population data and analyzed by anatomic site, age, and sex. Overall, 4,132,848 fractures were identified. In 2022, 540,929 were recorded (incidence 641.22/100,000; +6.04% since 2015). Foot fractures accounted for 62.0% and lower leg/ankle fractures for 38.0%; the most frequent were lesser-toe (150.11), metatarsal (116.75), and lateral malleolar (92.32) fractures. Resolved across individual age bands, the rise was driven predominantly by patients aged 50 to 64 years (+\u200914.6%; 55.6% of the net increase), whereas incidence changed little in those 65 years or older (+\u20092.5%) and declined in children and adolescents. Only 22.2% of cases occurred in patients aged 65 years or older (incidence ratio 65 years or older/younger than 65 years: 1.00). Incidence was higher in women (732.29 vs. 547.44/100,000; ratio 1.34). A transient 6.9% decline occurred in 2020. Foot, ankle, and lower leg fractures impose a substantial, gradually rising burden that affects working-age and older adults comparably, with the increase concentrated in late-working-age adults and a gradient from forefoot injuries in the young to ankle fractures in older adults. Outpatient data complement inpatient registries for epidemiologic and health-policy planning.",
-   "doi": "10.1007/s00402-026-06590-z",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43180398/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
   {
    "pmid": "43067340",
    "title": "\"Train as You Play\" or \"Play as You Train\"? Rethinking the Role of Match Data in Guiding Training Prescription.",
@@ -251,32 +223,6 @@
     "Case Reports"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43164212/",
-   "matched": [
-    {
-     "id": "bracing-orthosis-efficacy",
-     "label": "Bracing / orthosis efficacy & performance cost",
-     "bucket": "research"
-    }
-   ],
-   "is_new": false,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43030571",
-   "title": "Acute Responses in Dynamic Balance, Vertical Jump Performance, and Visuomotor Reaction Time Following Ankle Kinesio Taping and Dynamic Taping in Competitive Basketball Players: A Within-Subject Study.",
-   "journal": "J Clin Med",
-   "year": "2026",
-   "authors": [
-    "Burma K",
-    "Kaya M",
-    "Demircioglu G"
-   ],
-   "abstract": "Background/Objectives: Kinesio taping (KT) and dynamic taping (DT) are commonly used in sports settings to support sensorimotor function and athletic performance. However, evidence directly comparing their immediate effects across different performance domains in competitive basketball players remains limited. This study aimed to compare the acute responses to KT and DT in dynamic balance, vertical jump performance, and visuomotor reaction time. Methods: Twenty male competitive basketball players participated in this within-subject study. All participants received KT during the first testing session and DT during the second session conducted one week later. Dynamic balance, vertical jump performance, and visuomotor reaction time were assessed immediately before and after each taping application using the Lower Quarter Y-Balance Test, My Jump 2, and the Light Trainer system, respectively. Within-condition pre-post changes and differences in change between KT and DT were analyzed using paired-samples t-tests, with the Holm procedure applied to secondary outcomes to account for multiple comparisons. Results: Significant pre-post increases were observed in anterior and posterolateral reach and composite Y-Balance scores following both KT and DT (all p < 0.001). Posteromedial reach increased significantly following DT (p = 0.003) but not KT (p = 0.076), although the between-condition difference in change was not significant. Vertical jump performance and visuomotor reaction time showed no significant pre-post changes following either taping condition. No statistically significant between-condition differences were observed for any outcome. Conclusions: Both KT and DT were followed by immediate improvements in dynamic balance, whereas no statistically significant changes were detected in vertical jump performance or visuomotor reaction time. No statistically significant difference in the magnitude of change was observed between the two taping conditions. The differing response patterns across outcomes may indicate task-dependent acute responses; however, this interpretation should be considered preliminary given the study design and sample size.",
-   "doi": "10.3390/jcm15218427",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43030571/",
    "matched": [
     {
      "id": "bracing-orthosis-efficacy",
@@ -1318,34 +1264,6 @@
    "bucket": "research"
   },
   {
-   "pmid": "43025303",
-   "title": "Lower extremity joint biomechanics from a single crossover drop task demonstrate superior predictive potential for secondary ACL injuries than drop vertical jump or single leg landing tasks.",
-   "journal": "Gait Posture",
-   "year": "2026",
-   "authors": [
-    "Schilaty ND",
-    "Barber Foss KD",
-    "McPherson AL",
-    "Krych AJ",
-    "et al."
-   ],
-   "abstract": "Secondary anterior cruciate ligament (ACL) injuries remain a significant concern after return-to-sport (RTS) following ACL reconstruction (ACLR), with rates as high as 24%. Identifying biomechanical predictors of re-injury is critical for improving RTS protocols. To compare the predictive potential of three common landing tasks [drop vertical jump (DVJ), single-leg landing (SLL), and single-leg crossover drop (SCD)] for secondary ACL injury risk in post-ACLR athletes. A multicenter cohort of 150 athletes (age 13-30 years) that were cleared for RTS post-ACLR completed DVJ, SLL, and SCD tasks during 3D motion analysis; 144 athletes data met criteria for analysis. Peak kinematic and kinetic variables (n\u202f=\u202f126) were analyzed using a penalized logistic regression with an elastic net penalty. Predictive models were evaluated via ROC curves, sensitivity, specificity, and predictive values. The SCD task demonstrated the strongest predictive performance for secondary ACL injury, with a validated positive predictive value (PPV) of 0.57, negative predictive value (NPV) of 0.96, sensitivity of 80.0%, specificity of 88.9%, and an area under the curve (AUC) of 0.933. The DVJ demonstrated moderate predictive performance (PPV=0.43, NPV=0.92, sensitivity=60.0%, specificity=85.7%, AUC=0.843), while the SLL demonstrated the lowest performance (PPV=0.33, NPV=0.92, sensitivity=60.0%, specificity=78.6%, AUC=0.736). Lower extremity biomechanics during SCD provide greater predictive performance for secondary ACL injury compared with the DVJ or SLL. The findings suggest that SCD captures biomechanical characteristics relevant to secondary ACL injury risk and may improve identification of athletes at elevated risk following ACL reconstruction. However, further validation and model simplification are needed before clinical implementation as a stand-alone screening tool.",
-   "doi": "10.1016/j.gaitpost.2026.110700",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43025303/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43112774",
    "title": "Lower-limb joint-work estimates during overground walking and running with a consumer hip exoskeleton.",
    "journal": "J Biomech",
@@ -2115,6 +2033,34 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43180398",
+   "title": "The burden of foot, ankle, and lower leg fractures in Germany: nationwide age- and sex-stratified incidence trends using statutory health insurance data.",
+   "journal": "Arch Orthop Trauma Surg",
+   "year": "2026",
+   "authors": [
+    "Gerhardinger K",
+    "Popp D",
+    "Klute L",
+    "Krueckel J",
+    "et al."
+   ],
+   "abstract": "Fractures of the foot, ankle, and lower leg are among the most frequent musculoskeletal injuries, yet German epidemiologic data derive largely from inpatient cohorts and underrepresent nonoperatively managed cases. We quantified their nationwide burden from 2015 to 2022 using outpatient statutory health insurance data. This was a retrospective analysis of nationwide outpatient billing data from the Central Institute for Statutory Health Insurance Physicians (ZI), covering approximately 88% of the German population. All ICD-10 diagnoses of the lower leg, ankle, and foot (S82.3-S82.9, S92.0-S92.9) from 2015 to 2022 were included; identical diagnoses repeated within 4 quarters were excluded. Incidence was calculated per 100,000 inhabitants using Federal Statistical Office population data and analyzed by anatomic site, age, and sex. Overall, 4,132,848 fractures were identified. In 2022, 540,929 were recorded (incidence 641.22/100,000; +6.04% since 2015). Foot fractures accounted for 62.0% and lower leg/ankle fractures for 38.0%; the most frequent were lesser-toe (150.11), metatarsal (116.75), and lateral malleolar (92.32) fractures. Resolved across individual age bands, the rise was driven predominantly by patients aged 50 to 64 years (+\u200914.6%; 55.6% of the net increase), whereas incidence changed little in those 65 years or older (+\u20092.5%) and declined in children and adolescents. Only 22.2% of cases occurred in patients aged 65 years or older (incidence ratio 65 years or older/younger than 65 years: 1.00). Incidence was higher in women (732.29 vs. 547.44/100,000; ratio 1.34). A transient 6.9% decline occurred in 2020. Foot, ankle, and lower leg fractures impose a substantial, gradually rising burden that affects working-age and older adults comparably, with the increase concentrated in late-working-age adults and a gradient from forefoot injuries in the young to ankle fractures in older adults. Outpatient data complement inpatient registries for epidemiologic and health-policy planning.",
+   "doi": "10.1007/s00402-026-06590-z",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43180398/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43153886",
    "title": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
    "journal": "J Biomech",
@@ -2136,34 +2082,6 @@
     {
      "id": "actuation-assistive",
      "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43030608",
-   "title": "The Relationship Between Kinesiophobia and Psychological Readiness to Return to Sport After Lateral Ankle Ligament Surgery.",
-   "journal": "J Clin Med",
-   "year": "2026",
-   "authors": [
-    "Moussa MK",
-    "Ucay O",
-    "Valentin E",
-    "Verhaeghe E",
-    "et al."
-   ],
-   "abstract": "Background/Objectives: Fear of reinjury and impaired psychological readiness frequently impede return to sport following lateral ankle ligament surgery. This study aimed to analyze the correlation between kinesiophobia and psychological readiness to return to sport before and after intensive rehabilitation in competitive athletes following lateral ankle ligament repair or reconstruction (LALRR). Methods: A prospective longitudinal pre-post observational study was conducted at a specialized sports rehabilitation center between January 2021 and January 2024. Forty-eight competitive athletes (Tegner score \u2265 7) who underwent LALRR completed a 3-week inpatient rehabilitation program (7 h daily). Kinesiophobia was evaluated using the Tampa Scale of Kinesiophobia (TSK-17, TSK-13, TSK-11, and subscales), and psychological readiness was measured using the Ankle Ligament Reconstruction-Return to Sport after Injury (ALR-RSI) score at admission and discharge. Results: Cross-sectional analysis demonstrated weak to moderate negative correlations between ALR-RSI and TSK versions at baseline (rho = -0.28 to -0.43) and at discharge (rho = -0.20 to -0.60; TSK-13: rho = -0.60, 95% CI [-0.77, -0.34], p < 0.0001). Following rehabilitation, ALR-RSI scores significantly improved from 69.8 \u00b1 17.3 to 76.1 \u00b1 17.6 (p = 0.009), while TSK-17 scores decreased from 36.9 \u00b1 7.8 to 33.2 \u00b1 7.3 (p = 0.0001). However, the longitudinal correlation between individual change scores was weak and non-significant (rho = -0.15, 95% CI [-0.41, 0.11], p = 0.32). Conclusions: Kinesiophobia and psychological readiness exhibit weak to moderate inverse correlations cross-sectionally. However, no statistically significant association was detected between changes in kinesiophobia and psychological readiness in this sample (rho = -0.15, p = 0.32). These metrics capture distinct psychological aspects, and both should be monitored independently when assessing athletes prior to sports resumption.",
-   "doi": "10.3390/jcm15218460",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43030608/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
      "bucket": "fieldnotes"
     }
    ],
