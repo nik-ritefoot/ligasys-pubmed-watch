@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch (Research)</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom" rel="self"/>
-  <updated>2026-12-16T06:46:47Z</updated>
+  <updated>2026-12-16T21:55:04Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Examining the Risk of Sustaining Knee or Hip Joint Injury Within 12 Months After an Ankle Sprain.</title>
+    <id>urn:pmid:43194262</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43194262/" rel="alternate"/>
+    <updated>2026-12-16T21:55:04Z</updated>
+    <published>2026-12-16T21:55:04Z</published>
+    <author><name>Morrissey R</name></author><author><name>Liu K</name></author>
+    <category term="lateral-sprain-epi" label="Lateral ankle sprain — epidemiology &amp; incidence"/><category term="bucket:research"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Morrissey R, Liu K · Clin J Sport Med · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Ankle sprains result in kinematic changes that could lead to an increased risk of other injuries higher up the leg. This study aimed to examine the risk of subsequent knee or hip joint injuries after an ankle sprain. Retrospective cohort study. Collegiate athlete medical records. Collegiate student-athletes (421 M, 289 F; height: 178.2 ± 10.6 cm; mass: 79.6 ± 19.3 kg; age: 18.5 ± 0.82 years). Medical records of 710 collegiate student-athletes over the course of a 12-year period. All documented ankle sprains were recorded along with any subsequent knee/hip joint injuries. Each limb was categorized into 4 groups according to the incidence of an ankle sprain and subsequent knee/hip joint injuries. An odds ratio calculated the risk of subsequent injuries to other joints of the lower limb after an ankle sprain. Risk of a knee/hip joint injury within 12 months after an ankle sprain. Of the 1420 limbs, there were 67 limbs with ankle sprain and subsequent knee/hip joint injury, 706 limbs with ankle sprain and no subsequent knee/hip joint injury, 98 limbs without ankle sprain and subsequent knee/hip joint injury, and 549 limbs with no ankle or knee/hip joint injuries. The odds ratio was 0.531 with a P-value &amp;lt;0.001. Limbs with a history of an ankle sprain were found to have a decreased risk of sustaining a knee or hip joint injury within 12 months of an ankle sprain on the ipsilateral limb. However, a limb without an incidence of an ankle sprain is twice as likely to sustain a knee/hip joint injury.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.1097/JSM.0000000000001542&quot;&gt;10.1097/JSM.0000000000001542&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43194262/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Effects of adding gait retraining with visual feedback to resistance-balance training on kinematics, centers of pressure, and proprioception in individuals with chronic ankle instability: a randomized controlled trial.</title>
     <id>urn:pmid:43167882</id>
