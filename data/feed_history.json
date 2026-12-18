@@ -1,5 +1,59 @@
 [
  {
+  "pmid": "43205001",
+  "title": "Falls in older adults and the role of cerebral small vessel disease: Mechanisms, clinical implications, and future perspectives - A narrative review.",
+  "journal": "Gait Posture",
+  "year": "2026",
+  "authors": [
+   "K\u0119pa M",
+   "Olejnik P",
+   "Drzewiec G",
+   "Golenia A"
+  ],
+  "abstract": "Falls are common among older adults, particularly hospitalized patients with neurological conditions, and may lead to injury, prolonged hospitalization, and functional decline. Cerebral small vessel disease (CSVD) is increasingly associated with gait impairment, balance dysfunction, cognitive slowing, and an increased risk of falls. This narrative review summarizes current evidence on the mechanisms, neuroimaging correlates, clinical assessment, rehabilitation, and prevention strategies relevant to the associations of CSVD and gait instability and falls. Studies directly examining associations between CSVD imaging markers and gait-, balance-, or fall-related outcomes formed the core evidence base, with relevant reviews and clinical guidelines. CSVD is characterized by white matter hyperintensities, lacunes, cerebral microbleeds, enlarged perivascular spaces, brain atrophy, and other imaging features recognized in STRIVE-2. These abnormalities may disrupt structural and functional connectivity across motor and cognitive networks and may thereby contribute to impaired sensorimotor integration, executive function, attention, and dual-task performance, all of which are critical components of safe ambulation. Greater CSVD burden, particularly periventricular and frontal white matter damage, is associated with slower gait, poorer balance, and increased fall risk. Hospitalized neurological patients have disproportionately high fall rates associated with acute illness, polypharmacy, delirium, and impaired mobility, while direct evidence regarding the contribution of pre-existing CSVD remains limited. Early recognition of extensive small-vessel pathology may help identify patients who could benefit from more intensive monitoring or modified rehabilitation strategies. CSVD may contribute to gait instability and fall risk in older adults and patients with neurological disorders. Advancing this field will require harmonized CSVD scoring, quantitative gait metrics from wearable sensors, and improved risk prediction using artificial intelligence to support personalized prevention and rehabilitation strategies.",
+  "doi": "10.1016/j.gaitpost.2026.110735",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43205001/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-18T18:21:38Z"
+ },
+ {
+  "pmid": "43203399",
+  "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review.",
+  "journal": "Sports Med Open",
+  "year": "2026",
+  "authors": [
+   "Dalansi F",
+   "Farooq A",
+   "Baltes TPA",
+   "Holtzhausen L",
+   "et al."
+  ],
+  "abstract": "Acute ankle injuries are among the most common sports injuries and are associated with substantial time loss and a high risk of recurrence. Understanding recovery trajectories is essential for optimizing rehabilitation and return to play (RTP) decisions. To systematically review the literature of the temporal progression of functional and psychological outcomes in athletes with acute ankle injuries managed conservatively, with the aims of (1) identifying commonly measured outcomes, (2) synthesizing evidence on return to play following acute ankle injuries, and (3) highlighting gaps in comprehensive outcome tracking during rehabilitation. Systematic review. Embase, MEDLINE, PsycINFO, SPORTDiscus, and Web of Science, searched up to September 2025. Studies including athletes (\u2265\u200918 years) treated conservatively for acute ankle injuries were eligible if they reported longitudinal functional outcomes (e.g., return to play, range of motion, pain, strength, balance, and sport performance) and/or psychological measures (e.g., readiness, coping, and fear of re-injury). Fifteen studies were included. Most involved collegiate or/and elite athletes and focused on short-term follow-up (\u2264\u20094 weeks); few extended beyond 3 months. Pain was the most consistently assessed outcome and demonstrated marked early reductions, supported by meta-regression. Range of motion and strength showed progressive improvements, although assessment methods varied. Balance and stability deficits were commonly reported, with gradual recovery over time; however, heterogeneity in testing protocols limited comparability. Only one study assessed muscle power and endurance, while swelling and inflammatory markers were measured inconsistently. Psychological outcomes were rarely evaluated. Five studies reported RTP, with timelines ranging from days to several months and strongly influenced by injury severity. Quality of life outcomes showed early impairments with partial recovery. Conservative rehabilitation supports short- to mid-term recovery in pain, range of motion, strength, and balance after an acute ankle injury. However, inconsistent tools, limited psychological assessment, and limited\u00a0long-term follow-up restrict identification of reliable RTP predictors. Standardized multidimensional approaches and longitudinal designs are needed to better inform return to play decisions. CRD42024507182.",
+  "doi": "10.1186/s40798-026-01167-x",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43203399/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   },
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-18T18:21:38Z"
+ },
+ {
   "pmid": "43200751",
   "title": "[Clinical application of navigation in total knee arthroplasty for patients with extra-articular femoral deformity].",
   "journal": "Beijing Da Xue Xue Bao Yi Xue Ban",
