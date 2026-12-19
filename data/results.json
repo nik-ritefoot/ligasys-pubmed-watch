@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T18:21:37+00:00",
+ "generated": "2026-12-19T17:51:53+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,65 +65,59 @@
   }
  ],
  "counts": {
-  "total": 87,
-  "new": 2,
-  "research": 22,
-  "fieldnotes": 65
+  "total": 86,
+  "new": 3,
+  "research": 23,
+  "fieldnotes": 63
  },
  "records": [
   {
-   "pmid": "43205001",
-   "title": "Falls in older adults and the role of cerebral small vessel disease: Mechanisms, clinical implications, and future perspectives - A narrative review.",
-   "journal": "Gait Posture",
+   "pmid": "43210749",
+   "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
+   "journal": "PLoS One",
    "year": "2026",
    "authors": [
-    "K\u0119pa M",
-    "Olejnik P",
-    "Drzewiec G",
-    "Golenia A"
+    "Moganan H",
+    "Sankaravel M",
+    "Elumalai G",
+    "Thung JS",
+    "et al."
    ],
-   "abstract": "Falls are common among older adults, particularly hospitalized patients with neurological conditions, and may lead to injury, prolonged hospitalization, and functional decline. Cerebral small vessel disease (CSVD) is increasingly associated with gait impairment, balance dysfunction, cognitive slowing, and an increased risk of falls. This narrative review summarizes current evidence on the mechanisms, neuroimaging correlates, clinical assessment, rehabilitation, and prevention strategies relevant to the associations of CSVD and gait instability and falls. Studies directly examining associations between CSVD imaging markers and gait-, balance-, or fall-related outcomes formed the core evidence base, with relevant reviews and clinical guidelines. CSVD is characterized by white matter hyperintensities, lacunes, cerebral microbleeds, enlarged perivascular spaces, brain atrophy, and other imaging features recognized in STRIVE-2. These abnormalities may disrupt structural and functional connectivity across motor and cognitive networks and may thereby contribute to impaired sensorimotor integration, executive function, attention, and dual-task performance, all of which are critical components of safe ambulation. Greater CSVD burden, particularly periventricular and frontal white matter damage, is associated with slower gait, poorer balance, and increased fall risk. Hospitalized neurological patients have disproportionately high fall rates associated with acute illness, polypharmacy, delirium, and impaired mobility, while direct evidence regarding the contribution of pre-existing CSVD remains limited. Early recognition of extensive small-vessel pathology may help identify patients who could benefit from more intensive monitoring or modified rehabilitation strategies. CSVD may contribute to gait instability and fall risk in older adults and patients with neurological disorders. Advancing this field will require harmonized CSVD scoring, quantitative gait metrics from wearable sensors, and improved risk prediction using artificial intelligence to support personalized prevention and rehabilitation strategies.",
-   "doi": "10.1016/j.gaitpost.2026.110735",
+   "abstract": "Musculoskeletal injuries are a major concern in youth sport, yet traditional screening tools remain limited by subjective scoring and practical constraints. Artificial intelligence (AI)-based markerless motion capture offers an objective, scalable alternative; however, evidence from Southeast Asian athletic populations remains scarce. This cross-sectional study profiled AI-derived movement quality in 170 youth national-level athletes (114 males, 56 females; M age\u2009=\u200918.64, SD\u2009=\u20090.91 years) from 27 competitive sports using the Holomotion movement screening system. The system evaluated 11 functional movements and generated a total movement quality score, an exercise index, and percentage-based indices for seven musculoskeletal conditions. Mann-Whitney U tests compared scores by gender and by contact versus non-contact classification, with Bonferroni adjustment within each family, and Spearman correlations examined associations with training load. Significant gender differences emerged on eight of the nine variables (p\u2009<\u2009.001), with males recording higher total movement quality scores and females higher values on all remaining indices; the largest effects were for the ligament strain index, the exercise index, and total movement quality (all r\u2009=\u2009.48). Seven of these eight differences remained significant after adjustment for individual sport. The ankle sprain index was the highest of the seven condition-specific indices, with substantial inter-individual variability. No statistically significant differences were detected between contact and non-contact athletes, and none of the 27 training load correlations reached the multiplicity-adjusted threshold. Gender was therefore associated with larger differences in AI-derived scores than sport type or training volume. As no prospective injury surveillance was conducted, these results describe cross-sectional differences in algorithm-derived movement indices and do not establish injury prediction.",
+   "doi": "10.1371/journal.pone.0349989",
    "pubtypes": [
-    "Journal Article",
-    "Review"
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43205001/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210749/",
    "matched": [
     {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
+     "id": "lateral-sprain-epi",
+     "label": "Lateral ankle sprain \u2014 epidemiology & incidence",
+     "bucket": "research"
     }
    ],
    "is_new": true,
-   "bucket": "fieldnotes"
+   "bucket": "research"
   },
   {
-   "pmid": "43203399",
-   "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review.",
-   "journal": "Sports Med Open",
+   "pmid": "43212386",
+   "title": "Injury Epidemiology Across the Irish Rugby Football Union: A Six-Season Multi-site Cohort Study in Men's Professional Rugby.",
+   "journal": "Sports Med",
    "year": "2026",
    "authors": [
-    "Dalansi F",
-    "Farooq A",
-    "Baltes TPA",
-    "Holtzhausen L",
+    "Shaw JW",
+    "Liston M",
+    "van Dyk N",
+    "Yeomans C",
     "et al."
    ],
-   "abstract": "Acute ankle injuries are among the most common sports injuries and are associated with substantial time loss and a high risk of recurrence. Understanding recovery trajectories is essential for optimizing rehabilitation and return to play (RTP) decisions. To systematically review the literature of the temporal progression of functional and psychological outcomes in athletes with acute ankle injuries managed conservatively, with the aims of (1) identifying commonly measured outcomes, (2) synthesizing evidence on return to play following acute ankle injuries, and (3) highlighting gaps in comprehensive outcome tracking during rehabilitation. Systematic review. Embase, MEDLINE, PsycINFO, SPORTDiscus, and Web of Science, searched up to September 2025. Studies including athletes (\u2265\u200918 years) treated conservatively for acute ankle injuries were eligible if they reported longitudinal functional outcomes (e.g., return to play, range of motion, pain, strength, balance, and sport performance) and/or psychological measures (e.g., readiness, coping, and fear of re-injury). Fifteen studies were included. Most involved collegiate or/and elite athletes and focused on short-term follow-up (\u2264\u20094 weeks); few extended beyond 3 months. Pain was the most consistently assessed outcome and demonstrated marked early reductions, supported by meta-regression. Range of motion and strength showed progressive improvements, although assessment methods varied. Balance and stability deficits were commonly reported, with gradual recovery over time; however, heterogeneity in testing protocols limited comparability. Only one study assessed muscle power and endurance, while swelling and inflammatory markers were measured inconsistently. Psychological outcomes were rarely evaluated. Five studies reported RTP, with timelines ranging from days to several months and strongly influenced by injury severity. Quality of life outcomes showed early impairments with partial recovery. Conservative rehabilitation supports short- to mid-term recovery in pain, range of motion, strength, and balance after an acute ankle injury. However, inconsistent tools, limited psychological assessment, and limited\u00a0long-term follow-up restrict identification of reliable RTP predictors. Standardized multidimensional approaches and longitudinal designs are needed to better inform return to play decisions. CRD42024507182.",
-   "doi": "10.1186/s40798-026-01167-x",
+   "abstract": "Comprehensive multi-team epidemiological research is needed to better understand injury patterns in rugby union. To date, research has predominantly focused on match-play, with comparatively limited data describing training-related injuries across both club and international settings. We aimed to investigate the epidemiology of injuries across the Irish Rugby Football Union. In a six-season multi-site cohort study, medical staff from the Irish men's national team and the four Irish professional men's club teams recorded all injuries occurring during training and match-play, including details around the diagnosis, nature and time loss. In total, 6526 injuries (2815 time-loss injuries) were recorded. Time-loss incidence rates for match-play and training, respectively, were 88.5 (95% confidence interval [CI] 79.3-92.2) and 6.6 (95% CI 5.8-6.9) injuries per 1000\u00a0h for provincial teams, and 134.0 (95% CI 107.6-151.4) and 6.8 (95% CI 4.9-7.9) injuries per 1000\u00a0h for the national team. The mean severity for match-play and training injuries, respectively, was 24.7 (95% CI 22.8-26.9) and 22.4 (95% CI 20.3-24.5) days for provincial team injuries, and 18.9 (95% CI 15.6-25.2) and 20.8 (95% CI 16.4-27.0) days for national team injuries. The greatest injury burden resulted from hamstring strains (44.0 [95% CI 34.2-55.8] days lost per 1000\u00a0h), followed by concussions (33.6 [95% CI 26.4-42.0] days lost per 1000\u00a0h) and acute anterior cruciate ligament injuries (33.3 [95% CI 17.6-53.0] days lost per 1000\u00a0h). The tackle event accounted for 23.4% of time-loss injuries (tackling, 12.1%; tackled, 11.3%), whilst 25.1% were running related. Whilst match-play injury incidence was consistent with previous research, training incidence was notably higher. International match-play demonstrated a\u2009~\u20091.5 times greater injury incidence than professional club match-play; however, similar injury burdens were observed. The inclusion of robust training data highlights the considerable injury burden resulting from lower limb muscle injuries, which are less prominent in match-play alone, and, along with knee ligament and concussion injuries, are key targets for injury prevention interventions.",
+   "doi": "10.1007/s40279-026-02609-y",
    "pubtypes": [
-    "Journal Article",
-    "Systematic Review"
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43203399/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212386/",
    "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    },
     {
      "id": "burden-cost",
      "label": "Injury burden, cost & time loss",
@@ -132,6 +126,39 @@
    ],
    "is_new": true,
    "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43211772",
+   "title": "Long-Term Clinical and Biomechanical Outcomes of Arthroscopic Lateral Ligament Reconstruction versus Modified Brostr\u00f6m-Gould Repair for Chronic Ankle Instability.",
+   "journal": "Orthop Traumatol Surg Res",
+   "year": "2026",
+   "authors": [
+    "Yan Z",
+    "Liu L",
+    "Hu T",
+    "Chen X",
+    "et al."
+   ],
+   "abstract": "The optimal surgical approach for chronic ankle instability (CAI) remains inconclusive. The objective of this study was to compare the clinical efficacy and biomechanical outcomes of arthroscopic reconstruction (AR) and the modified Brostr\u00f6m-Gould (MBG) procedure. We hypothesized that the AR procedure would achieve comparable clinical outcomes while providing superior control of excessive ankle inversion compared to the MBG procedure. We retrospectively reviewed patients with CAI who underwent the MBG procedure or AR from June 2020 to October 2022. 3D gait data were collected preoperatively and at the final follow-up for both groups. Clinical efficacy scores were obtained preoperatively, at 6 months post-surgery and at the final follow-up. We analyzed 85 patients (41 in the MBG group and 44 in the AR group), with a mean follow-up time of 53.46\u2009\u00b1\u20098.40 months. Clinical outcomes for both groups significantly improved at 6 months post-surgery and at the final follow-up. In between-group comparisons, FAAM-SP scores were statistically different but did not achieve MCID (88.44\u2009\u00b1\u20094.31 MBG vs 91.05\u2009\u00b1\u20095.62 reconstruction, 95% CI [-4.50, -0.40], \u03b7\u00b2p\u2009=\u20090.072, p\u2009=\u20090.020, MCID\u2009=\u20099). No significant differences were observed in 21 other clinical indicators. In postoperative three-dimensional gait analysis (3DGA), patients in the reconstruction group exhibited greater hip adduction angles at stages 0-15%, 17-23% and 50-100% of the total gait cycle, while those in the MBG group exhibited greater ankle inversion angles at stages 0-5%, 55-65% and 75-100%. Additionally, the MBG group exhibited greater hip abductor moments during 0-4% and 9-12% of the gait cycle. Both arthroscopic lateral ligament reconstruction and modified Brostr\u00f6m-Gould repair provided favorable and clinically comparable long-term outcomes. Three-dimensional gait analysis demonstrated lower ankle inversion angles in the reconstruction group during selected portions of the gait cycle. However, the clinical significance of these kinematic differences and their relationship with dynamic ankle stability require further investigation. Level III, retrospective cohort study.",
+   "doi": "10.1016/j.otsr.2026.105060",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211772/",
+   "matched": [
+    {
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
+     "bucket": "research"
+    },
+    {
+     "id": "inversion-kinematics",
+     "label": "Inversion injury kinematics & load paths",
+     "bucket": "research"
+    }
+   ],
+   "is_new": true,
+   "bucket": "research"
   },
   {
    "pmid": "43067340",
@@ -430,34 +457,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43047978",
-   "title": "Area Deprivation Among Patients Who Had Bone Marrow Aspirate Concentrate Treatment for Osteochondral Lesions of the Talus Is Associated With Their Baseline Presentation but Not Their Functional Outcomes.",
-   "journal": "Foot Ankle Orthop",
-   "year": "2026",
-   "authors": [
-    "Lan T",
-    "Ismael S",
-    "Kuiper JH",
-    "Makwana N",
-    "et al."
-   ],
-   "abstract": "The use of bone marrow aspirate concentrate (BMAC) as a single-step cell therapy for osteochondral lesions of the talus (OLT) is increasing. Socioeconomic status (SES), estimated using area deprivation scores, can be used to investigate health inequalities. This study investigated the relationship between area deprivation and functional outcomes after BMAC treatment for OLT. Patients treated with BMAC for OLTs at a specialist tertiary orthopaedic centre between 2015 and 2020 were retrospectively reviewed. Patient demographics, postcodes and baseline and 12-month Manchester Oxford Foot and Ankle Questionnaire (MOXFQ) scores were obtained from a local hospital database of cartilage repair patients. Area deprivation was assessed using Index of Multiple Deprivation (IMD) scores derived from postcodes via a UK government database. Demographics and MOXFQ scores across IMD quintiles were assessed using Fisher's exact test, Kruskal-Wallis and 1-way analyses of variance. Separate multivariable linear regression models, adjusted for demographic characteristics with imputed missing data, examined associations between IMD, income and employment scores with baseline and 12-month MOXFQ scores. Eighty-four patients were included. Follow-up MOXFQ summary scores significantly improved (over the minimally clinically important difference) from 66.0 (\u00b115.1) at baseline to 40.9 (\u00b115.1; P\u2009<\u2009.001) at 12 months post-operatively. Gender, age, body mass index, smoking status, time from injury and baseline MOXFQ scores did not differ significantly among IMD groups (all P\u2009\u2265\u2009.08). Regression analyses showed that IMD, income and employment scores were positively associated with baseline MOXFQ summary scores (P\u2009=\u2009.01, P\u2009=\u2009.04 and P\u2009=\u2009.01), indicating greater symptom burden in patients from more deprived areas. However, with the numbers available, no significant relationship could be detected between these IMD scores and functional outcomes after BMAC treatment (P\u2009=\u2009.90, P\u2009=\u2009.29 and P\u2009=\u2009.63). Patients from more deprived areas presented with worse symptoms, and with the numbers available, no significant difference in improvement could be detected following BMAC treatment. These findings suggest socioeconomic deprivation need not be a barrier to successful treatment and support improving access and timely referral for deprived communities. Level III, retrospective comparative study.",
-   "doi": "10.1177/24730114261487422",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43047978/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43133539",
    "title": "Artificial intelligence and wearable technology in athlete load management and injury prediction: a systematic literature review.",
    "journal": "BMC Sports Sci Med Rehabil",
@@ -481,34 +480,6 @@
    ],
    "is_new": false,
    "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43048561",
-   "title": "Association Between Dynamic Tibiotalar Motion and Patient-Reported Outcomes After Total Ankle Arthroplasty With a Total Talar Prosthesis.",
-   "journal": "Foot Ankle Orthop",
-   "year": "2026",
-   "authors": [
-    "Kurokawa H",
-    "Ikeda R",
-    "Kosugi S",
-    "Yamamoto M",
-    "et al."
-   ],
-   "abstract": "Although numerous studies have investigated the influence of preoperative deformity and postoperative implant alignment on clinical outcomes after total ankle arthroplasty (TAA), the relationship between dynamic tibiotalar motion and patient-reported outcomes remains unclear. This pilot study investigated whether preoperative, postoperative, and longitudinal changes in computed tomography (CT)-based tibiotalar kinematics are associated with clinical outcomes after combined TAA. Thirteen ankles that underwent combined TAA for end-stage varus ankle osteoarthritis were retrospectively evaluated. CT was performed preoperatively and 3\u2009months postoperatively with the ankle in active dorsiflexion and plantarflexion under nonweightbearing. Preoperative and postoperative tibial models were registered using a globally optimal iterative closest point algorithm, enabling direct comparison of tibiotalar kinematics within a common tibial coordinate system. Spearman rank correlation was used to assess associations among preoperative kinematics, postoperative kinematics, longitudinal changes, and 2-year postoperative Self-Administered Foot Evaluation Questionnaire (SAFE-Q) scores. All SAFE-Q subscale scores improved significantly (P\u2009<\u2009.05 for all) after surgery. Postoperatively, inversion decreased and the rotational pattern between the 2 end positions shifted from external to internal rotation. Postoperative inversion correction, preservation of a physiological internal rotational relationship between the talus and tibia, and plantarflexion-related kinematic parameters showed associations with postoperative SAFE-Q scores. Greater longitudinal correction of plantarflexion inversion and dorsiflexion internal rotation was associated with superior postoperative pain-related outcomes. CT-based tibiotalar kinematics at maximum active dorsiflexion and plantarflexion showed exploratory associations with postoperative patient-reported outcomes after combined TAA. Restoration of postoperative inversion alignment, physiological internal rotational motion, and plantarflexion-related dynamic motion were associated with superior clinical outcomes. Given the small sample size, these findings should be interpreted as hypothesis-generating and require confirmation in larger cohorts. CT-based tibiotalar kinematics assessment using a common tibial coordinate system may provide a basis for further investigation of the relationship between postoperative tibiotalar kinematics and patient-reported outcomes after combined TAA. Level III, retrospective cohort study.",
-   "doi": "10.1177/24730114261496276",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43048561/",
-   "matched": [
-    {
-     "id": "inversion-kinematics",
-     "label": "Inversion injury kinematics & load paths",
-     "bucket": "research"
-    }
-   ],
-   "is_new": false,
-   "bucket": "research"
   },
   {
    "pmid": "43073698",
@@ -901,6 +872,7 @@
    "doi": "10.1016/j.jbmt.2026.08.017",
    "pubtypes": [
     "Journal Article",
+    "Systematic Review",
     "Review"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43200252/",
@@ -1133,6 +1105,34 @@
    ],
    "is_new": false,
    "bucket": "research"
+  },
+  {
+   "pmid": "43205001",
+   "title": "Falls in older adults and the role of cerebral small vessel disease: Mechanisms, clinical implications, and future perspectives - A narrative review.",
+   "journal": "Gait Posture",
+   "year": "2026",
+   "authors": [
+    "K\u0119pa M",
+    "Olejnik P",
+    "Drzewiec G",
+    "Golenia A"
+   ],
+   "abstract": "Falls are common among older adults, particularly hospitalized patients with neurological conditions, and may lead to injury, prolonged hospitalization, and functional decline. Cerebral small vessel disease (CSVD) is increasingly associated with gait impairment, balance dysfunction, cognitive slowing, and an increased risk of falls. This narrative review summarizes current evidence on the mechanisms, neuroimaging correlates, clinical assessment, rehabilitation, and prevention strategies relevant to the associations of CSVD and gait instability and falls. Studies directly examining associations between CSVD imaging markers and gait-, balance-, or fall-related outcomes formed the core evidence base, with relevant reviews and clinical guidelines. CSVD is characterized by white matter hyperintensities, lacunes, cerebral microbleeds, enlarged perivascular spaces, brain atrophy, and other imaging features recognized in STRIVE-2. These abnormalities may disrupt structural and functional connectivity across motor and cognitive networks and may thereby contribute to impaired sensorimotor integration, executive function, attention, and dual-task performance, all of which are critical components of safe ambulation. Greater CSVD burden, particularly periventricular and frontal white matter damage, is associated with slower gait, poorer balance, and increased fall risk. Hospitalized neurological patients have disproportionately high fall rates associated with acute illness, polypharmacy, delirium, and impaired mobility, while direct evidence regarding the contribution of pre-existing CSVD remains limited. Early recognition of extensive small-vessel pathology may help identify patients who could benefit from more intensive monitoring or modified rehabilitation strategies. CSVD may contribute to gait instability and fall risk in older adults and patients with neurological disorders. Advancing this field will require harmonized CSVD scoring, quantitative gait metrics from wearable sensors, and improved risk prediction using artificial intelligence to support personalized prevention and rehabilitation strategies.",
+   "doi": "10.1016/j.gaitpost.2026.110735",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43205001/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43058885",
@@ -1845,6 +1845,40 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43203399",
+   "title": "Progression of Functional and Psychological Outcomes in Athletes with Acute Ankle Injuries Undergoing Non-surgical Rehabilitation: A Systematic Review.",
+   "journal": "Sports Med Open",
+   "year": "2026",
+   "authors": [
+    "Dalansi F",
+    "Farooq A",
+    "Baltes TPA",
+    "Holtzhausen L",
+    "et al."
+   ],
+   "abstract": "Acute ankle injuries are among the most common sports injuries and are associated with substantial time loss and a high risk of recurrence. Understanding recovery trajectories is essential for optimizing rehabilitation and return to play (RTP) decisions. To systematically review the literature of the temporal progression of functional and psychological outcomes in athletes with acute ankle injuries managed conservatively, with the aims of (1) identifying commonly measured outcomes, (2) synthesizing evidence on return to play following acute ankle injuries, and (3) highlighting gaps in comprehensive outcome tracking during rehabilitation. Systematic review. Embase, MEDLINE, PsycINFO, SPORTDiscus, and Web of Science, searched up to September 2025. Studies including athletes (\u2265\u200918 years) treated conservatively for acute ankle injuries were eligible if they reported longitudinal functional outcomes (e.g., return to play, range of motion, pain, strength, balance, and sport performance) and/or psychological measures (e.g., readiness, coping, and fear of re-injury). Fifteen studies were included. Most involved collegiate or/and elite athletes and focused on short-term follow-up (\u2264\u20094 weeks); few extended beyond 3 months. Pain was the most consistently assessed outcome and demonstrated marked early reductions, supported by meta-regression. Range of motion and strength showed progressive improvements, although assessment methods varied. Balance and stability deficits were commonly reported, with gradual recovery over time; however, heterogeneity in testing protocols limited comparability. Only one study assessed muscle power and endurance, while swelling and inflammatory markers were measured inconsistently. Psychological outcomes were rarely evaluated. Five studies reported RTP, with timelines ranging from days to several months and strongly influenced by injury severity. Quality of life outcomes showed early impairments with partial recovery. Conservative rehabilitation supports short- to mid-term recovery in pain, range of motion, strength, and balance after an acute ankle injury. However, inconsistent tools, limited psychological assessment, and limited\u00a0long-term follow-up restrict identification of reliable RTP predictors. Standardized multidimensional approaches and longitudinal designs are needed to better inform return to play decisions. CRD42024507182.",
+   "doi": "10.1186/s40798-026-01167-x",
+   "pubtypes": [
+    "Journal Article",
+    "Systematic Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43203399/",
+   "matched": [
+    {
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
+    },
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43101826",
    "title": "Pulsed electromagnetic fields therapy is associated with reduced perioperative pain after ACL reconstruction in patients with concomitant bone bruise: A randomised controlled trial.",
    "journal": "J Exp Orthop",
@@ -1916,6 +1950,7 @@
    "doi": "10.1016/j.jbmt.2026.09.018",
    "pubtypes": [
     "Journal Article",
+    "Scoping Review",
     "Review"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43200321/",
@@ -1959,33 +1994,6 @@
    "bucket": "research"
   },
   {
-   "pmid": "43048706",
-   "title": "Relationship between global functional outcomes and patient-reported instability after arthroscopic anatomic lateral ankle ligament reconstruction: A midterm case series of 292 patients.",
-   "journal": "J Exp Orthop",
-   "year": "2026",
-   "authors": [
-    "Wagner P",
-    "Fradet J",
-    "Vieira TD",
-    "Lopes R"
-   ],
-   "abstract": "To evaluate midterm patient-reported outcomes, return to sport (RTS) rates and instability-specific symptoms after arthroscopic anatomic lateral ankle ligament reconstruction (AALALR), and to evaluate the relationship between global functional recovery and perceived ankle stability. We retrospectively analysed 292 patients who underwent AALALR between January 2015 and May 2022, with a mean follow-up of 4.9\u2009\u00b1\u20091.8 years. Global outcomes were assessed using the foot and ankle ability measure (FAAM) and simple ankle value (SAV), while instability-specific perception was evaluated with the French Cumberland Ankle Instability Tool (CAIT-F). RTS, satisfaction and complications were also recorded. No objective postoperative laxity assessment was performed. Mean FAAM-ADL was 94.3\u2009\u00b1\u200912.0, FAAM-Sports 87.5\u2009\u00b1\u200920.4 and SAV 85.1\u2009\u00b1\u200917.4; 89.7% of patients returned to sport and 91.1% were satisfied. Overall, 104 patients (35.6%; 95% CI, 30.3-41.3) met the CAIT-F criterion for instability at follow-up (score \u226423/30). Patients with CAIT-F-defined instability had significantly lower FAAM and SAV scores and RTS rates (all p\u2009<\u20090.001), although most had returned to sport (79.8%) and were satisfied (81.7%). The CAIT-F correlated moderately with FAAM-activities of daily living (ADL), FAAM-Sports and SAV (Spearman \u03c1\u2009=\u20090.68-0.69) and receiver operating characteristic analysis showed imperfect agreement between global scores and CAIT-F-defined categories (area under the curve [AUC]: 0.82-0.85). The reoperation rate was 5.5%. AALALR provides high midterm satisfaction, favourable functional scores and favourable RTS rates. However, over one-third of patients reported current CAIT-F-defined instability symptoms. Global and instability-specific instruments are therefore complementary rather than interchangeable, and prospective studies including objective laxity assessment are needed. Level IV, case series.",
-   "doi": "10.1002/jeo2.70984",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43048706/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43135563",
    "title": "Reporting Return-to-Sport Criteria After Anterior Cruciate Ligament Reconstruction Using StaRI: A Single-Site Retrospective Proof-of-Concept Study.",
    "journal": "Cureus",
@@ -2001,34 +2009,6 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43135563/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43048111",
-   "title": "Return to Sport and Risk Factors for Recurrence After Arthroscopic Anatomic Lateral Ankle Ligament Reconstruction.",
-   "journal": "Orthop J Sports Med",
-   "year": "2026",
-   "authors": [
-    "Moussa MK",
-    "Bogdan P",
-    "Valentin E",
-    "Meyer A",
-    "et al."
-   ],
-   "abstract": "Chronic lateral ankle instability (CLAI) often requires surgical stabilization when conservative management or primary repair fails. While arthroscopic anatomic reconstruction using tendon autograft is increasingly used, data on strict return-to-sport (RTS) metrics and risk factors for recurrence in high-demand populations remain limited. To evaluate the rate and timing of RTS, functional outcomes, and factors associated with failure after arthroscopic anatomic lateral ankle ligament reconstruction using a gracilis autograft. Case-control study; Level of evidence, 3. A total of 101 patients undergoing arthroscopic anatomic reconstruction with gracilis autograft for CLAI were evaluated at a minimum follow-up of 2 years. The primary outcome was RTS, defined as the resumption of full athletic activity. Secondary outcomes included return to preinjury level, recurrence of instability, rerupture, and functional assessment using the Foot and Ankle Outcome and Foot and Ankle Ability Measure (FAAM) scores. Risk factors for failure to RTS and recurrence were analyzed using univariate regression and multivariate stepwise logistic regression. The overall RTS rate was 71.1% at a median delay of 6 months (5-8.5 months). However, only 45.6% of patients returned to their specific preinjury level. Multivariable analysis identified elevated body mass index (BMI) (P = .014) as an independent factor associated with failure to return to the preinjury level, while higher preoperative FAAM-Activities of Daily Living scores (P = .002) were factors associated with success. Significant improvements were observed in all functional scores at the final follow-up (P < .001). A confirmed recurrence of instability occurred in 11.9% of patients, comprising 9.9% (10/101) with ankle sprains and only 2% (2/101) with graft rupture. In univariate analysis, younger age (P = .007) and participation in pivot-contact sports (P = .040) were associated with recurrent instability. In multivariable analysis, younger age emerged as an independent factor associated with recurrent instability (P = .040). Arthroscopic anatomic reconstruction provided significant functional improvement with a low graft rupture rate (2%). However, returning to the preinjury level proved challenging (45.6%), particularly for patients with lower preoperative function or elevated BMI. Younger age was identified as an independent risk factor for recurrent sprains.",
-   "doi": "10.1177/23259671261486661",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43048111/",
    "matched": [
     {
      "id": "return-to-play",
@@ -2221,7 +2201,8 @@
    "abstract": "Falls are among the most disabling complications of Parkinson's disease (PD), and people who fall repeatedly carry a disproportionate burden of injury, fear of falling and loss of independence. Rigidity and restricted joint mobility are hallmarks of the disease, and reduced ankle dorsiflexion has been associated with impaired foot clearance, altered gait patterns and falls in other populations. The Weight-Bearing Lunge Test (WBLT) quantifies ankle dorsiflexion, but its capacity to discriminate recurrent from non-recurrent fallers has not been examined in PD, a population in which motor asymmetry raises the additional question of which limb should serve as the reference measurement. This study examined whether the WBLT discriminates between non-recurrent and recurrent fallers with PD and whether a clinically useable cut-off point can be established. Fifty-one people with PD (32 men, 19 women) were assessed in this prospective observational study and classified as non-recurrent (n\u202f=\u202f23) or recurrent fallers (n\u202f=\u202f28) according to the number of falls recorded over a one-year follow-up. The original Weight-Bearing Lunge Test was administered at baseline. Statistical tests, including \u03c72, t-test, and Mann-Whitney U, were employed. Spearman's correlation coefficient (\u03c1) assessed ankle dorsiflexion's relationship with falls, while the Area Under the ROC curve (AUC) determined test accuracy. Moderate correlations (\u03c1\u202f=\u202f0.317-0.477) were found between test measurements and one-year fall frequency. Significant differences were detected between non-recurrent and recurrent fallers for most Weight-Bearing Lunge Test measurements (p\u202f<\u202f0.05), except the non-dominant and less affected limb. Acceptable Area Under the ROC curve (\u22650.7) was achieved solely by the most affected limb (AUC\u202f=\u202f0.725) and dominant limb (AUC\u202f=\u202f0.701), with cut-off points at 7.43 and 7.50\u202fcm, respectively. This test could be used as a complementary tool to discriminate between non-recurrent and recurrent fallers when the most affected limb or dominant limb were used as the reference measurement.",
    "doi": "10.1016/j.jbmt.2026.08.022",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Observational Study"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43200258/",
    "matched": [

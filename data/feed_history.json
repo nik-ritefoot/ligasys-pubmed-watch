@@ -1,5 +1,85 @@
 [
  {
+  "pmid": "43210749",
+  "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
+  "journal": "PLoS One",
+  "year": "2026",
+  "authors": [
+   "Moganan H",
+   "Sankaravel M",
+   "Elumalai G",
+   "Thung JS",
+   "et al."
+  ],
+  "abstract": "Musculoskeletal injuries are a major concern in youth sport, yet traditional screening tools remain limited by subjective scoring and practical constraints. Artificial intelligence (AI)-based markerless motion capture offers an objective, scalable alternative; however, evidence from Southeast Asian athletic populations remains scarce. This cross-sectional study profiled AI-derived movement quality in 170 youth national-level athletes (114 males, 56 females; M age\u2009=\u200918.64, SD\u2009=\u20090.91 years) from 27 competitive sports using the Holomotion movement screening system. The system evaluated 11 functional movements and generated a total movement quality score, an exercise index, and percentage-based indices for seven musculoskeletal conditions. Mann-Whitney U tests compared scores by gender and by contact versus non-contact classification, with Bonferroni adjustment within each family, and Spearman correlations examined associations with training load. Significant gender differences emerged on eight of the nine variables (p\u2009<\u2009.001), with males recording higher total movement quality scores and females higher values on all remaining indices; the largest effects were for the ligament strain index, the exercise index, and total movement quality (all r\u2009=\u2009.48). Seven of these eight differences remained significant after adjustment for individual sport. The ankle sprain index was the highest of the seven condition-specific indices, with substantial inter-individual variability. No statistically significant differences were detected between contact and non-contact athletes, and none of the 27 training load correlations reached the multiplicity-adjusted threshold. Gender was therefore associated with larger differences in AI-derived scores than sport type or training volume. As no prospective injury surveillance was conducted, these results describe cross-sectional differences in algorithm-derived movement indices and do not establish injury prediction.",
+  "doi": "10.1371/journal.pone.0349989",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43210749/",
+  "matched": [
+   {
+    "id": "lateral-sprain-epi",
+    "label": "Lateral ankle sprain \u2014 epidemiology & incidence",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-19T17:51:53Z"
+ },
+ {
+  "pmid": "43212386",
+  "title": "Injury Epidemiology Across the Irish Rugby Football Union: A Six-Season Multi-site Cohort Study in Men's Professional Rugby.",
+  "journal": "Sports Med",
+  "year": "2026",
+  "authors": [
+   "Shaw JW",
+   "Liston M",
+   "van Dyk N",
+   "Yeomans C",
+   "et al."
+  ],
+  "abstract": "Comprehensive multi-team epidemiological research is needed to better understand injury patterns in rugby union. To date, research has predominantly focused on match-play, with comparatively limited data describing training-related injuries across both club and international settings. We aimed to investigate the epidemiology of injuries across the Irish Rugby Football Union. In a six-season multi-site cohort study, medical staff from the Irish men's national team and the four Irish professional men's club teams recorded all injuries occurring during training and match-play, including details around the diagnosis, nature and time loss. In total, 6526 injuries (2815 time-loss injuries) were recorded. Time-loss incidence rates for match-play and training, respectively, were 88.5 (95% confidence interval [CI] 79.3-92.2) and 6.6 (95% CI 5.8-6.9) injuries per 1000\u00a0h for provincial teams, and 134.0 (95% CI 107.6-151.4) and 6.8 (95% CI 4.9-7.9) injuries per 1000\u00a0h for the national team. The mean severity for match-play and training injuries, respectively, was 24.7 (95% CI 22.8-26.9) and 22.4 (95% CI 20.3-24.5) days for provincial team injuries, and 18.9 (95% CI 15.6-25.2) and 20.8 (95% CI 16.4-27.0) days for national team injuries. The greatest injury burden resulted from hamstring strains (44.0 [95% CI 34.2-55.8] days lost per 1000\u00a0h), followed by concussions (33.6 [95% CI 26.4-42.0] days lost per 1000\u00a0h) and acute anterior cruciate ligament injuries (33.3 [95% CI 17.6-53.0] days lost per 1000\u00a0h). The tackle event accounted for 23.4% of time-loss injuries (tackling, 12.1%; tackled, 11.3%), whilst 25.1% were running related. Whilst match-play injury incidence was consistent with previous research, training incidence was notably higher. International match-play demonstrated a\u2009~\u20091.5 times greater injury incidence than professional club match-play; however, similar injury burdens were observed. The inclusion of robust training data highlights the considerable injury burden resulting from lower limb muscle injuries, which are less prominent in match-play alone, and, along with knee ligament and concussion injuries, are key targets for injury prevention interventions.",
+  "doi": "10.1007/s40279-026-02609-y",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43212386/",
+  "matched": [
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-19T17:51:53Z"
+ },
+ {
+  "pmid": "43211772",
+  "title": "Long-Term Clinical and Biomechanical Outcomes of Arthroscopic Lateral Ligament Reconstruction versus Modified Brostr\u00f6m-Gould Repair for Chronic Ankle Instability.",
+  "journal": "Orthop Traumatol Surg Res",
+  "year": "2026",
+  "authors": [
+   "Yan Z",
+   "Liu L",
+   "Hu T",
+   "Chen X",
+   "et al."
+  ],
+  "abstract": "The optimal surgical approach for chronic ankle instability (CAI) remains inconclusive. The objective of this study was to compare the clinical efficacy and biomechanical outcomes of arthroscopic reconstruction (AR) and the modified Brostr\u00f6m-Gould (MBG) procedure. We hypothesized that the AR procedure would achieve comparable clinical outcomes while providing superior control of excessive ankle inversion compared to the MBG procedure. We retrospectively reviewed patients with CAI who underwent the MBG procedure or AR from June 2020 to October 2022. 3D gait data were collected preoperatively and at the final follow-up for both groups. Clinical efficacy scores were obtained preoperatively, at 6 months post-surgery and at the final follow-up. We analyzed 85 patients (41 in the MBG group and 44 in the AR group), with a mean follow-up time of 53.46\u2009\u00b1\u20098.40 months. Clinical outcomes for both groups significantly improved at 6 months post-surgery and at the final follow-up. In between-group comparisons, FAAM-SP scores were statistically different but did not achieve MCID (88.44\u2009\u00b1\u20094.31 MBG vs 91.05\u2009\u00b1\u20095.62 reconstruction, 95% CI [-4.50, -0.40], \u03b7\u00b2p\u2009=\u20090.072, p\u2009=\u20090.020, MCID\u2009=\u20099). No significant differences were observed in 21 other clinical indicators. In postoperative three-dimensional gait analysis (3DGA), patients in the reconstruction group exhibited greater hip adduction angles at stages 0-15%, 17-23% and 50-100% of the total gait cycle, while those in the MBG group exhibited greater ankle inversion angles at stages 0-5%, 55-65% and 75-100%. Additionally, the MBG group exhibited greater hip abductor moments during 0-4% and 9-12% of the gait cycle. Both arthroscopic lateral ligament reconstruction and modified Brostr\u00f6m-Gould repair provided favorable and clinically comparable long-term outcomes. Three-dimensional gait analysis demonstrated lower ankle inversion angles in the reconstruction group during selected portions of the gait cycle. However, the clinical significance of these kinematic differences and their relationship with dynamic ankle stability require further investigation. Level III, retrospective cohort study.",
+  "doi": "10.1016/j.otsr.2026.105060",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43211772/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   },
+   {
+    "id": "inversion-kinematics",
+    "label": "Inversion injury kinematics & load paths",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-19T17:51:53Z"
+ },
+ {
   "pmid": "43205001",
   "title": "Falls in older adults and the role of cerebral small vessel disease: Mechanisms, clinical implications, and future perspectives - A narrative review.",
   "journal": "Gait Posture",
