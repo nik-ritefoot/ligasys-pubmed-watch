@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T17:51:53+00:00",
+ "generated": "2026-12-20T17:55:10+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -66,61 +66,33 @@
  ],
  "counts": {
   "total": 86,
-  "new": 3,
-  "research": 23,
-  "fieldnotes": 63
+  "new": 2,
+  "research": 24,
+  "fieldnotes": 62
  },
  "records": [
   {
-   "pmid": "43210749",
-   "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
-   "journal": "PLoS One",
+   "pmid": "43213863",
+   "title": "A role-specific decision tree framework for interpreting wearable monitoring data in professional soccer.",
+   "journal": "Front Sports Act Living",
    "year": "2026",
    "authors": [
-    "Moganan H",
-    "Sankaravel M",
-    "Elumalai G",
-    "Thung JS",
+    "Parsa P",
+    "Gonzalez R",
+    "Jahanpour E",
+    "Robbins P",
     "et al."
    ],
-   "abstract": "Musculoskeletal injuries are a major concern in youth sport, yet traditional screening tools remain limited by subjective scoring and practical constraints. Artificial intelligence (AI)-based markerless motion capture offers an objective, scalable alternative; however, evidence from Southeast Asian athletic populations remains scarce. This cross-sectional study profiled AI-derived movement quality in 170 youth national-level athletes (114 males, 56 females; M age\u2009=\u200918.64, SD\u2009=\u20090.91 years) from 27 competitive sports using the Holomotion movement screening system. The system evaluated 11 functional movements and generated a total movement quality score, an exercise index, and percentage-based indices for seven musculoskeletal conditions. Mann-Whitney U tests compared scores by gender and by contact versus non-contact classification, with Bonferroni adjustment within each family, and Spearman correlations examined associations with training load. Significant gender differences emerged on eight of the nine variables (p\u2009<\u2009.001), with males recording higher total movement quality scores and females higher values on all remaining indices; the largest effects were for the ligament strain index, the exercise index, and total movement quality (all r\u2009=\u2009.48). Seven of these eight differences remained significant after adjustment for individual sport. The ankle sprain index was the highest of the seven condition-specific indices, with substantial inter-individual variability. No statistically significant differences were detected between contact and non-contact athletes, and none of the 27 training load correlations reached the multiplicity-adjusted threshold. Gender was therefore associated with larger differences in AI-derived scores than sport type or training volume. As no prospective injury surveillance was conducted, these results describe cross-sectional differences in algorithm-derived movement indices and do not establish injury prediction.",
-   "doi": "10.1371/journal.pone.0349989",
+   "abstract": "Wearable monitoring is routine in professional soccer, but its interpretation varies by professional role, and the resulting decisions are often made in isolation. Formative evidence from one hundred customer-discovery interviews under the National Science Foundation I-Corps program pointed to two gaps: abundant data yielding few actionable decisions, and performance and medical staff reading the same numbers toward different ends without a shared structure. This paper presents a role-specific decision architecture: two decision trees, one for the strength and conditioning coach and one for the athletic trainer, built on a shared five-layer procedure in which every metric is read against the athlete's own baseline and in the ordinary case no protective action is reached without convergence across metric domains or persistence across sessions. The procedure was applied retrospectively to 2,678 player-sessions from 34 outfield players of a men's professional second-tier squad across one competitive season. Time above 85% of maximal heart rate and both periodic assessments were unavailable, so the application exercised four of the five layers. After comparability screening and baseline construction, 1,370 evaluation sessions from 23 players were resolved through both trees. The trees returned the same 1,010 sessions as warranting no concern, and no session was flagged by one tree and cleared by the other; this agreement partly follows from the design, because the readiness layer is identical in both trees and the capacity inputs that would separate them were unavailable. What differed was the action each role should take. Load classification differed in 17.6% of sessions and the dominant load type in 40.7%, and 1.3% reached the athletic trainer's outcome 4 (modify exposure), the highest outcome reachable without the capacity assessment. Varying band width changed the terminal action in 11% to 22% of sessions; baseline construction, comparability criteria, persistence rules and assessment timing must also be fixed in advance. The framework converts a shared monitoring stream into two coordinated, auditable, role-appropriate actions. This retrospective application is an initial feasibility demonstration rather than a validation; practitioner-based evaluation and prospective testing against athlete outcomes are the next stage.",
+   "doi": "10.3389/fspor.2026.1945911",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43210749/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43213863/",
    "matched": [
     {
-     "id": "lateral-sprain-epi",
-     "label": "Lateral ankle sprain \u2014 epidemiology & incidence",
-     "bucket": "research"
-    }
-   ],
-   "is_new": true,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43212386",
-   "title": "Injury Epidemiology Across the Irish Rugby Football Union: A Six-Season Multi-site Cohort Study in Men's Professional Rugby.",
-   "journal": "Sports Med",
-   "year": "2026",
-   "authors": [
-    "Shaw JW",
-    "Liston M",
-    "van Dyk N",
-    "Yeomans C",
-    "et al."
-   ],
-   "abstract": "Comprehensive multi-team epidemiological research is needed to better understand injury patterns in rugby union. To date, research has predominantly focused on match-play, with comparatively limited data describing training-related injuries across both club and international settings. We aimed to investigate the epidemiology of injuries across the Irish Rugby Football Union. In a six-season multi-site cohort study, medical staff from the Irish men's national team and the four Irish professional men's club teams recorded all injuries occurring during training and match-play, including details around the diagnosis, nature and time loss. In total, 6526 injuries (2815 time-loss injuries) were recorded. Time-loss incidence rates for match-play and training, respectively, were 88.5 (95% confidence interval [CI] 79.3-92.2) and 6.6 (95% CI 5.8-6.9) injuries per 1000\u00a0h for provincial teams, and 134.0 (95% CI 107.6-151.4) and 6.8 (95% CI 4.9-7.9) injuries per 1000\u00a0h for the national team. The mean severity for match-play and training injuries, respectively, was 24.7 (95% CI 22.8-26.9) and 22.4 (95% CI 20.3-24.5) days for provincial team injuries, and 18.9 (95% CI 15.6-25.2) and 20.8 (95% CI 16.4-27.0) days for national team injuries. The greatest injury burden resulted from hamstring strains (44.0 [95% CI 34.2-55.8] days lost per 1000\u00a0h), followed by concussions (33.6 [95% CI 26.4-42.0] days lost per 1000\u00a0h) and acute anterior cruciate ligament injuries (33.3 [95% CI 17.6-53.0] days lost per 1000\u00a0h). The tackle event accounted for 23.4% of time-loss injuries (tackling, 12.1%; tackled, 11.3%), whilst 25.1% were running related. Whilst match-play injury incidence was consistent with previous research, training incidence was notably higher. International match-play demonstrated a\u2009~\u20091.5 times greater injury incidence than professional club match-play; however, similar injury burdens were observed. The inclusion of robust training data highlights the considerable injury burden resulting from lower limb muscle injuries, which are less prominent in match-play alone, and, along with knee ligament and concussion injuries, are key targets for injury prevention interventions.",
-   "doi": "10.1007/s40279-026-02609-y",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43212386/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
      "bucket": "fieldnotes"
     }
    ],
@@ -128,32 +100,24 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43211772",
-   "title": "Long-Term Clinical and Biomechanical Outcomes of Arthroscopic Lateral Ligament Reconstruction versus Modified Brostr\u00f6m-Gould Repair for Chronic Ankle Instability.",
-   "journal": "Orthop Traumatol Surg Res",
+   "pmid": "43216973",
+   "title": "Dynamic Ultrasound Assessment and Targeted Taping for a Stiffness-Dominant Presentation of Heel Fat Pad Syndrome: A Case Report.",
+   "journal": "Am J Case Rep",
    "year": "2026",
    "authors": [
-    "Yan Z",
-    "Liu L",
-    "Hu T",
-    "Chen X",
-    "et al."
+    "Hayashi T",
+    "Minagawa K"
    ],
-   "abstract": "The optimal surgical approach for chronic ankle instability (CAI) remains inconclusive. The objective of this study was to compare the clinical efficacy and biomechanical outcomes of arthroscopic reconstruction (AR) and the modified Brostr\u00f6m-Gould (MBG) procedure. We hypothesized that the AR procedure would achieve comparable clinical outcomes while providing superior control of excessive ankle inversion compared to the MBG procedure. We retrospectively reviewed patients with CAI who underwent the MBG procedure or AR from June 2020 to October 2022. 3D gait data were collected preoperatively and at the final follow-up for both groups. Clinical efficacy scores were obtained preoperatively, at 6 months post-surgery and at the final follow-up. We analyzed 85 patients (41 in the MBG group and 44 in the AR group), with a mean follow-up time of 53.46\u2009\u00b1\u20098.40 months. Clinical outcomes for both groups significantly improved at 6 months post-surgery and at the final follow-up. In between-group comparisons, FAAM-SP scores were statistically different but did not achieve MCID (88.44\u2009\u00b1\u20094.31 MBG vs 91.05\u2009\u00b1\u20095.62 reconstruction, 95% CI [-4.50, -0.40], \u03b7\u00b2p\u2009=\u20090.072, p\u2009=\u20090.020, MCID\u2009=\u20099). No significant differences were observed in 21 other clinical indicators. In postoperative three-dimensional gait analysis (3DGA), patients in the reconstruction group exhibited greater hip adduction angles at stages 0-15%, 17-23% and 50-100% of the total gait cycle, while those in the MBG group exhibited greater ankle inversion angles at stages 0-5%, 55-65% and 75-100%. Additionally, the MBG group exhibited greater hip abductor moments during 0-4% and 9-12% of the gait cycle. Both arthroscopic lateral ligament reconstruction and modified Brostr\u00f6m-Gould repair provided favorable and clinically comparable long-term outcomes. Three-dimensional gait analysis demonstrated lower ankle inversion angles in the reconstruction group during selected portions of the gait cycle. However, the clinical significance of these kinematic differences and their relationship with dynamic ankle stability require further investigation. Level III, retrospective cohort study.",
-   "doi": "10.1016/j.otsr.2026.105060",
+   "abstract": "BACKGROUND Heel fat pad syndrome (HFPS) is a common cause of plantar heel pain, typically characterized by macro-atrophy of the adipose tissue. However, some clinical cases present with severe pain despite preserved fat pad thickness. This report describes an underrecognized, stiffness-dominant HFPS presentation identified via layer-specific dynamic ultrasound, and details the short-term clinical course following targeted biomechanical taping. CASE REPORT A 50-year-old woman presented with chronic, refractory heel pain exacerbated during weight-bearing activities. While dynamic ultrasound revealed preserved macro-chamber thickness compared to the healthy side, it demonstrated significant internal stiffening. The sonographic compressibility index (CI) of the affected macro-chamber was markedly reduced to 25.17%, indicating a profound loss of functional compliance. To address this, a \"gathering\" functional taping technique was applied with the aim of engaging the windlass mechanism and mechanically decompressing the tissue. This intervention was associated with immediate, significant pain relief and a restoration of the CI to a normal range (33.00%). Following a supplementary 3-week exercise program focusing on ankle mobility, the patient achieved complete functional recovery (AOFAS score: 100). CONCLUSIONS This case report describes a proposed stiffness-dominant phenotype of HFPS identified in a single patient; its diagnostic relevance remains to be established in larger studies. Reduced functional compressibility can be clinically informative in selected presentations with preserved thickness. Layer-specific dynamic ultrasound can help identify this presentation, and targeted taping warrants consideration as a pragmatic intervention pending broader validation. These findings suggest that functional compressibility assessment can complement conventional thickness-based evaluation in treatment-refractory heel pain.",
+   "doi": "10.12659/AJCR.954045",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43211772/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43216973/",
    "matched": [
     {
-     "id": "ankle-instability-mechanism",
-     "label": "Chronic ankle instability \u2014 mechanisms",
-     "bucket": "research"
-    },
-    {
-     "id": "inversion-kinematics",
-     "label": "Inversion injury kinematics & load paths",
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
      "bucket": "research"
     }
    ],
@@ -659,34 +623,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43053033",
-   "title": "Clinical application effect of biological amniotic membrane in minimally invasive repair surgery for acute achilles tendon rupture: a retrospective study.",
-   "journal": "J Orthop Surg Res",
-   "year": "2026",
-   "authors": [
-    "Xu T",
-    "Wang T",
-    "Tian J",
-    "Xu Y",
-    "et al."
-   ],
-   "abstract": "Acute Achilles tendon rupture is a prevalent sports injury that significantly affects athletes and active individuals, leading to impaired function and substantial economic burdens. This study aims to evaluate the efficacy of biological amniotic membrane in minimally invasive surgical repair of acute Achilles tendon ruptures by comparing clinical outcomes between patients treated with the amniotic membrane and those who did not receive it. We conducted a retrospective analysis of clinical data from 62 patients treated between 2021 and 2024, with 30 patients in the biological amniotic membrane group and 32 in the control group. The postoperative rehabilitation protocol was identical in both groups.We recorded complication rate, the time for returning to sports, the American Orthopaedic Foot and Ankle Society score(AOFAS), Achilles tendon Total Rupture Score (ATRS). Compare the results between the 2 groups. No significant differences were observed in operative time or hospital stay between the control and amniotic membrane groups. Regarding functional outcomes, the amniotic membrane group demonstrated significantly higher AOFAS scores at 3 and 6 months postoperatively (P\u2009<\u20090.05). Similarly, this group also showed superior ATRS scores at the 3-month follow-up and less time for returning to sports compared to the control group (P\u2009<\u20090.05). However, in subsequent follow-up assessments, no significant differences were found between the two groups in any of the functional scoring metrics(P > 0.05). Each group recorded 1 complication. Our findings suggest that biological amniotic membrane may effectively enhance early functional recovery in patients undergoing minimally invasive surgical repair for acute Achilles tendon ruptures. Future research should focus on elucidating the mechanisms of action of the amniotic membrane to further refine tendon repair strategies.",
-   "doi": "10.1186/s13018-026-07196-2",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43053033/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43144794",
    "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
    "journal": "J Foot Ankle Surg",
@@ -1027,33 +963,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43054951",
-   "title": "Epidemiology, Fracture Patterns, and Risk Factors Among Motorcycle Crash Victims Treated at Orthopedic Institute, Tanzania.",
-   "journal": "Public Health Chall",
-   "year": "2026",
-   "authors": [
-    "Fouad HT",
-    "Rugarabamu S",
-    "Simbila AN",
-    "Mrita FS"
-   ],
-   "abstract": "Motorcycle crashes are a leading cause of injury and death in low- and middle-income countries, yet detailed data on fracture patterns and severity determinants remain limited in East Africa. This study aimed to characterize the epidemiology, fracture patterns, and associated risk factors among motorcycle crash victims treated at Muhimbili Orthopaedic Institute (MOI). A hospital-based cross-sectional study included 273 motorcyclists with confirmed fractures treated at MOI between January and December 2024. Data on demographics, crash characteristics, injury patterns, and treatment were extracted from medical records using a structured form. Descriptive statistics, chi-square tests, and multivariable logistic regression were used to identify predictors of open fractures. Statistical significance was set at p\u00a0<\u00a00.05. Participants were predominantly male (94.5%) and aged 18-40 years (78.0%). Most were self-employed commercial riders (64.8%) paying out-of-pocket for care (86.8%). High-risk behaviors were common: 45.1% were not wearing helmets, 36.6% had consumed alcohol before riding, and 45.4% of crashes occurred at speeds >80\u00a0km/h. Lower limb fractures predominated (62.9%), with tibia/fibula fractures accounting for 39.6% and femur fractures 23.4%. Open fractures represented 43.2% of cases. Crashes clustered during night/early morning and morning peak hours (44.1% each), whereas motorcycle-motorcycle collisions were the commonest crash mechanism (50.9%). On chi-square analysis, speed at impact (p\u00a0=\u00a00.034) and injury type (p\u00a0<\u00a00.001) were significantly associated with fracture severity, whereas helmet nonuse showed a nonsignificant trend (p\u00a0=\u00a00.090). In multivariable logistic regression, lower limb injury was the only independent predictor of open fractures (AOR\u00a0=\u00a03.42, 95% CI: 1.92-6.09, p\u00a0<\u00a00.001). Higher riding speeds showed a trend toward increased odds of open fractures but did not reach statistical significance after adjustment (p\u00a0=\u00a00.059 for the overall speed category variable). Motorcycle crashes in this setting predominantly affect young male riders and frequently result in severe lower limb injuries, with a substantial burden of open fractures requiring resource-intensive surgical care. Lower limb injury was the only independent predictor of open fractures. Speeding, helmet nonuse, and alcohol consumption were highly prevalent modifiable exposures but were not independently associated with open fracture status after adjustment. Drawing on external evidence, strengthening enforcement of speed limits and helmet legislation, implementing workplace-based safety programs for commercial riders, enhancing trauma and orthopedic surgical capacity, and expanding financial protection mechanisms for injured riders are recommended.",
-   "doi": "10.1002/puh2.70464",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43054951/",
-   "matched": [
-    {
-     "id": "burden-cost",
-     "label": "Injury burden, cost & time loss",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43103402",
    "title": "Evaluating the Immediate Impact of Spring-Loaded Ankle Exoskeletons on Balance Performance and Neuromuscular Control in Older Adults.",
    "journal": "J Appl Biomech",
@@ -1188,6 +1097,34 @@
    ],
    "is_new": false,
    "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43210749",
+   "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
+   "journal": "PLoS One",
+   "year": "2026",
+   "authors": [
+    "Moganan H",
+    "Sankaravel M",
+    "Elumalai G",
+    "Thung JS",
+    "et al."
+   ],
+   "abstract": "Musculoskeletal injuries are a major concern in youth sport, yet traditional screening tools remain limited by subjective scoring and practical constraints. Artificial intelligence (AI)-based markerless motion capture offers an objective, scalable alternative; however, evidence from Southeast Asian athletic populations remains scarce. This cross-sectional study profiled AI-derived movement quality in 170 youth national-level athletes (114 males, 56 females; M age\u2009=\u200918.64, SD\u2009=\u20090.91 years) from 27 competitive sports using the Holomotion movement screening system. The system evaluated 11 functional movements and generated a total movement quality score, an exercise index, and percentage-based indices for seven musculoskeletal conditions. Mann-Whitney U tests compared scores by gender and by contact versus non-contact classification, with Bonferroni adjustment within each family, and Spearman correlations examined associations with training load. Significant gender differences emerged on eight of the nine variables (p\u2009<\u2009.001), with males recording higher total movement quality scores and females higher values on all remaining indices; the largest effects were for the ligament strain index, the exercise index, and total movement quality (all r\u2009=\u2009.48). Seven of these eight differences remained significant after adjustment for individual sport. The ankle sprain index was the highest of the seven condition-specific indices, with substantial inter-individual variability. No statistically significant differences were detected between contact and non-contact athletes, and none of the 27 training load correlations reached the multiplicity-adjusted threshold. Gender was therefore associated with larger differences in AI-derived scores than sport type or training volume. As no prospective injury surveillance was conducted, these results describe cross-sectional differences in algorithm-derived movement indices and do not establish injury prediction.",
+   "doi": "10.1371/journal.pone.0349989",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43210749/",
+   "matched": [
+    {
+     "id": "lateral-sprain-epi",
+     "label": "Lateral ankle sprain \u2014 epidemiology & incidence",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
   },
   {
    "pmid": "43203278",
@@ -1380,6 +1317,34 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43212386",
+   "title": "Injury Epidemiology Across the Irish Rugby Football Union: A Six-Season Multi-site Cohort Study in Men's Professional Rugby.",
+   "journal": "Sports Med",
+   "year": "2026",
+   "authors": [
+    "Shaw JW",
+    "Liston M",
+    "van Dyk N",
+    "Yeomans C",
+    "et al."
+   ],
+   "abstract": "Comprehensive multi-team epidemiological research is needed to better understand injury patterns in rugby union. To date, research has predominantly focused on match-play, with comparatively limited data describing training-related injuries across both club and international settings. We aimed to investigate the epidemiology of injuries across the Irish Rugby Football Union. In a six-season multi-site cohort study, medical staff from the Irish men's national team and the four Irish professional men's club teams recorded all injuries occurring during training and match-play, including details around the diagnosis, nature and time loss. In total, 6526 injuries (2815 time-loss injuries) were recorded. Time-loss incidence rates for match-play and training, respectively, were 88.5 (95% confidence interval [CI] 79.3-92.2) and 6.6 (95% CI 5.8-6.9) injuries per 1000\u00a0h for provincial teams, and 134.0 (95% CI 107.6-151.4) and 6.8 (95% CI 4.9-7.9) injuries per 1000\u00a0h for the national team. The mean severity for match-play and training injuries, respectively, was 24.7 (95% CI 22.8-26.9) and 22.4 (95% CI 20.3-24.5) days for provincial team injuries, and 18.9 (95% CI 15.6-25.2) and 20.8 (95% CI 16.4-27.0) days for national team injuries. The greatest injury burden resulted from hamstring strains (44.0 [95% CI 34.2-55.8] days lost per 1000\u00a0h), followed by concussions (33.6 [95% CI 26.4-42.0] days lost per 1000\u00a0h) and acute anterior cruciate ligament injuries (33.3 [95% CI 17.6-53.0] days lost per 1000\u00a0h). The tackle event accounted for 23.4% of time-loss injuries (tackling, 12.1%; tackled, 11.3%), whilst 25.1% were running related. Whilst match-play injury incidence was consistent with previous research, training incidence was notably higher. International match-play demonstrated a\u2009~\u20091.5 times greater injury incidence than professional club match-play; however, similar injury burdens were observed. The inclusion of robust training data highlights the considerable injury burden resulting from lower limb muscle injuries, which are less prominent in match-play alone, and, along with knee ligament and concussion injuries, are key targets for injury prevention interventions.",
+   "doi": "10.1007/s40279-026-02609-y",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43212386/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43147474",
    "title": "Injury Patterns Across Competition Levels in Women's Artistic Gymnastics: A Systematic Review Comparing Club and Collegiate Gymnasts.",
    "journal": "Curr Rev Musculoskelet Med",
@@ -1428,6 +1393,39 @@
     {
      "id": "bracing-orthosis-efficacy",
      "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43211772",
+   "title": "Long-Term Clinical and Biomechanical Outcomes of Arthroscopic Lateral Ligament Reconstruction versus Modified Brostr\u00f6m-Gould Repair for Chronic Ankle Instability.",
+   "journal": "Orthop Traumatol Surg Res",
+   "year": "2026",
+   "authors": [
+    "Yan Z",
+    "Liu L",
+    "Hu T",
+    "Chen X",
+    "et al."
+   ],
+   "abstract": "The optimal surgical approach for chronic ankle instability (CAI) remains inconclusive. The objective of this study was to compare the clinical efficacy and biomechanical outcomes of arthroscopic reconstruction (AR) and the modified Brostr\u00f6m-Gould (MBG) procedure. We hypothesized that the AR procedure would achieve comparable clinical outcomes while providing superior control of excessive ankle inversion compared to the MBG procedure. We retrospectively reviewed patients with CAI who underwent the MBG procedure or AR from June 2020 to October 2022. 3D gait data were collected preoperatively and at the final follow-up for both groups. Clinical efficacy scores were obtained preoperatively, at 6 months post-surgery and at the final follow-up. We analyzed 85 patients (41 in the MBG group and 44 in the AR group), with a mean follow-up time of 53.46\u2009\u00b1\u20098.40 months. Clinical outcomes for both groups significantly improved at 6 months post-surgery and at the final follow-up. In between-group comparisons, FAAM-SP scores were statistically different but did not achieve MCID (88.44\u2009\u00b1\u20094.31 MBG vs 91.05\u2009\u00b1\u20095.62 reconstruction, 95% CI [-4.50, -0.40], \u03b7\u00b2p\u2009=\u20090.072, p\u2009=\u20090.020, MCID\u2009=\u20099). No significant differences were observed in 21 other clinical indicators. In postoperative three-dimensional gait analysis (3DGA), patients in the reconstruction group exhibited greater hip adduction angles at stages 0-15%, 17-23% and 50-100% of the total gait cycle, while those in the MBG group exhibited greater ankle inversion angles at stages 0-5%, 55-65% and 75-100%. Additionally, the MBG group exhibited greater hip abductor moments during 0-4% and 9-12% of the gait cycle. Both arthroscopic lateral ligament reconstruction and modified Brostr\u00f6m-Gould repair provided favorable and clinically comparable long-term outcomes. Three-dimensional gait analysis demonstrated lower ankle inversion angles in the reconstruction group during selected portions of the gait cycle. However, the clinical significance of these kinematic differences and their relationship with dynamic ankle stability require further investigation. Level III, retrospective cohort study.",
+   "doi": "10.1016/j.otsr.2026.105060",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43211772/",
+   "matched": [
+    {
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
+     "bucket": "research"
+    },
+    {
+     "id": "inversion-kinematics",
+     "label": "Inversion injury kinematics & load paths",
      "bucket": "research"
     }
    ],
@@ -2079,7 +2077,7 @@
    "pmid": "43198395",
    "title": "SPEED-UP: artificial intelligence for easy detection of gait alterations in those with chronic ankle instability.",
    "journal": "J Biomech",
-   "year": "2026",
+   "year": "2027",
    "authors": [
     "Cho J",
     "Bonilla VM",
@@ -2163,7 +2161,7 @@
    "pmid": "43153886",
    "title": "The impact of ankle range of motion on lower-limb ramp and stair walking biomechanics.",
    "journal": "J Biomech",
-   "year": "2026",
+   "year": "2027",
    "authors": [
     "Rose MJ",
     "Flanagan W",
