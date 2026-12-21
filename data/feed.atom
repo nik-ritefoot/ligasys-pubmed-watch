@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed.atom" rel="self"/>
-  <updated>2026-12-20T17:55:10Z</updated>
+  <updated>2026-12-21T21:50:13Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Inertial Measurement Unit Sleeve Valgus Torque Comparison with Marker Motion Capture and Practical Implications.</title>
+    <id>urn:pmid:43217923</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43217923/" rel="alternate"/>
+    <updated>2026-12-21T21:50:13Z</updated>
+    <published>2026-12-21T21:50:13Z</published>
+    <author><name>Giordano KA</name></author><author><name>Cheng KJ</name></author><author><name>Wasserberger KW</name></author><author><name>Oliver GD</name></author>
+    <category term="wearable-prevention" label="Wearables &amp; sensors for injury prevention"/><category term="bucket:fieldnotes"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Giordano KA, Cheng KJ, Wasserberger KW, Oliver GD · Int J Sports Med · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;The PULSE (IMU) has been controversial in sports medicine research over its relationship and agreement with marker motion capture. We aimed to assess the relationship and agreement between marker motion capture and IMU elbow valgus torque and their individual relationships with ball velocity. We retrospectively analyzed data from twenty-eight baseball players who had elbow valgus torque simultaneously assessed by IMU and marker motion capture during 891 warmup and maximum-effort throws. Agreement and relationships were assessed using multilevel models and Bland-Altman analyses to include within and between-pitcher effects. IMU and marker elbow valgus torque demonstrated a near 1:1 relationship (β=0.98; marginal R²=0.658; conditional R²=0.938; p&amp;lt;.001). Both were strongly associated with ball velocity after accounting for pitcher-specific effects (conditional R²=0.960 and 0.950, respectively), although marker measurement demonstrated greater variance explained by fixed effects (marginal R²=0.706 vs 0.590). The IMU overestimated marker-based torque by 5.5 Nm (95% CI:2.32-8.67, p=.002), with bias varying among pitchers and nonlinearly across torque magnitude. Across a large velocity and torque range, marker and IMU torque demonstrate a strong relationship and both are highly associated with ball velocity. The IMU overestimated elbow valgus torque on average. The IMU should not be used for snapshot injury prediction analysis or parsing elbow valgus torque among maximum effort throws but may have utility for low-cost throwing workload tracking.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.1055/a-3036-7112&quot;&gt;10.1055/a-3036-7112&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43217923/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>A role-specific decision tree framework for interpreting wearable monitoring data in professional soccer.</title>
     <id>urn:pmid:43213863</id>
