@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:50:13+00:00",
+ "generated": "2026-12-22T20:00:27+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,33 +65,34 @@
   }
  ],
  "counts": {
-  "total": 82,
+  "total": 83,
   "new": 1,
   "research": 23,
-  "fieldnotes": 59
+  "fieldnotes": 60
  },
  "records": [
   {
-   "pmid": "43217923",
-   "title": "Inertial Measurement Unit Sleeve Valgus Torque Comparison with Marker Motion Capture and Practical Implications.",
-   "journal": "Int J Sports Med",
+   "pmid": "43098715",
+   "title": "Muscle and thigh injury incidence rate and burden are higher during pre-season than in-season in a prospective cohort study of senior women's football players.",
+   "journal": "Br J Sports Med",
    "year": "2026",
    "authors": [
-    "Giordano KA",
-    "Cheng KJ",
-    "Wasserberger KW",
-    "Oliver GD"
+    "Lee J",
+    "Fettus L",
+    "Larruskain J",
+    "Lekue J",
+    "et al."
    ],
-   "abstract": "The PULSE (IMU) has been controversial in sports medicine research over its relationship and agreement with marker motion capture. We aimed to assess the relationship and agreement between marker motion capture and IMU elbow valgus torque and their individual relationships with ball velocity. We retrospectively analyzed data from twenty-eight baseball players who had elbow valgus torque simultaneously assessed by IMU and marker motion capture during 891 warmup and maximum-effort throws. Agreement and relationships were assessed using multilevel models and Bland-Altman analyses to include within and between-pitcher effects. IMU and marker elbow valgus torque demonstrated a near 1:1 relationship (\u03b2=0.98; marginal R\u00b2=0.658; conditional R\u00b2=0.938; p<.001). Both were strongly associated with ball velocity after accounting for pitcher-specific effects (conditional R\u00b2=0.960 and 0.950, respectively), although marker measurement demonstrated greater variance explained by fixed effects (marginal R\u00b2=0.706 vs 0.590). The IMU overestimated marker-based torque by 5.5 Nm (95% CI:2.32-8.67, p=.002), with bias varying among pitchers and nonlinearly across torque magnitude. Across a large velocity and torque range, marker and IMU torque demonstrate a strong relationship and both are highly associated with ball velocity. The IMU overestimated elbow valgus torque on average. The IMU should not be used for snapshot injury prediction analysis or parsing elbow valgus torque among maximum effort throws but may have utility for low-cost throwing workload tracking.",
-   "doi": "10.1055/a-3036-7112",
+   "abstract": "To compare injury incidence rates (IIR) and injury burden (days lost) between pre-season and in-season in senior women's football (soccer). Injury and exposure data were collected prospectively over two seasons from a cohort of 164 senior women's footballers (21.5\u00b15.0 years; 61.7\u00b110.7\u2009kg; 1.67\u00b10.10\u2009m) competing in England and Spain 2018-2024. Muscle, ligament, tendon, bone, knee, ankle and thigh IIR and burden were calculated per 1000\u2009hours match and training exposure during pre-season and in-season. In total, 212 injuries were recorded, with 46 (21.7%) occurring during pre-season and 166 (78.3%) during in-season. Muscle injury was the most prevalent injury type in both pre-season and in-season, with the quadriceps femoris being the most common injury location during pre-season. Muscle (2.40 (95% CI 1.58 to 3.65) vs 1.32 (95% CI 0.98 to 1.76) injuries/1000\u2009hours; p=0.021) and thigh (1.82 (95% CI 1.12 to 2.94) vs 0.67 (95% CI 0.45 to 0.99) injuries/1000\u2009hours; p=0.002) IIR were both higher during pre-season than in-season. Injury burden for both muscle (52 (95% CI 25 to 152) vs 22 (95% CI 14 to 36) days/1000\u2009hours; p=0.035) and thigh (53 (95% CI 24 to 154) vs 13 (95% CI 7 to 26) days/1000\u2009hours; p=0.003) was also higher during pre-season. This is the first study to investigate differences in injury patterns between pre-season and in-season in senior women's football. Muscle and thigh IIR and burden were higher during pre-season, which may be partly explained by a larger proportion of quadriceps femoris injuries. These results suggest that injury prevention strategies in this under-researched population should be prioritised during pre-season, and should focus on the thigh muscles particularly the quadriceps femoris.",
+   "doi": "10.1136/bjsports-2026-112071",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43217923/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43098715/",
    "matched": [
     {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
      "bucket": "fieldnotes"
     }
    ],
@@ -722,7 +723,8 @@
    "abstract": "BACKGROUND Heel fat pad syndrome (HFPS) is a common cause of plantar heel pain, typically characterized by macro-atrophy of the adipose tissue. However, some clinical cases present with severe pain despite preserved fat pad thickness. This report describes an underrecognized, stiffness-dominant HFPS presentation identified via layer-specific dynamic ultrasound, and details the short-term clinical course following targeted biomechanical taping. CASE REPORT A 50-year-old woman presented with chronic, refractory heel pain exacerbated during weight-bearing activities. While dynamic ultrasound revealed preserved macro-chamber thickness compared to the healthy side, it demonstrated significant internal stiffening. The sonographic compressibility index (CI) of the affected macro-chamber was markedly reduced to 25.17%, indicating a profound loss of functional compliance. To address this, a \"gathering\" functional taping technique was applied with the aim of engaging the windlass mechanism and mechanically decompressing the tissue. This intervention was associated with immediate, significant pain relief and a restoration of the CI to a normal range (33.00%). Following a supplementary 3-week exercise program focusing on ankle mobility, the patient achieved complete functional recovery (AOFAS score: 100). CONCLUSIONS This case report describes a proposed stiffness-dominant phenotype of HFPS identified in a single patient; its diagnostic relevance remains to be established in larger studies. Reduced functional compressibility can be clinically informative in selected presentations with preserved thickness. Layer-specific dynamic ultrasound can help identify this presentation, and targeted taping warrants consideration as a pragmatic intervention pending broader validation. These findings suggest that functional compressibility assessment can complement conventional thickness-based evaluation in treatment-refractory heel pain.",
    "doi": "10.12659/AJCR.954045",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Case Reports"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43216973/",
    "matched": [
@@ -1228,6 +1230,33 @@
     {
      "id": "actuation-assistive",
      "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43217923",
+   "title": "Inertial Measurement Unit Sleeve Valgus Torque Comparison with Marker Motion Capture and Practical Implications.",
+   "journal": "Int J Sports Med",
+   "year": "2026",
+   "authors": [
+    "Giordano KA",
+    "Cheng KJ",
+    "Wasserberger KW",
+    "Oliver GD"
+   ],
+   "abstract": "The PULSE (IMU) has been controversial in sports medicine research over its relationship and agreement with marker motion capture. We aimed to assess the relationship and agreement between marker motion capture and IMU elbow valgus torque and their individual relationships with ball velocity. We retrospectively analyzed data from twenty-eight baseball players who had elbow valgus torque simultaneously assessed by IMU and marker motion capture during 891 warmup and maximum-effort throws. Agreement and relationships were assessed using multilevel models and Bland-Altman analyses to include within and between-pitcher effects. IMU and marker elbow valgus torque demonstrated a near 1:1 relationship (\u03b2=0.98; marginal R\u00b2=0.658; conditional R\u00b2=0.938; p<.001). Both were strongly associated with ball velocity after accounting for pitcher-specific effects (conditional R\u00b2=0.960 and 0.950, respectively), although marker measurement demonstrated greater variance explained by fixed effects (marginal R\u00b2=0.706 vs 0.590). The IMU overestimated marker-based torque by 5.5 Nm (95% CI:2.32-8.67, p=.002), with bias varying among pitchers and nonlinearly across torque magnitude. Across a large velocity and torque range, marker and IMU torque demonstrate a strong relationship and both are highly associated with ball velocity. The IMU overestimated elbow valgus torque on average. The IMU should not be used for snapshot injury prediction analysis or parsing elbow valgus torque among maximum effort throws but may have utility for low-cost throwing workload tracking.",
+   "doi": "10.1055/a-3036-7112",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43217923/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
      "bucket": "fieldnotes"
     }
    ],

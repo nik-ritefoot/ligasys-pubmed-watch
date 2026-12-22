@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed.atom" rel="self"/>
-  <updated>2026-12-21T21:50:13Z</updated>
+  <updated>2026-12-22T20:00:27Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Muscle and thigh injury incidence rate and burden are higher during pre-season than in-season in a prospective cohort study of senior women&#x27;s football players.</title>
+    <id>urn:pmid:43098715</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43098715/" rel="alternate"/>
+    <updated>2026-12-22T20:00:27Z</updated>
+    <published>2026-12-22T20:00:27Z</published>
+    <author><name>Lee J</name></author><author><name>Fettus L</name></author><author><name>Larruskain J</name></author><author><name>Lekue J</name></author><author><name>et al.</name></author>
+    <category term="burden-cost" label="Injury burden, cost &amp; time loss"/><category term="bucket:fieldnotes"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Lee J, Fettus L, Larruskain J, Lekue J, et al. · Br J Sports Med · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;To compare injury incidence rates (IIR) and injury burden (days lost) between pre-season and in-season in senior women&amp;#x27;s football (soccer). Injury and exposure data were collected prospectively over two seasons from a cohort of 164 senior women&amp;#x27;s footballers (21.5±5.0 years; 61.7±10.7 kg; 1.67±0.10 m) competing in England and Spain 2018-2024. Muscle, ligament, tendon, bone, knee, ankle and thigh IIR and burden were calculated per 1000 hours match and training exposure during pre-season and in-season. In total, 212 injuries were recorded, with 46 (21.7%) occurring during pre-season and 166 (78.3%) during in-season. Muscle injury was the most prevalent injury type in both pre-season and in-season, with the quadriceps femoris being the most common injury location during pre-season. Muscle (2.40 (95% CI 1.58 to 3.65) vs 1.32 (95% CI 0.98 to 1.76) injuries/1000 hours; p=0.021) and thigh (1.82 (95% CI 1.12 to 2.94) vs 0.67 (95% CI 0.45 to 0.99) injuries/1000 hours; p=0.002) IIR were both higher during pre-season than in-season. Injury burden for both muscle (52 (95% CI 25 to 152) vs 22 (95% CI 14 to 36) days/1000 hours; p=0.035) and thigh (53 (95% CI 24 to 154) vs 13 (95% CI 7 to 26) days/1000 hours; p=0.003) was also higher during pre-season. This is the first study to investigate differences in injury patterns between pre-season and in-season in senior women&amp;#x27;s football. Muscle and thigh IIR and burden were higher during pre-season, which may be partly explained by a larger proportion of quadriceps femoris injuries. These results suggest that injury prevention strategies in this under-researched population should be prioritised during pre-season, and should focus on the thigh muscles particularly the quadriceps femoris.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.1136/bjsports-2026-112071&quot;&gt;10.1136/bjsports-2026-112071&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43098715/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Inertial Measurement Unit Sleeve Valgus Torque Comparison with Marker Motion Capture and Practical Implications.</title>
     <id>urn:pmid:43217923</id>
