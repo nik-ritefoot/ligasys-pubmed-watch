@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T19:39:22+00:00",
+ "generated": "2026-12-25T19:27:38+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,448 +65,91 @@
   }
  ],
  "counts": {
-  "total": 98,
-  "new": 16,
-  "research": 29,
-  "fieldnotes": 69
+  "total": 99,
+  "new": 3,
+  "research": 28,
+  "fieldnotes": 71
  },
  "records": [
   {
-   "pmid": "43239297",
-   "title": "Acute Effects of Isolated and Combined Knee Pad and Ankle Brace Use on Landing Biomechanics and Jump Performance in Female Volleyball Players.",
-   "journal": "Sports (Basel)",
+   "pmid": "43241150",
+   "title": "Female representation and sex-specific analysis in randomized controlled trials of chronic ankle instability: A systematic review.",
+   "journal": "Foot Ankle Surg",
    "year": "2026",
    "authors": [
-    "Cheung WY",
-    "Yu A",
-    "Kan CW",
-    "Huang Q"
+    "Tayeb K",
+    "Gorenstein N",
+    "Valentino N",
+    "Vummidi S",
+    "et al."
    ],
-   "abstract": "Although knee pads and ankle braces are frequently worn concurrently in volleyball, their combined effects on jump-landing biomechanics and performance remain unclear. This study compared their isolated and combined effects on landing kinetics, kinematics, and jump performance in 18 competitive female volleyball players. Participants performed spike and vertical block jumps under four barefoot conditions: no protective equipment, knee pads only, ankle braces only, and combined use. Motion capture and force plates measured peak vertical ground reaction force (vGRF), joint kinematics, and jump performance. Two-way repeated-measures ANOVAs examined equipment and jump-task effects. Spike jumps produced greater peak combined vGRF than block jumps (p = 0.001). Equipment condition interacted with jump task for peak combined vGRF (p = 0.017), but no within-task equipment comparison was significant after adjustment. Knee pads alone produced greater measured left-ankle dorsiflexion than no equipment and ankle braces alone (adjusted p = 0.027 and 0.004); however, because markers covered by protective devices were mounted on the equipment surface without validation of garment slippage, kinematic findings should be interpreted as provisional. Jump height was lower under all protected conditions than without equipment (adjusted p \u2264 0.039). Combined use did not differ significantly from isolated use in the assessed loading, ankle-dorsiflexion, or performance comparisons. Under these laboratory conditions, combined use did not demonstrate an additional benefit over isolated protection in the examined outcomes; the nonsignificant differences do not establish equivalence.",
-   "doi": "10.3390/sports14120561",
+   "abstract": "Females sprain their ankles at twice the male rate and more often develop chronic ankle instability. How often its trials enroll women and analyze sex is unknown. PubMed, Embase, and the Cochrane Library were searched for randomized controlled trials (RCTs) of chronic ankle instability published since 2019. Representation, analytic use of sex, and female-specific variables were extracted. Of 185 RCTs with retrievable full text, 165 reported sex (6625 participants). Mixed-sex cohorts were 49.6% female (P\u202f=\u202f.76 vs parity). Male-only outnumbered female-only trials (29 vs 11; P\u202f=\u202f.006), chiefly among athletes (39% vs 5%; P\u202f<\u202f.001). Sex was used analytically in 8 of 125 mixed-sex trials (6%); 1 of 136 trials enrolling women recorded menstrual cycle phase. Women were enrolled at parity when both sexes were eligible; shortfalls were male-only athlete trials and near-absent sex-specific analysis. Level II; systematic review.",
+   "doi": "10.1016/j.fas.2026.12.009",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Review"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43239297/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43241150/",
    "matched": [
     {
-     "id": "bracing-orthosis-efficacy",
-     "label": "Bracing / orthosis efficacy & performance cost",
-     "bucket": "research"
+     "id": "menstrual-cycle-injury",
+     "label": "Menstrual cycle / hormonal phase & injury risk (sports)",
+     "bucket": "fieldnotes"
     }
    ],
    "is_new": true,
-   "bucket": "research"
+   "bucket": "fieldnotes"
   },
   {
-   "pmid": "43238262",
-   "title": "Advancing Lower-Extremity Injury Management in Taekwondo: From Epidemiology to Individualized Clinical Decision Support.",
-   "journal": "Clin Pract",
+   "pmid": "43240603",
+   "title": "Patient-Reported Outcomes Do Not Fully Capture Objective Activity Following Unicompartmental Knee Arthroplasty.",
+   "journal": "J Knee Surg",
    "year": "2026",
    "authors": [
-    "Moon SH",
-    "Moon HJ",
-    "Hong JH",
-    "Kim MS",
+    "Wu KA",
+    "Ryan SP",
+    "Wellman SS",
+    "Bolognesi MP",
     "et al."
    ],
-   "abstract": "Taekwondo is a high-intensity combat sport characterized by explosive kicking, rapid acceleration and deceleration, unilateral loading, and frequent contact, resulting in a high burden of lower-extremity injuries. Current epidemiological approaches remain largely focused on describing injury patterns and identifying population-level risk factors, providing limited guidance for individualized injury prevention, rehabilitation, and return-to-sport decision-making. This perspective proposes that future lower-extremity injury management in taekwondo should shift from conventional epidemiological surveillance toward a precision sports medicine framework. A multidimensional approach integrating functional assessment, biomechanical profiling, training load monitoring, psychological readiness, and emerging technologies may provide a more comprehensive strategy for individualized athlete care. Precision sports medicine is defined here as clinician-led integration of repeated individual athlete data to support readiness assessment and monitoring, not individual injury prediction. Future research should prioritize longitudinal studies and validated clinical models that integrate clinical, functional, mechanical, psychological, and sport-specific factors (biological markers only where supported) throughout the injury process. Precision sports medicine should be implemented as a decision-support framework to enhance, rather than replace, clinical expertise. This paradigm shift may facilitate more effective injury prevention, rehabilitation, and return-to-sport strategies for taekwondo athletes. Pain management, recovery support, anti-doping rules, and implementation barriers are also discussed.",
-   "doi": "10.3390/clinpract16120240",
+   "abstract": "Unicompartmental knee arthroplasty (UKA) provides reliable improvement in pain and patient-reported function and is associated with favorable early functional recovery. However, patient-reported outcome measures (PROMs) capture perceived symptoms and function rather than habitual physical activity in daily life. Wearable technology provides an opportunity to objectively quantify real-world functional recovery following UKA. This study evaluated the relationship between PROMs and wearable-derived activity metrics following UKA and assessed whether these measures demonstrated concordant patterns of recovery over time. Thirty-three patients undergoing primary UKA were prospectively enrolled. PROMs, including the Knee injury and Osteoarthritis Outcome Score, Junior (KOOS Jr) and EQ-5D, were collected preoperatively and at 1 month, 3 months, 6 months, and 1 year postoperatively. Objective daily activity metrics including step count, standing time, gait speed, steadiness, and estimated six-minute walk test (6MWT) were collected using wearable technology. Correlations between PROMs and objective activity metrics were assessed using Pearson correlation coefficients with correction for multiple comparisons. The cohort had a mean age of 63.4 \u00b1 9.3 years and mean body mass index of 31.5 \u00b1 4.6 kg/m\u00b2; 15 patients (45.5%) were male. KOOS, Jr improved from 50.7 \u00b1 11.3 preoperatively to 67.0 \u00b1 10.6 at 1 month, 74.5 \u00b1 15.3 at 3 months, 77.6 \u00b1 15.5 at 6 months, and 81.0 \u00b1 13.7 at 1 year. Objective activity metrics demonstrated progressive recovery across the postoperative period, with improvements in ambulatory volume, gait performance, standing time, steadiness, and estimated 6MWT distance. Objective activity metrics demonstrated moderate to strong correlations with one another, particularly among measures of gait speed, walking endurance, and overall ambulatory activity. In contrast, correlations between PROMs and objective activity metrics were weak and inconsistent across time points. Despite perceived functional improvement following UKA, patient-reported outcomes did not correlate strongly with objective activity metrics. The stronger relationships among objective activity metrics compared with PROM-to-activity correlations suggest that wearable-derived measures capture complementary dimensions of functional recovery.",
+   "doi": "10.1055/a-3038-7294",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43238262/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240603/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43240197",
+   "title": "Postoperative recovery and patient-reported outcomes after arthroscopic lateral ankle ligament repair with or without open repair of symptomatic superficial deltoid ligament.",
+   "journal": "J ISAKOS",
+   "year": "2026",
+   "authors": [
+    "Moriwaki D",
+    "Yeo SY",
+    "Jujo Y",
+    "Mori Y",
+    "et al."
+   ],
+   "abstract": "Concomitant deltoid ligament (DL) injury has been increasingly recognized in patients with chronic lateral ankle instability (CLAI), but its association with postoperative recovery and patient-reported outcomes remains unclear. This study compared postoperative recovery and clinical outcomes between patients who underwent arthroscopic lateral ankle ligament repair alone and those who required additional open repair for symptomatic superficial DL injury. A retrospective review was performed of 965 patients who underwent arthroscopic lateral ligament repair for CLAI. Of these, 934 underwent isolated arthroscopic lateral ligament repair (Group I; median age, 18 years) and 31 underwent additional open repair of symptomatic superficial DL (Group D; median age, 28 years). Clinical outcomes included the time to free gait, jogging, and return to sports activities, as well as preoperative and 12-month postoperative Self-Administered Foot Evaluation Questionnaire (SAFE-Q). Multivariable linear regression analyses were performed to assess the independent association of concomitant DL injury with postoperative recovery and SAFE-Q outcomes. Patients in Group D required statistically significantly longer times to achieve free gait (3 vs. 1 day), initiate jogging (23 vs. 18 days), and return to full sports activities (42 vs. 39 days) than those in Group I (all p < 0.01). Multivariable analyses demonstrated that DL injury was independently associated with delayed free gait (\u03b2 = 5.23 days), jogging (\u03b2 = 7.03 days), and return to sports (\u03b2 = 5.69 days). Preoperatively, all SAFE-Q subscale scores were statistically significantly lower in Group D (all p < 0.01). DL injury was independently associated with lower preoperative SAFE-Q scores across all subscales. At 12 months postoperatively, both groups demonstrated statistically significant improvement in all SAFE-Q subscales (all p < 0.001). After adjustment for age, sex, bilateral surgery, and corresponding preoperative SAFE-Q scores, DL injury was not independently associated with lower postoperative SAFE-Q scores. Patients with symptomatic concomitant superficial DL injury demonstrated more severe preoperative symptoms and slower postoperative recovery than those with isolated CLAI. However, additional open repair of superficial DL was not associated with inferior 12-month postoperative patient-reported outcomes. Level 3.",
+   "doi": "10.1016/j.jisako.2026.101278",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43240197/",
    "matched": [
     {
      "id": "return-to-play",
      "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43232881",
-   "title": "AI-Informed Multidimensional Force Sensing with Wearable Edge Computing for Personalized Gait Recognition and Regional Load Monitoring.",
-   "journal": "IEEE J Biomed Health Inform",
-   "year": "2026",
-   "authors": [
-    "Luo H",
-    "Wang Z",
-    "Ma Y",
-    "Wang F",
-    "et al."
-   ],
-   "abstract": "Ambulatory monitoring of plantar loading and gait activity supports healthcare, sports science, and human-robot interaction, yet integrating normal and shear force sensing with wearable gait recognition remains challenging. This paper presents a wearable system that combines bilateral in-shoe multidimensional force sensors with a two-stage deep learning framework for concurrent regional load monitoring and personalized gait recognition. One sensing module beneath the second metatarsal head of each foot captures optical tactile measurements. An upstream model estimates normal force and resultant shear-force magnitude from tactile images and optical flow, while a four-branch temporal convolutional network identifies gait patterns from bilateral force sequences and their derived temporal features. Across six participants performing seven gait tasks on selected outdoor routes, mean within-participant accuracy was 93.28% $\\pm$ 4.08% under chronological holdout and 86.35% $\\pm$ 3.62% under repeated temporal-block evaluation. Ablation experiments supported complementary contributions from normal and shear-force information and bilateral sensing. Leave-one-subject-out evaluation indicated limited transfer to unseen participants and the current dependence on personalization. The complete pipeline was deployed on a waist-mounted NVIDIA Jetson Orin NX, where TensorRT FP16 acceleration sustained 1.75 gait-label updates/s at a mean input power of 9.13\u00a0W during a one-hour benchmark. These findings demonstrate the feasibility of integrating multidimensional force monitoring and personalized gait recognition in a wearable prototype, providing a tool for investigating activity-dependent plantar loading and a foundation for targeted wearable monitoring.",
-   "doi": "10.1109/JBHI.2026.3767094",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43232881/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43235356",
-   "title": "Association between wearable inertial-sensor-derived training-load metrics and musculoskeletal injury in athletes: a systematic review and meta-analysis.",
-   "journal": "BMC Musculoskelet Disord",
-   "year": "2026",
-   "authors": [
-    "Zhang Y",
-    "Ning Z",
-    "Wang Y",
-    "Zhang W"
-   ],
-   "abstract": "Wearable inertial sensors are widely used to monitor training load in sport, yet whether these proxy measures of external mechanical loading are associated with musculoskeletal (MSK) injury has not been systematically evaluated as a distinct exposure class. This review synthesised the association between inertial-sensor-derived load metrics and MSK injury and appraised the certainty of the evidence. Six databases were searched from inception through June 2026. Longitudinal studies reporting odds ratios, relative risks, or hazard ratios linking accelerometer-derived load metrics to physician-diagnosed or time-loss MSK injury were eligible. Risk of bias was assessed using ROBINS-E and evidence certainty using GRADE. Random-effects meta-analysis used restricted maximum likelihood estimation with the Hartung-Knapp-Sidik-Jonkman adjustment. Eleven studies (508 athletes, six sports plus one military cohort) were included. Risk of bias was Some Concerns in six and High in five studies. The exploratory pooled estimate combining different effect-measure types was 2.74 (95% confidence interval 1.89 to 3.96; I-squared 38%); however, injury proportions exceeded 10% in several studies, making the rare-outcome approximation questionable. Effect-type-stratified analyses, which should receive greater interpretive weight, yielded 2.54 (0.84 to 7.68) for odds-ratio-only and 2.98 (1.59 to 5.60) for relative-risk-only studies. The cumulative load-magnitude subgroup (k\u2009=\u20095) showed a pooled effect size of 2.86 (2.08 to 3.93; I-squared 0%), whereas the acute-to-chronic workload ratio subgroup (k\u2009=\u20095) was non-significant under conservative inference (2.64, 0.86 to 8.13; I-squared 69%). All GRADE outcomes were rated Very Low certainty. The evidence is of Very Low certainty and should be considered hypothesis-generating. A possible positive association was observed between elevated inertial-sensor-derived training loads and MSK injury, but pooled values should not be interpreted as causal effect magnitudes or as evidence of predictive ability. Because different constructs were examined in different populations, no inference about construct superiority can be drawn. The current evidence does not support the establishment of reliable load thresholds for injury prevention. PROSPERO CRD420251135945.",
-   "doi": "10.1186/s12891-026-10503-x",
-   "pubtypes": [
-    "Journal Article",
-    "Systematic Review",
-    "Meta-Analysis"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43235356/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43239324",
-   "title": "Chronic Static Stretching and Postural Control: An Integrative Narrative Review of Sensorimotor Adaptation and Functional Transfer.",
-   "journal": "Sports (Basel)",
-   "year": "2026",
-   "authors": [
-    "Rusimova G"
-   ],
-   "abstract": "This integrative narrative review examined whether lower-limb static stretching for at least two weeks improved performance on specific postural tasks and whether measured sensorimotor changes were linked to changes in performance. Six searches across PubMed, Scopus and Web of Science identified 527 unique records. Database screening and targeted searches yielded 61 reports (33 primary and 28 supporting or limited). Findings were synthesized by sensorimotor outcome and postural task. Selected reflex responses changed under specific testing conditions. Proprioception, muscle activation and response timing showed no consistent improvement. In adolescent soccer players with restricted hip motion, reach improved more after stretching than after foam rolling. In people with chronic ankle instability, calf stretching produced a small reduction in standing errors relative to an untreated control. Comparative findings for functional mobility remained inconclusive. Landing-related evidence did not establish improved postural recovery. Strength and reach covaried in selected tests, but the studies did not establish that a neural change mediated a postural benefit. Small, heterogeneous samples, shared cohorts, incomplete reporting and partial source access constrained interpretation. Range-of-motion gains did not consistently accompany improved postural performance. When the goal is to improve balance, assessment should include the target postural task and joint range of motion.",
-   "doi": "10.3390/sports14120589",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43239324/",
-   "matched": [
-    {
-     "id": "ankle-instability-mechanism",
-     "label": "Chronic ankle instability \u2014 mechanisms",
-     "bucket": "research"
-    }
-   ],
-   "is_new": true,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43232426",
-   "title": "Dynamic Power Management with Context-Aware Optimization for Long-Term Wearable Plantar Pressure Monitoring via a Smart Insole System.",
-   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
-   "year": "2026",
-   "authors": [
-    "Peng S",
-    "Depreeuw Y",
-    "Matricali GA",
-    "Deschamps K",
-    "et al."
-   ],
-   "abstract": "Wearable plantar pressure monitoring systems are widely used for diabetic foot ulcer prevention, gait assessment, and rehabilitation; however, continuous sensing and wireless transmission often limit battery life to only a few days. This work presents a smart insole system that achieves multi-week operation without requiring specialized hardware or energy harvesting. The system integrates an eight-channel plantar pressure sensor array, a six-axis inertial measurement unit (IMU), and Bluetooth Low Energy (BLE) communication on an STM32WB30 embedded platform. A lightweight on-device decision tree-based activity recognition model achieves over 99% classification accuracy across eight daily activities using simple time-domain features. Based on the inferred activity context, the firmware dynamically adapts pressure sampling rates, IMU operating modes, and BLE communication behavior, deactivating high-power components during static or low-information activities while enabling high-fidelity sensing only when needed. Experimental results demonstrate that the proposed strategy reduces the average system current from 12.3 mA to approximately 1.0 mA, corresponding to a 92% reduction in power consumption. Battery life projections using representative European daily activity profiles indicate that a 500 mAh battery can support more than 60 days of continuous operation. These results highlight activity-aware adaptation as a key enabler of long-term, practical plantar pressure monitoring.",
-   "doi": "10.1109/EMBC60369.2026.11837193",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43232426/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43232647",
-   "title": "GaitMM: A Knowledge-Guided Multi-Modal Mixture-Of-Experts Framework for Ankle Exoskeleton Locomotion Recognition.",
-   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
-   "year": "2026",
-   "authors": [
-    "Shi J",
-    "Yang Y",
-    "Zhu H",
-    "Zou P",
-    "et al."
-   ],
-   "abstract": "Reliable locomotion mode recognition is essential for safe and adaptive assistance in wearable exoskeletons. However, achieving robust recognition for the ankle exoskeletons is considered challenging. Biologically, ankle joint exhibits high dynamics within a narrow motion range and suffers from ground impact interference. Practically, sensing system configured around the ankle and shank is constrained by limited mounting space and user comfort. Herein, we propose GaitMM, a Gait-domain knowledge-guided Multimodal Mixture-of-experts framework fusing inertial measurement units, Hall-effect-based plantar-pressure units, and time-of-flight sensors, for real-time locomotion recognition. To improve both robustness and interpretability, we introduce a ToF-consistent distribution regularization that aligns expert routing with gait-domain prior knowledge. A dataset from 11 participants wearing an experimental ankle exoskeleton across 8 locomotion modes was collected. Experiments showed that GaitMM achieves 84.06% accuracy in 8-class recognition with 7.16 ms inference latency, outperforming the TCN baseline by 1.78%. These results demonstrate the viability of our method for practical, real-time multimodal locomotion recognition for wearable robotic orthotics and exoskeleton applications.",
-   "doi": "10.1109/EMBC60369.2026.11837524",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43232647/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43232557",
-   "title": "Kinematic Effects of a Transtibial Prosthesis with Coronal and Toe Compliance on Flat and Inclined Gait: A Pilot Study.",
-   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
-   "year": "2026",
-   "authors": [
-    "Galindo-Leon S",
-    "Kadone H",
-    "Hassan M",
-    "Shimizu Y",
-    "et al."
-   ],
-   "abstract": "Current transtibial prostheses are optimized for sagittal motion, with limited attention to coronal plane compliance or toe articulation. However, the absence of inversion-eversion mechanics and toe dorsiflexion can affect mediolateral stability and gait propulsion, especially on challenging surfaces. This pilot study investigates the kinematic effects of providing both coronal-plane and toe compliance in a passive, 3-degree-of-freedom (DOF) transtibial prosthesis. Two individuals with unilateral transtibial amputation walked over a circuit containing a flat and a 6\u00b0crossed-slope section under three prosthetic conditions: their own daily-use prosthesis, a 1-DOF version of the prosthetic foot, and a version with coronal and toe compliance. Lower-limb kinematics were recorded and analyzed across joints and planes. Results showed the compliant configuration consistently reduced pelvic obliquity and increased ankle coronal mobility. However, sagittal plane adaptations, particularly at the hip and pelvis, varied between participants, reflecting individual gait strategies. Inclined gait trials highlighted the ability of the compliant foot to match surface tilt through ankle inversion, improving terrain accommodation. These findings suggest that providing coronal and toe compliance can enhance multiplanar kinematic function and should be considered in prosthetic designs. Further studies with a larger cohort are needed to validate the results and assess long-term adaptation.",
-   "doi": "10.1109/EMBC60369.2026.11837419",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43232557/",
-   "matched": [
-    {
-     "id": "inversion-kinematics",
-     "label": "Inversion injury kinematics & load paths",
-     "bucket": "research"
-    }
-   ],
-   "is_new": true,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43237883",
-   "title": "Meta-Analysis of Application Value and Effectiveness of Electrochemical Sensor in Detecting Sweat Sodium Concentration Before and After Exercise.",
-   "journal": "Biosensors (Basel)",
-   "year": "2026",
-   "authors": [
-    "Liu X",
-    "Ren Y",
-    "Xin J",
-    "Bian Y"
-   ],
-   "abstract": "Accurate monitoring of sweat sodium during exercise is critical for personalized electrolyte replenishment and heat illness prevention, yet traditional laboratory methods fail to support real-time on-site detection. This study systematically evaluates the accuracy and consistency of electrochemical sensors for pre- and post-exercise sweat sodium detection and identifies key influencing factors to provide evidence for their standardized application in sports science. A meta-analysis was conducted following the PRISMA 2020 statement. Seven Chinese and English databases were searched from inception to 12 April 2026. Two researchers independently performed literature screening, data extraction and quality assessment, with disagreements resolved by a third researcher. Correlation coefficients were pooled via Fisher's Z transformation with a random-effects model, and heterogeneity was explored via subgroup analysis and meta-regression. Twenty-three studies were included; among them, 14 with extractable correlation coefficients and derivable standard errors entered the quantitative correlation synthesis, whereas the seven single-subject (n = 1) studies, in which the sampling variance of Fisher's Z is undefined, and two further studies without an extractable correlation coefficient were retained for qualitative description. The pooled correlation coefficient between electrochemical sensors and reference methods was r = 0.942 (95% CI: 0.887-0.971; pooled Fisher's Z = 1.75, p < 0.001), with moderate heterogeneity (I2 = 52%), for which sensor type, exercise mode and intensity were examined as candidate sources. In a mean-difference synthesis of seven paired datasets, the sensors read 2.4 mM lower than the reference method, roughly 3-12% of the 20-80 mmol/L range of sweat sodium, but the pooled difference was not statistically significant (95% CI: -5.10 to 0.29; I2 = 84%; Z = 1.75, p = 0.080). Egger's test on the primary Fisher's Z synthesis indicated significant funnel-plot asymmetry consistent with a small-study effect (intercept 2.46, 95% CI 1.49-3.44, p < 0.001); leave-one-out sensitivity analysis kept the pooled r within 0.94-0.96, supporting the direction of the result, although small-study influence should be noted. Electrochemical sensors correlate strongly with traditional methods and show no statistically significant systematic bias, so they are suitable for real-time on-site sweat sodium monitoring once device-specific calibration against a reference method is applied; current evidence remains limited by small and heterogeneous samples. Standardized protocols and device optimization will further promote their application in exercise electrolyte management and personalized hydration.",
-   "doi": "10.3390/bios16120701",
-   "pubtypes": [
-    "Journal Article",
-    "Meta-Analysis",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43237883/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43232173",
-   "title": "Predicting Slips on Icy Surfaces with Wearable Sensors: Exploring the Potential to Develop a Slip Warning System.",
-   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
-   "year": "2026",
-   "authors": [
-    "Dadkhah D",
-    "Ghomashchi H",
-    "Movahhedinia H",
-    "Dutta T"
-   ],
-   "abstract": "Falls on icy surfaces cause many injuries in cold-weather regions. Although slip-resistant winter footwear reduces fall risk, even the best currently available footwear does not prevent all slips. The objective of this study was to evaluate whether data from a foot-mounted wearable sensor system could estimate imminent slip risk one step ahead to support real-time warning and gait adaptation. Inertial and audio data were collected from sensors attached to the foot and footwear of 27 participants while they walked on laboratory ice, and features from these signals were used to train an XGBoost classifier. Using a balanced dataset of 6,972 steps with a 1:1 ratio of nonslip-to-slip and nonslip-to-nonslip transitions and leave-one-participant-out evaluation, the model achieved a median ROC-AUC of 0.63. In an exploratory within-participant random split, ROC-AUC increased to 0.72, indicating a generalization gap that motivates personalization strategies. These findings suggest that foot-mounted inertial and acoustic sensing can support imminent slip-risk estimation in a future wearable warning system, while the observed generalization gap indicates that robust real-time deployment will likely require personalization.",
-   "doi": "10.1109/EMBC60369.2026.11837571",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43232173/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43237830",
-   "title": "Recent Advances in Knee Exoskeletons for Locomotion Assistance: A Review.",
-   "journal": "Biomimetics (Basel)",
-   "year": "2026",
-   "authors": [
-    "Wang C",
-    "Tong J",
-    "Qiu S",
-    "Shen C",
-    "et al."
-   ],
-   "abstract": "Knee exoskeletons represent a significant branch of lower-limb exoskeleton robots, holding broad application prospects in lower-limb rehabilitation and human motion augmentation. Prior lower-limb exoskeleton research has predominantly focused on integrated hip-knee-ankle full lower-limb systems. In recent years, as wearable robot technology has gradually moved toward practical deployment, single-joint lower-limb exoskeletons designed for daily scenarios have emerged as a research hot spot. Currently, reviews specifically addressing knee exoskeletons remain relatively scarce, lacking a comprehensive synthesis of the latest research findings. To address this gap, this paper reviews recent literature on knee exoskeletons, covering mechanical configuration design, actuators and drive methods, control strategies, application scenarios, and experimental evaluation frameworks. The limitations of existing research are summarized, and future development directions are discussed. This review aims to provide a comprehensive reference for researchers in this field and to promote the translation of knee exoskeletons from laboratory prototypes toward practical daily-use equipment.",
-   "doi": "10.3390/biomimetics11120914",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43237830/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43232420",
-   "title": "RL-Based Assist-as-Needed Control of an Ankle Exoskeleton for Drop Foot Rehabilitation.",
-   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
-   "year": "2026",
-   "authors": [
-    "Xiang K",
-    "Wang J",
-    "Hou ZG",
-    "Wang W"
-   ],
-   "abstract": "Although robot-assisted training has been used for foot drop rehabilitation, conventional controllers often provide passive assistance that may lead to patients' dependence on the exoskeleton. To promote patients' active engagement, a reinforcement learning based assist-as-needed (AAN) control framework was proposed for an ankle exoskeleton developed by our group. The AAN control was designed with a dual-layer policy architecture: the patient's muscle activation was generated by a human motor policy and an exoskeleton policy was used to provide only the supplementary torque required to complete the movement. Then, to enhance generalization across impairment levels, the exoskeleton policy was trained with domain randomization across a clinically relevant range of muscle weakness (5%-35% of healthy strength). Effective assistive performance was demonstrated across all tested impairment levels. Crucially, the exoskeleton policy adaptively adjusted assistive torque based on residual muscle strength, providing greater support to the patients under more severe impairment (average 8.8 Nm at 5% strength) and less assistance to those with greater residual strength (average 6.8 Nm at 35% strength). The entire training and torque calculation were conducted in simulation, by which risks associated with human experiments can be reduced and a foundation for future Sim-to-Real transfer can be established.",
-   "doi": "10.1109/EMBC60369.2026.11837159",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43232420/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43237240",
-   "title": "Structural and functional brain findings in chronic ankle instability: A systematic review.",
-   "journal": "J Sports Sci",
-   "year": "2026",
-   "authors": [
-    "He S",
-    "Zhang X",
-    "Ogasawara I"
-   ],
-   "abstract": "In this systematic review, we summarise structural and functional brain differences between adults with chronic ankle instability (CAI) and healthy controls, together with reported clinical associations. PubMed, Web of Science, Scopus, CINAHL and CENTRAL were searched from inception to 29 September 2026. Eligible English-language studies compared adults with CAI and healthy controls using neuroimaging or neurophysiological measures. Methodological quality was assessed using design-specific versions of the Newcastle-Ottawa Scale, and findings were synthesised narratively. Twenty-nine studies (25 cross-sectional and four case-control) reported 728 participants with CAI and 760 controls; participant overlap could not be excluded. Functional and structural outcomes were reported in twenty-two and eight studies, respectively, with one contributing to both. Differences involved cortical, subcortical, and cerebellar regions, with heterogeneous directions across tasks and measures. Some neural measures were associated with proprioception, balance, and self-reported function. Limited control of confounding and methodological heterogeneity constrains interpretation. The findings describe neural correlates of CAI without establishing injury-induced changes or causal mechanisms. Longitudinal and experimental studies are needed to clarify temporal relationships and clinical relevance. The review was funded by JSPS KAKENHI (22H03480) and retrospectively registered with INPLASY (INPLASY202690013).",
-   "doi": "10.1080/02640414.2026.2782283",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43237240/",
-   "matched": [
-    {
-     "id": "ankle-instability-mechanism",
-     "label": "Chronic ankle instability \u2014 mechanisms",
-     "bucket": "research"
-    }
-   ],
-   "is_new": true,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43232617",
-   "title": "Supervised and Semi-Supervised Transfer Learning for Ankle Exoskeleton Control.",
-   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
-   "year": "2026",
-   "authors": [
-    "Bhambhani Y",
-    "Ortiz M",
-    "Ianez E",
-    "Roa J",
-    "et al."
-   ],
-   "abstract": "Electroencephalography (EEG)-based motor imagery (MI) decoding offers a non-invasive route to intent-driven lower-limb exoskeleton control, but performance often degrades across users and sessions due to EEG non-stationarity. To reduce calibration needs and improve control safety, we combine subject-incremental transfer learning with a semi-supervised latent-learning approach that can behave more conservatively near uncertain decision boundaries. We present an open-loop brain-computer interface (BCI) study with five participants wearing an EEG cap while attached to an ankle exoskeleton performing repeated dorsiflexion. We compare a linear Passive-Aggressive classifier (PA) against a semi-supervised latent-learning network (SEMI) for Relax (class 0) versus kinesthetic MI (class 1) decoding in two conditions: static (ST; exoskeleton stationary) and dynamic (DY; repeated ankle motion). Both methods follow the same subject-incremental protocol with limited calibration $(k=2)$, and separate ST and DY decoders are trained. Across subjects, SEMI improved window-level accuracy relative to PA (ST: 0.76 \u00b1 0.03 \u2192 0.86 \u00b1 0.04; DY: 0.79 \u00b1 0.02 \u2192 0.89 \u00b1 0.04). It also reduced MI \"dropout\" risk, quantified by the stop false-positive ratio (Stop-FPR; false 5-of-6 zero triggers within MI blocks) (ST: 21.0 \u00b1 26.2% \u2192 4.8 \u00b1 4.1%; DY: $25.2 \\pm 20.7 \\% \\rightarrow 4.6 \\pm 3.4 \\%$; PA \u2192 SEMI). t-distributed stochastic neighbor embedding (t-SNE) visualizations further showed clear class structure with an intermediate region consistent with conservative handling of ambiguous samples. Overall, these results suggest that semi-supervised subject-incremental transfer learning can improve MI decoding and reduce persistence-based event risks, supporting safer future closed-loop ankle-exoskeleton control under limited calibration.",
-   "doi": "10.1109/EMBC60369.2026.11836770",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43232617/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43238671",
-   "title": "Training Load Monitoring and Specific Match Demands in U-15 Football Players: Using a 50-Hz GNSS Approach.",
-   "journal": "J Funct Morphol Kinesiol",
-   "year": "2026",
-   "authors": [
-    "Izzo R",
-    "Eliano C",
-    "Armada-Zarco JM",
-    "Scheggia G",
-    "et al."
-   ],
-   "abstract": "Background: Football professionals are continually seeking training methods that effectively replicate the physical demands of official matches. Objective: To enhance knowledge aimed at improving training methodologies in youth football, this study investigated the correlation and differences between training workloads and official match demands in 14- and 15-year-old players. Methods: The sample comprised 12 sub-elite Under-15 (U-15) male football players (14.58 \u00b1 0.51 years old, 59.88 \u00b1 2.40 kg body weight, 170.38 \u00b1 3.37 cm height). Data were collected from 40 training sessions conducted on a synthetic turf pitch (105 m \u00d7 65 m; held three times per week) and 16 official matches (7 away, 9 home; 70 min in duration). External loads were monitored using a high-precision 50-Hz global navigation satellite systems (GNSS) and Sensor Fusion wearable technology device (K-Sport, Italy). Results: After multiplicity adjustment, significant positive correlations between training and official match demands were observed for distance covered at >24 km/h (Pearson's r [r] = 0.84, q = 0.010) and peak speed in 11 vs. 11 training matches (r = 0.83, q = 0.010), whereas nominal correlations for sprint training, decelerations, and metabolic power (r = 0.66-0.69, p \u2264 0.019; q = 0.082) were exploratory. Official matches elicited higher mean values than average training sessions across total distance, relative intensity, high-speed/sprint running, and peak speed (adjusted p-value [padj] \u2264 0.016), while notable exceptions occurred in specific formats and neuromuscular/energetic metrics, including higher acceleration counts in general training and higher metabolic power in 11 vs. 11 training matches than in official matches. Conclusions: In sub-elite U-15 football players, training-to-match differences vary across external load metrics and training formats, with official matches imposing higher mean demands than average training sessions in total volume, relative intensity, high-speed/sprint running, and peak velocity, while reflecting weekly microcycle structure and context-specific task demands.",
-   "doi": "10.3390/jfmk11040517",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43238671/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43239317",
-   "title": "Wearable and Marker-Less Sensing for Load and Technique Quantification in Combat Sports: A Scoping Review, with Fencing as an Illustrative Case.",
-   "journal": "Sports (Basel)",
-   "year": "2026",
-   "authors": [
-    "Ni\u0163\u0103 VA",
-    "Ni\u0163\u0103 VD"
-   ],
-   "abstract": "Combat sports require measurement systems that tolerate contact and protective equipment. Following JBI and PRISMA-ScR guidance, this scoping review mapped how wearable, marker-less and equipment-embedded sensors were used to quantify load, physiological response and technique in boxing, judo, wrestling, taekwondo and fencing, and what measurement-property evidence accompanies their outputs. PubMed and IEEE Xplore (2015-2026) were searched, with citation searching; no protocol was registered. One reviewer screened all records (a second screened a random 20% sample, \u03ba=0.75) and charted all reports and assigned the evidence tiers without a second check. We included 234 reports; 39 were charted from abstracts and eligibility notes, and 30 other records could not be retrieved. A Scopus coverage check identified 246 further possibly eligible records, which were not assessed. Forty-six reports (20%) presented a strong-tier evaluation of the analysed output (criterion agreement, between-day reliability, verified event detection or testing on unseen athletes), and 35 (15%) a weak-tier evaluation only; the tiers classify the type of evaluation, not its quality. Of 47 machine learning evaluations, 14 tested models on athletes not used for training. Four reports paired head-impact exposure with an acute health endpoint; none linked sensor exposure to subsequent injury. We propose a 14-item reporting checklist adapted from existing guidance.",
-   "doi": "10.3390/sports14120581",
-   "pubtypes": [
-    "Journal Article",
-    "Review"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43239317/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
      "bucket": "fieldnotes"
     }
    ],
@@ -733,6 +376,33 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43239297",
+   "title": "Acute Effects of Isolated and Combined Knee Pad and Ankle Brace Use on Landing Biomechanics and Jump Performance in Female Volleyball Players.",
+   "journal": "Sports (Basel)",
+   "year": "2026",
+   "authors": [
+    "Cheung WY",
+    "Yu A",
+    "Kan CW",
+    "Huang Q"
+   ],
+   "abstract": "Although knee pads and ankle braces are frequently worn concurrently in volleyball, their combined effects on jump-landing biomechanics and performance remain unclear. This study compared their isolated and combined effects on landing kinetics, kinematics, and jump performance in 18 competitive female volleyball players. Participants performed spike and vertical block jumps under four barefoot conditions: no protective equipment, knee pads only, ankle braces only, and combined use. Motion capture and force plates measured peak vertical ground reaction force (vGRF), joint kinematics, and jump performance. Two-way repeated-measures ANOVAs examined equipment and jump-task effects. Spike jumps produced greater peak combined vGRF than block jumps (p = 0.001). Equipment condition interacted with jump task for peak combined vGRF (p = 0.017), but no within-task equipment comparison was significant after adjustment. Knee pads alone produced greater measured left-ankle dorsiflexion than no equipment and ankle braces alone (adjusted p = 0.027 and 0.004); however, because markers covered by protective devices were mounted on the equipment surface without validation of garment slippage, kinematic findings should be interpreted as provisional. Jump height was lower under all protected conditions than without equipment (adjusted p \u2264 0.039). Combined use did not differ significantly from isolated use in the assessed loading, ankle-dorsiflexion, or performance comparisons. Under these laboratory conditions, combined use did not demonstrate an additional benefit over isolated protection in the examined outcomes; the nonsignificant differences do not establish equivalence.",
+   "doi": "10.3390/sports14120561",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239297/",
+   "matched": [
+    {
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
    "pmid": "43198316",
    "title": "Adaptations in muscle function during Anterior Crucial Ligament rehabilitation: A multi-site wearable ultrasound pilot study.",
    "journal": "Clin Biomech (Bristol)",
@@ -750,6 +420,62 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43198316/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43238262",
+   "title": "Advancing Lower-Extremity Injury Management in Taekwondo: From Epidemiology to Individualized Clinical Decision Support.",
+   "journal": "Clin Pract",
+   "year": "2026",
+   "authors": [
+    "Moon SH",
+    "Moon HJ",
+    "Hong JH",
+    "Kim MS",
+    "et al."
+   ],
+   "abstract": "Taekwondo is a high-intensity combat sport characterized by explosive kicking, rapid acceleration and deceleration, unilateral loading, and frequent contact, resulting in a high burden of lower-extremity injuries. Current epidemiological approaches remain largely focused on describing injury patterns and identifying population-level risk factors, providing limited guidance for individualized injury prevention, rehabilitation, and return-to-sport decision-making. This perspective proposes that future lower-extremity injury management in taekwondo should shift from conventional epidemiological surveillance toward a precision sports medicine framework. A multidimensional approach integrating functional assessment, biomechanical profiling, training load monitoring, psychological readiness, and emerging technologies may provide a more comprehensive strategy for individualized athlete care. Precision sports medicine is defined here as clinician-led integration of repeated individual athlete data to support readiness assessment and monitoring, not individual injury prediction. Future research should prioritize longitudinal studies and validated clinical models that integrate clinical, functional, mechanical, psychological, and sport-specific factors (biological markers only where supported) throughout the injury process. Precision sports medicine should be implemented as a decision-support framework to enhance, rather than replace, clinical expertise. This paradigm shift may facilitate more effective injury prevention, rehabilitation, and return-to-sport strategies for taekwondo athletes. Pain management, recovery support, anti-doping rules, and implementation barriers are also discussed.",
+   "doi": "10.3390/clinpract16120240",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238262/",
+   "matched": [
+    {
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43232881",
+   "title": "AI-Informed Multidimensional Force Sensing with Wearable Edge Computing for Personalized Gait Recognition and Regional Load Monitoring.",
+   "journal": "IEEE J Biomed Health Inform",
+   "year": "2026",
+   "authors": [
+    "Luo H",
+    "Wang Z",
+    "Ma Y",
+    "Wang F",
+    "et al."
+   ],
+   "abstract": "Ambulatory monitoring of plantar loading and gait activity supports healthcare, sports science, and human-robot interaction, yet integrating normal and shear force sensing with wearable gait recognition remains challenging. This paper presents a wearable system that combines bilateral in-shoe multidimensional force sensors with a two-stage deep learning framework for concurrent regional load monitoring and personalized gait recognition. One sensing module beneath the second metatarsal head of each foot captures optical tactile measurements. An upstream model estimates normal force and resultant shear-force magnitude from tactile images and optical flow, while a four-branch temporal convolutional network identifies gait patterns from bilateral force sequences and their derived temporal features. Across six participants performing seven gait tasks on selected outdoor routes, mean within-participant accuracy was 93.28% $\\pm$ 4.08% under chronological holdout and 86.35% $\\pm$ 3.62% under repeated temporal-block evaluation. Ablation experiments supported complementary contributions from normal and shear-force information and bilateral sensing. Leave-one-subject-out evaluation indicated limited transfer to unseen participants and the current dependence on personalization. The complete pipeline was deployed on a waist-mounted NVIDIA Jetson Orin NX, where TensorRT FP16 acceleration sustained 1.75 gait-label updates/s at a mean input power of 9.13\u00a0W during a one-hour benchmark. These findings demonstrate the feasibility of integrating multidimensional force monitoring and personalized gait recognition in a wearable prototype, providing a tool for investigating activity-dependent plantar loading and a foundation for targeted wearable monitoring.",
+   "doi": "10.1109/JBHI.2026.3767094",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43232881/",
    "matched": [
     {
      "id": "wearable-prevention",
@@ -838,33 +564,33 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43073698",
-   "title": "Bilateral gait biomechanics in individuals with varying levels of kinesiophobia after anterior cruciate ligament reconstruction: a cross-sectional study.",
-   "journal": "J Orthop Surg Res",
+   "pmid": "43235356",
+   "title": "Association between wearable inertial-sensor-derived training-load metrics and musculoskeletal injury in athletes: a systematic review and meta-analysis.",
+   "journal": "BMC Musculoskelet Disord",
    "year": "2026",
    "authors": [
-    "Tu J",
-    "Li M",
-    "Sun Z",
-    "Xiu Y",
-    "et al."
+    "Zhang Y",
+    "Ning Z",
+    "Wang Y",
+    "Zhang W"
    ],
-   "abstract": "To investigate whether bilateral gait biomechanical characteristics differ among individuals with varying levels of kinesiophobia after anterior cruciate ligament reconstruction (ACLR) and healthy controls. This cross-sectional observational study included 36 individuals who were \u2265\u200912 months post-ACLR and 18 healthy controls. Individuals after ACLR were classified into high- and low-kinesiophobia groups using a predefined TSK-17 cutoff score of 40. A three-dimensional motion capture system synchronized with force platforms was used to quantify bilateral gait biomechanics during self-selected walking, including spatiotemporal, kinematic, and kinetic parameters. Limb symmetry indices (LSIs) were calculated for prespecified bilateral gait variables, and exploratory analyses examined associations between continuous TSK-17 scores and biomechanical outcomes. Compared with healthy controls, individuals after ACLR demonstrated reduced knee flexion-extension range of motion (ROM), with greater reductions in the high-kinesiophobia group than in the low-kinesiophobia group. Specifically, the involved limb had a 10.0\u00b0 lower knee flexion-extension ROM in the high-kinesiophobia group than in the low-kinesiophobia group (95% CI 5.8-14.2\u00b0). The contralateral limb also showed reduced knee flexion-extension ROM compared with healthy controls in both ACLR groups (high-kinesiophobia group: mean difference\u2009-\u20097.3\u00b0, 95% CI - 10.7 to -\u20093.9\u00b0; low-kinesiophobia group: mean difference\u2009-\u20096.4\u00b0, 95% CI - 9.8 to -\u20093.0\u00b0). Differences in selected joint moments, including hip adduction, knee varus-valgus, and ankle inversion-eversion moments, were joint- and limb-specific among groups. Knee flexion-extension ROM LSI differed among groups, with greater deviations from 100% observed in both ACLR groups than in healthy controls, indicating differences in numerical bilateral symmetry estimates. Exploratory analyses identified no consistent associations between continuous TSK-17 scores and gait biomechanical variables after correction for multiple comparisons. Varying levels of kinesiophobia after ACLR were associated with differences in bilateral gait biomechanics, particularly knee flexion-extension ROM. TSK-17 scores alone may not be sufficient to identify individual gait abnormalities; therefore, integrating psychological assessment with objective gait evaluation may provide a more comprehensive basis for individualized rehabilitation planning.",
-   "doi": "10.1186/s13018-026-07151-1",
+   "abstract": "Wearable inertial sensors are widely used to monitor training load in sport, yet whether these proxy measures of external mechanical loading are associated with musculoskeletal (MSK) injury has not been systematically evaluated as a distinct exposure class. This review synthesised the association between inertial-sensor-derived load metrics and MSK injury and appraised the certainty of the evidence. Six databases were searched from inception through June 2026. Longitudinal studies reporting odds ratios, relative risks, or hazard ratios linking accelerometer-derived load metrics to physician-diagnosed or time-loss MSK injury were eligible. Risk of bias was assessed using ROBINS-E and evidence certainty using GRADE. Random-effects meta-analysis used restricted maximum likelihood estimation with the Hartung-Knapp-Sidik-Jonkman adjustment. Eleven studies (508 athletes, six sports plus one military cohort) were included. Risk of bias was Some Concerns in six and High in five studies. The exploratory pooled estimate combining different effect-measure types was 2.74 (95% confidence interval 1.89 to 3.96; I-squared 38%); however, injury proportions exceeded 10% in several studies, making the rare-outcome approximation questionable. Effect-type-stratified analyses, which should receive greater interpretive weight, yielded 2.54 (0.84 to 7.68) for odds-ratio-only and 2.98 (1.59 to 5.60) for relative-risk-only studies. The cumulative load-magnitude subgroup (k\u2009=\u20095) showed a pooled effect size of 2.86 (2.08 to 3.93; I-squared 0%), whereas the acute-to-chronic workload ratio subgroup (k\u2009=\u20095) was non-significant under conservative inference (2.64, 0.86 to 8.13; I-squared 69%). All GRADE outcomes were rated Very Low certainty. The evidence is of Very Low certainty and should be considered hypothesis-generating. A possible positive association was observed between elevated inertial-sensor-derived training loads and MSK injury, but pooled values should not be interpreted as causal effect magnitudes or as evidence of predictive ability. Because different constructs were examined in different populations, no inference about construct superiority can be drawn. The current evidence does not support the establishment of reliable load thresholds for injury prevention. PROSPERO CRD420251135945.",
+   "doi": "10.1186/s12891-026-10503-x",
    "pubtypes": [
     "Journal Article",
-    "Observational Study"
+    "Systematic Review",
+    "Meta-Analysis"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43073698/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43235356/",
    "matched": [
     {
-     "id": "inversion-kinematics",
-     "label": "Inversion injury kinematics & load paths",
-     "bucket": "research"
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
     }
    ],
    "is_new": false,
-   "bucket": "research"
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43128740",
@@ -1015,6 +741,31 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43239324",
+   "title": "Chronic Static Stretching and Postural Control: An Integrative Narrative Review of Sensorimotor Adaptation and Functional Transfer.",
+   "journal": "Sports (Basel)",
+   "year": "2026",
+   "authors": [
+    "Rusimova G"
+   ],
+   "abstract": "This integrative narrative review examined whether lower-limb static stretching for at least two weeks improved performance on specific postural tasks and whether measured sensorimotor changes were linked to changes in performance. Six searches across PubMed, Scopus and Web of Science identified 527 unique records. Database screening and targeted searches yielded 61 reports (33 primary and 28 supporting or limited). Findings were synthesized by sensorimotor outcome and postural task. Selected reflex responses changed under specific testing conditions. Proprioception, muscle activation and response timing showed no consistent improvement. In adolescent soccer players with restricted hip motion, reach improved more after stretching than after foam rolling. In people with chronic ankle instability, calf stretching produced a small reduction in standing errors relative to an untreated control. Comparative findings for functional mobility remained inconclusive. Landing-related evidence did not establish improved postural recovery. Strength and reach covaried in selected tests, but the studies did not establish that a neural change mediated a postural benefit. Small, heterogeneous samples, shared cohorts, incomplete reporting and partial source access constrained interpretation. Range-of-motion gains did not consistently accompany improved postural performance. When the goal is to improve balance, assessment should include the target postural task and joint range of motion.",
+   "doi": "10.3390/sports14120589",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239324/",
+   "matched": [
+    {
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
    "pmid": "43144794",
    "title": "Comparison of endoscopic and open surgery for treatment of Haglund syndrome: a meta-analysis of comparative studies.",
    "journal": "J Foot Ankle Surg",
@@ -1126,6 +877,34 @@
    ],
    "is_new": false,
    "bucket": "research"
+  },
+  {
+   "pmid": "43232426",
+   "title": "Dynamic Power Management with Context-Aware Optimization for Long-Term Wearable Plantar Pressure Monitoring via a Smart Insole System.",
+   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+   "year": "2026",
+   "authors": [
+    "Peng S",
+    "Depreeuw Y",
+    "Matricali GA",
+    "Deschamps K",
+    "et al."
+   ],
+   "abstract": "Wearable plantar pressure monitoring systems are widely used for diabetic foot ulcer prevention, gait assessment, and rehabilitation; however, continuous sensing and wireless transmission often limit battery life to only a few days. This work presents a smart insole system that achieves multi-week operation without requiring specialized hardware or energy harvesting. The system integrates an eight-channel plantar pressure sensor array, a six-axis inertial measurement unit (IMU), and Bluetooth Low Energy (BLE) communication on an STM32WB30 embedded platform. A lightweight on-device decision tree-based activity recognition model achieves over 99% classification accuracy across eight daily activities using simple time-domain features. Based on the inferred activity context, the firmware dynamically adapts pressure sampling rates, IMU operating modes, and BLE communication behavior, deactivating high-power components during static or low-information activities while enabling high-fidelity sensing only when needed. Experimental results demonstrate that the proposed strategy reduces the average system current from 12.3 mA to approximately 1.0 mA, corresponding to a 92% reduction in power consumption. Battery life projections using representative European daily activity profiles indicate that a 500 mAh battery can support more than 60 days of continuous operation. These results highlight activity-aware adaptation as a key enabler of long-term, practical plantar pressure monitoring.",
+   "doi": "10.1109/EMBC60369.2026.11837193",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43232426/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43216973",
@@ -1516,6 +1295,34 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43232647",
+   "title": "GaitMM: A Knowledge-Guided Multi-Modal Mixture-Of-Experts Framework for Ankle Exoskeleton Locomotion Recognition.",
+   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+   "year": "2026",
+   "authors": [
+    "Shi J",
+    "Yang Y",
+    "Zhu H",
+    "Zou P",
+    "et al."
+   ],
+   "abstract": "Reliable locomotion mode recognition is essential for safe and adaptive assistance in wearable exoskeletons. However, achieving robust recognition for the ankle exoskeletons is considered challenging. Biologically, ankle joint exhibits high dynamics within a narrow motion range and suffers from ground impact interference. Practically, sensing system configured around the ankle and shank is constrained by limited mounting space and user comfort. Herein, we propose GaitMM, a Gait-domain knowledge-guided Multimodal Mixture-of-experts framework fusing inertial measurement units, Hall-effect-based plantar-pressure units, and time-of-flight sensors, for real-time locomotion recognition. To improve both robustness and interpretability, we introduce a ToF-consistent distribution regularization that aligns expert routing with gait-domain prior knowledge. A dataset from 11 participants wearing an experimental ankle exoskeleton across 8 locomotion modes was collected. Experiments showed that GaitMM achieves 84.06% accuracy in 8-class recognition with 7.16 ms inference latency, outperforming the TCN baseline by 1.78%. These results demonstrate the viability of our method for practical, real-time multimodal locomotion recognition for wearable robotic orthotics and exoskeleton applications.",
+   "doi": "10.1109/EMBC60369.2026.11837524",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43232647/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43210749",
    "title": "Gender and sport-type differences in artificial intelligence-derived movement quality indicators among youth multi-sport athletes.",
    "journal": "PLoS One",
@@ -1817,6 +1624,34 @@
    "bucket": "research"
   },
   {
+   "pmid": "43232557",
+   "title": "Kinematic Effects of a Transtibial Prosthesis with Coronal and Toe Compliance on Flat and Inclined Gait: A Pilot Study.",
+   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+   "year": "2026",
+   "authors": [
+    "Galindo-Leon S",
+    "Kadone H",
+    "Hassan M",
+    "Shimizu Y",
+    "et al."
+   ],
+   "abstract": "Current transtibial prostheses are optimized for sagittal motion, with limited attention to coronal plane compliance or toe articulation. However, the absence of inversion-eversion mechanics and toe dorsiflexion can affect mediolateral stability and gait propulsion, especially on challenging surfaces. This pilot study investigates the kinematic effects of providing both coronal-plane and toe compliance in a passive, 3-degree-of-freedom (DOF) transtibial prosthesis. Two individuals with unilateral transtibial amputation walked over a circuit containing a flat and a 6\u00b0crossed-slope section under three prosthetic conditions: their own daily-use prosthesis, a 1-DOF version of the prosthetic foot, and a version with coronal and toe compliance. Lower-limb kinematics were recorded and analyzed across joints and planes. Results showed the compliant configuration consistently reduced pelvic obliquity and increased ankle coronal mobility. However, sagittal plane adaptations, particularly at the hip and pelvis, varied between participants, reflecting individual gait strategies. Inclined gait trials highlighted the ability of the compliant foot to match surface tilt through ankle inversion, improving terrain accommodation. These findings suggest that providing coronal and toe compliance can enhance multiplanar kinematic function and should be considered in prosthetic designs. Further studies with a larger cohort are needed to validate the results and assess long-term adaptation.",
+   "doi": "10.1109/EMBC60369.2026.11837419",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43232557/",
+   "matched": [
+    {
+     "id": "inversion-kinematics",
+     "label": "Inversion injury kinematics & load paths",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
    "pmid": "43211772",
    "title": "Long-term clinical and biomechanical outcomes of arthroscopic lateral ligament reconstruction versus modified Brostr\u00f6m-Gould repair for chronic ankle instability.",
    "journal": "Orthop Traumatol Surg Res",
@@ -1900,6 +1735,35 @@
     {
      "id": "actuation-assistive",
      "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43237883",
+   "title": "Meta-Analysis of Application Value and Effectiveness of Electrochemical Sensor in Detecting Sweat Sodium Concentration Before and After Exercise.",
+   "journal": "Biosensors (Basel)",
+   "year": "2026",
+   "authors": [
+    "Liu X",
+    "Ren Y",
+    "Xin J",
+    "Bian Y"
+   ],
+   "abstract": "Accurate monitoring of sweat sodium during exercise is critical for personalized electrolyte replenishment and heat illness prevention, yet traditional laboratory methods fail to support real-time on-site detection. This study systematically evaluates the accuracy and consistency of electrochemical sensors for pre- and post-exercise sweat sodium detection and identifies key influencing factors to provide evidence for their standardized application in sports science. A meta-analysis was conducted following the PRISMA 2020 statement. Seven Chinese and English databases were searched from inception to 12 April 2026. Two researchers independently performed literature screening, data extraction and quality assessment, with disagreements resolved by a third researcher. Correlation coefficients were pooled via Fisher's Z transformation with a random-effects model, and heterogeneity was explored via subgroup analysis and meta-regression. Twenty-three studies were included; among them, 14 with extractable correlation coefficients and derivable standard errors entered the quantitative correlation synthesis, whereas the seven single-subject (n = 1) studies, in which the sampling variance of Fisher's Z is undefined, and two further studies without an extractable correlation coefficient were retained for qualitative description. The pooled correlation coefficient between electrochemical sensors and reference methods was r = 0.942 (95% CI: 0.887-0.971; pooled Fisher's Z = 1.75, p < 0.001), with moderate heterogeneity (I2 = 52%), for which sensor type, exercise mode and intensity were examined as candidate sources. In a mean-difference synthesis of seven paired datasets, the sensors read 2.4 mM lower than the reference method, roughly 3-12% of the 20-80 mmol/L range of sweat sodium, but the pooled difference was not statistically significant (95% CI: -5.10 to 0.29; I2 = 84%; Z = 1.75, p = 0.080). Egger's test on the primary Fisher's Z synthesis indicated significant funnel-plot asymmetry consistent with a small-study effect (intercept 2.46, 95% CI 1.49-3.44, p < 0.001); leave-one-out sensitivity analysis kept the pooled r within 0.94-0.96, supporting the direction of the result, although small-study influence should be noted. Electrochemical sensors correlate strongly with traditional methods and show no statistically significant systematic bias, so they are suitable for real-time on-site sweat sodium monitoring once device-specific calibration against a reference method is applied; current evidence remains limited by small and heterogeneous samples. Standardized protocols and device optimization will further promote their application in exercise electrolyte management and personalized hydration.",
+   "doi": "10.3390/bios16120701",
+   "pubtypes": [
+    "Journal Article",
+    "Meta-Analysis",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237883/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
      "bucket": "fieldnotes"
     }
    ],
@@ -2208,6 +2072,33 @@
    "bucket": "research"
   },
   {
+   "pmid": "43232173",
+   "title": "Predicting Slips on Icy Surfaces with Wearable Sensors: Exploring the Potential to Develop a Slip Warning System.",
+   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+   "year": "2026",
+   "authors": [
+    "Dadkhah D",
+    "Ghomashchi H",
+    "Movahhedinia H",
+    "Dutta T"
+   ],
+   "abstract": "Falls on icy surfaces cause many injuries in cold-weather regions. Although slip-resistant winter footwear reduces fall risk, even the best currently available footwear does not prevent all slips. The objective of this study was to evaluate whether data from a foot-mounted wearable sensor system could estimate imminent slip risk one step ahead to support real-time warning and gait adaptation. Inertial and audio data were collected from sensors attached to the foot and footwear of 27 participants while they walked on laboratory ice, and features from these signals were used to train an XGBoost classifier. Using a balanced dataset of 6,972 steps with a 1:1 ratio of nonslip-to-slip and nonslip-to-nonslip transitions and leave-one-participant-out evaluation, the model achieved a median ROC-AUC of 0.63. In an exploratory within-participant random split, ROC-AUC increased to 0.72, indicating a generalization gap that motivates personalization strategies. These findings suggest that foot-mounted inertial and acoustic sensing can support imminent slip-risk estimation in a future wearable warning system, while the observed generalization gap indicates that robust real-time deployment will likely require personalization.",
+   "doi": "10.1109/EMBC60369.2026.11837571",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43232173/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43091529",
    "title": "Prevalence and Functional Burden of Musculoskeletal Problems in Elite National Team Athletes: A Cross-Sectional Study.",
    "journal": "Medicina (Kaunas)",
@@ -2289,6 +2180,35 @@
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43237830",
+   "title": "Recent Advances in Knee Exoskeletons for Locomotion Assistance: A Review.",
+   "journal": "Biomimetics (Basel)",
+   "year": "2026",
+   "authors": [
+    "Wang C",
+    "Tong J",
+    "Qiu S",
+    "Shen C",
+    "et al."
+   ],
+   "abstract": "Knee exoskeletons represent a significant branch of lower-limb exoskeleton robots, holding broad application prospects in lower-limb rehabilitation and human motion augmentation. Prior lower-limb exoskeleton research has predominantly focused on integrated hip-knee-ankle full lower-limb systems. In recent years, as wearable robot technology has gradually moved toward practical deployment, single-joint lower-limb exoskeletons designed for daily scenarios have emerged as a research hot spot. Currently, reviews specifically addressing knee exoskeletons remain relatively scarce, lacking a comprehensive synthesis of the latest research findings. To address this gap, this paper reviews recent literature on knee exoskeletons, covering mechanical configuration design, actuators and drive methods, control strategies, application scenarios, and experimental evaluation frameworks. The limitations of existing research are summarized, and future development directions are discussed. This review aims to provide a comprehensive reference for researchers in this field and to promote the translation of knee exoskeletons from laboratory prototypes toward practical daily-use equipment.",
+   "doi": "10.3390/biomimetics11120914",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237830/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
      "bucket": "fieldnotes"
     }
    ],
@@ -2381,6 +2301,33 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43232420",
+   "title": "RL-Based Assist-as-Needed Control of an Ankle Exoskeleton for Drop Foot Rehabilitation.",
+   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+   "year": "2026",
+   "authors": [
+    "Xiang K",
+    "Wang J",
+    "Hou ZG",
+    "Wang W"
+   ],
+   "abstract": "Although robot-assisted training has been used for foot drop rehabilitation, conventional controllers often provide passive assistance that may lead to patients' dependence on the exoskeleton. To promote patients' active engagement, a reinforcement learning based assist-as-needed (AAN) control framework was proposed for an ankle exoskeleton developed by our group. The AAN control was designed with a dual-layer policy architecture: the patient's muscle activation was generated by a human motor policy and an exoskeleton policy was used to provide only the supplementary torque required to complete the movement. Then, to enhance generalization across impairment levels, the exoskeleton policy was trained with domain randomization across a clinically relevant range of muscle weakness (5%-35% of healthy strength). Effective assistive performance was demonstrated across all tested impairment levels. Crucially, the exoskeleton policy adaptively adjusted assistive torque based on residual muscle strength, providing greater support to the patients under more severe impairment (average 8.8 Nm at 5% strength) and less assistance to those with greater residual strength (average 6.8 Nm at 35% strength). The entire training and torque calculation were conducted in simulation, by which risks associated with human experiments can be reduced and a foundation for future Sim-to-Real transfer can be established.",
+   "doi": "10.1109/EMBC60369.2026.11837159",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43232420/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43148430",
    "title": "Shoe traction performance in restaurant environments: Identifying generalizable testing conditions.",
    "journal": "Appl Ergon",
@@ -2437,27 +2384,54 @@
    "bucket": "research"
   },
   {
-   "pmid": "43075119",
-   "title": "Surgically treated major lower-extremity tendon injuries in NBA players: a selected public-source case series.",
-   "journal": "Front Sports Act Living",
+   "pmid": "43237240",
+   "title": "Structural and functional brain findings in chronic ankle instability: A systematic review.",
+   "journal": "J Sports Sci",
    "year": "2026",
    "authors": [
-    "Maman D",
-    "Ginesin E",
-    "Steinfeld Y",
-    "Yonai Y",
+    "He S",
+    "Zhang X",
+    "Ogasawara I"
+   ],
+   "abstract": "In this systematic review, we summarise structural and functional brain differences between adults with chronic ankle instability (CAI) and healthy controls, together with reported clinical associations. PubMed, Web of Science, Scopus, CINAHL and CENTRAL were searched from inception to 29 September 2026. Eligible English-language studies compared adults with CAI and healthy controls using neuroimaging or neurophysiological measures. Methodological quality was assessed using design-specific versions of the Newcastle-Ottawa Scale, and findings were synthesised narratively. Twenty-nine studies (25 cross-sectional and four case-control) reported 728 participants with CAI and 760 controls; participant overlap could not be excluded. Functional and structural outcomes were reported in twenty-two and eight studies, respectively, with one contributing to both. Differences involved cortical, subcortical, and cerebellar regions, with heterogeneous directions across tasks and measures. Some neural measures were associated with proprioception, balance, and self-reported function. Limited control of confounding and methodological heterogeneity constrains interpretation. The findings describe neural correlates of CAI without establishing injury-induced changes or causal mechanisms. Longitudinal and experimental studies are needed to clarify temporal relationships and clinical relevance. The review was funded by JSPS KAKENHI (22H03480) and retrospectively registered with INPLASY (INPLASY202690013).",
+   "doi": "10.1080/02640414.2026.2782283",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43237240/",
+   "matched": [
+    {
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43232617",
+   "title": "Supervised and Semi-Supervised Transfer Learning for Ankle Exoskeleton Control.",
+   "journal": "Annu Int Conf IEEE Eng Med Biol Soc",
+   "year": "2026",
+   "authors": [
+    "Bhambhani Y",
+    "Ortiz M",
+    "Ianez E",
+    "Roa J",
     "et al."
    ],
-   "abstract": "Major lower-extremity tendon injuries can interrupt professional basketball careers. We updated a selected public-source case series with extended follow-up. Public injury records from 2000 to 2001 through 2025-2026 were reconciled with NBA game logs and season statistics. In 33 events among 32 players, return meant a later regular-season or postseason NBA appearance. Calendar days to the first postinjury game were calculated when both dates were verified. Among returners with separable season statistics, prior-season and first-return-season measures were compared, including points per 48\u2005min. Twenty-eight of 33 events (84.8%, 95% Wilson CI: 69.1%-93.3%) had an observed NBA return by cutoff. Time to return was calculable for 27 of 28 returners: mean 12.2\u2009\u00b1\u20095.7 months (95% CI: 9.9-14.4; range 5.5-30.1). In 27 paired seasons, minutes per game changed by -8.45 (95% CI: -11.24 to -5.65), and points per 48\u2005min changed by -3.00 (95% CI: -4.58 to -1.42). Among 23 events eligible for three-season follow-up, 13 had an NBA appearance in the third scheduled season. In this selected series, postinjury NBA participation was common, but time to first appearance varied substantially; first-return-season workload and minute-adjusted scoring were lower among returners. These descriptive findings do not provide a league-wide prognosis or isolate the injury effect.",
-   "doi": "10.3389/fspor.2026.1955140",
+   "abstract": "Electroencephalography (EEG)-based motor imagery (MI) decoding offers a non-invasive route to intent-driven lower-limb exoskeleton control, but performance often degrades across users and sessions due to EEG non-stationarity. To reduce calibration needs and improve control safety, we combine subject-incremental transfer learning with a semi-supervised latent-learning approach that can behave more conservatively near uncertain decision boundaries. We present an open-loop brain-computer interface (BCI) study with five participants wearing an EEG cap while attached to an ankle exoskeleton performing repeated dorsiflexion. We compare a linear Passive-Aggressive classifier (PA) against a semi-supervised latent-learning network (SEMI) for Relax (class 0) versus kinesthetic MI (class 1) decoding in two conditions: static (ST; exoskeleton stationary) and dynamic (DY; repeated ankle motion). Both methods follow the same subject-incremental protocol with limited calibration $(k=2)$, and separate ST and DY decoders are trained. Across subjects, SEMI improved window-level accuracy relative to PA (ST: 0.76 \u00b1 0.03 \u2192 0.86 \u00b1 0.04; DY: 0.79 \u00b1 0.02 \u2192 0.89 \u00b1 0.04). It also reduced MI \"dropout\" risk, quantified by the stop false-positive ratio (Stop-FPR; false 5-of-6 zero triggers within MI blocks) (ST: 21.0 \u00b1 26.2% \u2192 4.8 \u00b1 4.1%; DY: $25.2 \\pm 20.7 \\% \\rightarrow 4.6 \\pm 3.4 \\%$; PA \u2192 SEMI). t-distributed stochastic neighbor embedding (t-SNE) visualizations further showed clear class structure with an intermediate region consistent with conservative handling of ambiguous samples. Overall, these results suggest that semi-supervised subject-incremental transfer learning can improve MI decoding and reduce persistence-based event risks, supporting safer future closed-loop ankle-exoskeleton control under limited calibration.",
+   "doi": "10.1109/EMBC60369.2026.11836770",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43075119/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43232617/",
    "matched": [
     {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
      "bucket": "fieldnotes"
     }
    ],
@@ -2580,6 +2554,34 @@
    ],
    "is_new": false,
    "bucket": "research"
+  },
+  {
+   "pmid": "43238671",
+   "title": "Training Load Monitoring and Specific Match Demands in U-15 Football Players: Using a 50-Hz GNSS Approach.",
+   "journal": "J Funct Morphol Kinesiol",
+   "year": "2026",
+   "authors": [
+    "Izzo R",
+    "Eliano C",
+    "Armada-Zarco JM",
+    "Scheggia G",
+    "et al."
+   ],
+   "abstract": "Background: Football professionals are continually seeking training methods that effectively replicate the physical demands of official matches. Objective: To enhance knowledge aimed at improving training methodologies in youth football, this study investigated the correlation and differences between training workloads and official match demands in 14- and 15-year-old players. Methods: The sample comprised 12 sub-elite Under-15 (U-15) male football players (14.58 \u00b1 0.51 years old, 59.88 \u00b1 2.40 kg body weight, 170.38 \u00b1 3.37 cm height). Data were collected from 40 training sessions conducted on a synthetic turf pitch (105 m \u00d7 65 m; held three times per week) and 16 official matches (7 away, 9 home; 70 min in duration). External loads were monitored using a high-precision 50-Hz global navigation satellite systems (GNSS) and Sensor Fusion wearable technology device (K-Sport, Italy). Results: After multiplicity adjustment, significant positive correlations between training and official match demands were observed for distance covered at >24 km/h (Pearson's r [r] = 0.84, q = 0.010) and peak speed in 11 vs. 11 training matches (r = 0.83, q = 0.010), whereas nominal correlations for sprint training, decelerations, and metabolic power (r = 0.66-0.69, p \u2264 0.019; q = 0.082) were exploratory. Official matches elicited higher mean values than average training sessions across total distance, relative intensity, high-speed/sprint running, and peak speed (adjusted p-value [padj] \u2264 0.016), while notable exceptions occurred in specific formats and neuromuscular/energetic metrics, including higher acceleration counts in general training and higher metabolic power in 11 vs. 11 training matches than in official matches. Conclusions: In sub-elite U-15 football players, training-to-match differences vary across external load metrics and training formats, with official matches imposing higher mean demands than average training sessions in total volume, relative intensity, high-speed/sprint running, and peak velocity, while reflecting weekly microcycle structure and context-specific task demands.",
+   "doi": "10.3390/jfmk11040517",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43238671/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43158645",
@@ -2706,6 +2708,32 @@
     "Journal Article"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43088024/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43239317",
+   "title": "Wearable and Marker-Less Sensing for Load and Technique Quantification in Combat Sports: A Scoping Review, with Fencing as an Illustrative Case.",
+   "journal": "Sports (Basel)",
+   "year": "2026",
+   "authors": [
+    "Ni\u0163\u0103 VA",
+    "Ni\u0163\u0103 VD"
+   ],
+   "abstract": "Combat sports require measurement systems that tolerate contact and protective equipment. Following JBI and PRISMA-ScR guidance, this scoping review mapped how wearable, marker-less and equipment-embedded sensors were used to quantify load, physiological response and technique in boxing, judo, wrestling, taekwondo and fencing, and what measurement-property evidence accompanies their outputs. PubMed and IEEE Xplore (2015-2026) were searched, with citation searching; no protocol was registered. One reviewer screened all records (a second screened a random 20% sample, \u03ba=0.75) and charted all reports and assigned the evidence tiers without a second check. We included 234 reports; 39 were charted from abstracts and eligibility notes, and 30 other records could not be retrieved. A Scopus coverage check identified 246 further possibly eligible records, which were not assessed. Forty-six reports (20%) presented a strong-tier evaluation of the analysed output (criterion agreement, between-day reliability, verified event detection or testing on unseen athletes), and 35 (15%) a weak-tier evaluation only; the tiers classify the type of evaluation, not its quality. Of 47 machine learning evaluations, 14 tested models on athletes not used for training. Four reports paired head-impact exposure with an acute health endpoint; none linked sensor exposure to subsequent injury. We propose a 14-item reporting checklist adapted from existing guidance.",
+   "doi": "10.3390/sports14120581",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43239317/",
    "matched": [
     {
      "id": "wearable-prevention",

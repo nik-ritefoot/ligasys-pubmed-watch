@@ -1,5 +1,80 @@
 [
  {
+  "pmid": "43241150",
+  "title": "Female representation and sex-specific analysis in randomized controlled trials of chronic ankle instability: A systematic review.",
+  "journal": "Foot Ankle Surg",
+  "year": "2026",
+  "authors": [
+   "Tayeb K",
+   "Gorenstein N",
+   "Valentino N",
+   "Vummidi S",
+   "et al."
+  ],
+  "abstract": "Females sprain their ankles at twice the male rate and more often develop chronic ankle instability. How often its trials enroll women and analyze sex is unknown. PubMed, Embase, and the Cochrane Library were searched for randomized controlled trials (RCTs) of chronic ankle instability published since 2019. Representation, analytic use of sex, and female-specific variables were extracted. Of 185 RCTs with retrievable full text, 165 reported sex (6625 participants). Mixed-sex cohorts were 49.6% female (P\u202f=\u202f.76 vs parity). Male-only outnumbered female-only trials (29 vs 11; P\u202f=\u202f.006), chiefly among athletes (39% vs 5%; P\u202f<\u202f.001). Sex was used analytically in 8 of 125 mixed-sex trials (6%); 1 of 136 trials enrolling women recorded menstrual cycle phase. Women were enrolled at parity when both sexes were eligible; shortfalls were male-only athlete trials and near-absent sex-specific analysis. Level II; systematic review.",
+  "doi": "10.1016/j.fas.2026.12.009",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43241150/",
+  "matched": [
+   {
+    "id": "menstrual-cycle-injury",
+    "label": "Menstrual cycle / hormonal phase & injury risk (sports)",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-25T19:27:38Z"
+ },
+ {
+  "pmid": "43240603",
+  "title": "Patient-Reported Outcomes Do Not Fully Capture Objective Activity Following Unicompartmental Knee Arthroplasty.",
+  "journal": "J Knee Surg",
+  "year": "2026",
+  "authors": [
+   "Wu KA",
+   "Ryan SP",
+   "Wellman SS",
+   "Bolognesi MP",
+   "et al."
+  ],
+  "abstract": "Unicompartmental knee arthroplasty (UKA) provides reliable improvement in pain and patient-reported function and is associated with favorable early functional recovery. However, patient-reported outcome measures (PROMs) capture perceived symptoms and function rather than habitual physical activity in daily life. Wearable technology provides an opportunity to objectively quantify real-world functional recovery following UKA. This study evaluated the relationship between PROMs and wearable-derived activity metrics following UKA and assessed whether these measures demonstrated concordant patterns of recovery over time. Thirty-three patients undergoing primary UKA were prospectively enrolled. PROMs, including the Knee injury and Osteoarthritis Outcome Score, Junior (KOOS Jr) and EQ-5D, were collected preoperatively and at 1 month, 3 months, 6 months, and 1 year postoperatively. Objective daily activity metrics including step count, standing time, gait speed, steadiness, and estimated six-minute walk test (6MWT) were collected using wearable technology. Correlations between PROMs and objective activity metrics were assessed using Pearson correlation coefficients with correction for multiple comparisons. The cohort had a mean age of 63.4 \u00b1 9.3 years and mean body mass index of 31.5 \u00b1 4.6 kg/m\u00b2; 15 patients (45.5%) were male. KOOS, Jr improved from 50.7 \u00b1 11.3 preoperatively to 67.0 \u00b1 10.6 at 1 month, 74.5 \u00b1 15.3 at 3 months, 77.6 \u00b1 15.5 at 6 months, and 81.0 \u00b1 13.7 at 1 year. Objective activity metrics demonstrated progressive recovery across the postoperative period, with improvements in ambulatory volume, gait performance, standing time, steadiness, and estimated 6MWT distance. Objective activity metrics demonstrated moderate to strong correlations with one another, particularly among measures of gait speed, walking endurance, and overall ambulatory activity. In contrast, correlations between PROMs and objective activity metrics were weak and inconsistent across time points. Despite perceived functional improvement following UKA, patient-reported outcomes did not correlate strongly with objective activity metrics. The stronger relationships among objective activity metrics compared with PROM-to-activity correlations suggest that wearable-derived measures capture complementary dimensions of functional recovery.",
+  "doi": "10.1055/a-3038-7294",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240603/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-25T19:27:38Z"
+ },
+ {
+  "pmid": "43240197",
+  "title": "Postoperative recovery and patient-reported outcomes after arthroscopic lateral ankle ligament repair with or without open repair of symptomatic superficial deltoid ligament.",
+  "journal": "J ISAKOS",
+  "year": "2026",
+  "authors": [
+   "Moriwaki D",
+   "Yeo SY",
+   "Jujo Y",
+   "Mori Y",
+   "et al."
+  ],
+  "abstract": "Concomitant deltoid ligament (DL) injury has been increasingly recognized in patients with chronic lateral ankle instability (CLAI), but its association with postoperative recovery and patient-reported outcomes remains unclear. This study compared postoperative recovery and clinical outcomes between patients who underwent arthroscopic lateral ankle ligament repair alone and those who required additional open repair for symptomatic superficial DL injury. A retrospective review was performed of 965 patients who underwent arthroscopic lateral ligament repair for CLAI. Of these, 934 underwent isolated arthroscopic lateral ligament repair (Group I; median age, 18 years) and 31 underwent additional open repair of symptomatic superficial DL (Group D; median age, 28 years). Clinical outcomes included the time to free gait, jogging, and return to sports activities, as well as preoperative and 12-month postoperative Self-Administered Foot Evaluation Questionnaire (SAFE-Q). Multivariable linear regression analyses were performed to assess the independent association of concomitant DL injury with postoperative recovery and SAFE-Q outcomes. Patients in Group D required statistically significantly longer times to achieve free gait (3 vs. 1 day), initiate jogging (23 vs. 18 days), and return to full sports activities (42 vs. 39 days) than those in Group I (all p < 0.01). Multivariable analyses demonstrated that DL injury was independently associated with delayed free gait (\u03b2 = 5.23 days), jogging (\u03b2 = 7.03 days), and return to sports (\u03b2 = 5.69 days). Preoperatively, all SAFE-Q subscale scores were statistically significantly lower in Group D (all p < 0.01). DL injury was independently associated with lower preoperative SAFE-Q scores across all subscales. At 12 months postoperatively, both groups demonstrated statistically significant improvement in all SAFE-Q subscales (all p < 0.001). After adjustment for age, sex, bilateral surgery, and corresponding preoperative SAFE-Q scores, DL injury was not independently associated with lower postoperative SAFE-Q scores. Patients with symptomatic concomitant superficial DL injury demonstrated more severe preoperative symptoms and slower postoperative recovery than those with isolated CLAI. However, additional open repair of superficial DL was not associated with inferior 12-month postoperative patient-reported outcomes. Level 3.",
+  "doi": "10.1016/j.jisako.2026.101278",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43240197/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-25T19:27:38Z"
+ },
+ {
   "pmid": "43239297",
   "title": "Acute Effects of Isolated and Combined Knee Pad and Ankle Brace Use on Landing Biomechanics and Jump Performance in Female Volleyball Players.",
   "journal": "Sports (Basel)",
