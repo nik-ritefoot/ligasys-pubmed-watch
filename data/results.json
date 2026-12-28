@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:35:05+00:00",
+ "generated": "2026-12-28T23:30:17+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -66,11 +66,102 @@
  ],
  "counts": {
   "total": 84,
-  "new": 0,
-  "research": 26,
-  "fieldnotes": 58
+  "new": 3,
+  "research": 28,
+  "fieldnotes": 56
  },
  "records": [
+  {
+   "pmid": "43246811",
+   "title": "Beyond injury incidence: linking mechanism, burden, implementation, and economic value in musculoskeletal sports injury prevention.",
+   "journal": "Front Med (Lausanne)",
+   "year": "2026",
+   "authors": [
+    "Qiu D",
+    "Li Y",
+    "Zhang Z"
+   ],
+   "abstract": "Sports-injury prevention is informed by biomechanics, tissue adaptation, intervention trials, injury surveillance, implementation research, and economic evaluation, but these bodies of evidence support different claims. This critical narrative review examines where conclusions are transferred across evidence domains without sufficient empirical support. We compare anterior cruciate ligament (ACL) injury, hamstring injury, ankle sprain, and tendon/bone overuse conditions as contrasting examples rather than as a ranked evidence hierarchy. ACL prevention demonstrates clinical efficacy in studied populations despite uncertainty about individual biomechanical mediators, while its economic value is primarily informed by models. Hamstring prevention has trial support but remains constrained by uptake and fidelity. Recurrent ankle-sprain prevention has direct trial-based economic evaluations. Tendon and bone overuse conditions have distinct biological pathways and comparatively limited prospective prevention evidence. Across these examples, epidemiological burden should be distinguished from athlete availability, long-term health consequences, and economic value. Economic findings depend on perspective, delivery costs, time horizon, and the population modeled. We propose matching the next study to the unresolved transition: surrogate-to-injury validation, injury-to-consequence measurement, efficacy-to-routine-delivery testing, or delivered-benefit-to-value estimation.",
+   "doi": "10.3389/fmed.2026.2018694",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43246811/",
+   "matched": [
+    {
+     "id": "lateral-sprain-epi",
+     "label": "Lateral ankle sprain \u2014 epidemiology & incidence",
+     "bucket": "research"
+    },
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43246977",
+   "title": "Editorial: Artificial intelligence in sports: athlete health and public health perspectives.",
+   "journal": "Front Public Health",
+   "year": "2026",
+   "authors": [
+    "Joksimovi\u0107 M",
+    "Eler N"
+   ],
+   "abstract": "",
+   "doi": "10.3389/fpubh.2026.2050469",
+   "pubtypes": [
+    "Editorial"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43246977/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43245909",
+   "title": "Kinesio tape versus dynamic tape: effects on ankle and knee biomechanics during a side-cutting task in young adult males.",
+   "journal": "PeerJ",
+   "year": "2026",
+   "authors": [
+    "Lim J",
+    "Choi W",
+    "Yang Y",
+    "Kim S",
+    "et al."
+   ],
+   "abstract": "Elastic ankle taping is widely used to limit injurious ankle motion, yet the two most commonly used elastic tapes, Kinesio tape (KT) and dynamic tape (DT), are thought to act through different mechanisms (proprioceptive versus mechanical) and have rarely been compared during multidirectional tasks. This study compared the effects of KT and DT, relative to a non-taped control condition, on ankle and knee joint biomechanics during a side-cutting task. In a single-group, repeated-measures design, 28 physically active young adult males (23.8 \u00b1 2.7 years) performed a 45\u00b0 side-cutting task under three conditions (control, KT, DT) in randomized order. Peak ankle and knee joint angles and external moments in the sagittal, frontal, and transverse planes were analyzed during the deceleration phase using repeated-measures analysis of variance (ANOVA) with Bonferroni-corrected pairwise comparisons and effect sizes. The entire stance-phase waveforms were additionally analyzed using one-dimensional statistical parametric mapping (SPM1D). DT reduced the peak ankle inversion angle relative to the control condition (mean difference 0.915\u00b0; corrected p\u00a0=\u00a00.016; Cohen's dz = 0.57), a difference that exceeded the minimal detectable change of the measurement (MDC95 = 0.77\u00b0), whereas KT did not alter ankle kinematics. Differences in the external ankle dorsiflexion moment and the external knee adduction moment were small and did not remain significant after correction for multiple comparisons. SPM1D revealed no sustained between-condition differences across the stance-phase waveforms for any joint angle or moment. During an anticipated side-cutting task in healthy young males, dynamic tape produced a modest, mechanically plausible reduction in peak ankle inversion, whereas Kinesio tape did not. Because the effects were small and temporally localized and did not extend across the movement, these findings should be regarded as exploratory; they do not, by themselves, support claims of injury prevention or knee protection, and confirmation with electromyography, unanticipated tasks, and both sexes is warranted.",
+   "doi": "10.7717/peerj.21971",
+   "pubtypes": [
+    "Journal Article",
+    "Comparative Study"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43245909/",
+   "matched": [
+    {
+     "id": "inversion-kinematics",
+     "label": "Inversion injury kinematics & load paths",
+     "bucket": "research"
+    },
+    {
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": true,
+   "bucket": "research"
+  },
   {
    "pmid": "43200751",
    "title": "[Clinical application of navigation in total knee arthroplasty for patients with extra-articular femoral deformity].",
@@ -199,34 +290,6 @@
     {
      "id": "wearable-prevention",
      "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43102846",
-   "title": "A Multi-Agent Reinforcement Learning Control Architecture for the Physics-Based Model of an Osseointegrated Transfemoral Amputee.",
-   "journal": "IEEE Trans Neural Syst Rehabil Eng",
-   "year": "2026",
-   "authors": [
-    "Petrillo D",
-    "Siciliano R",
-    "Sabatelli M",
-    "Carloni R"
-   ],
-   "abstract": "This study leverages multi-agent reinforcement learning techniques to develop an effective control architecture for an osseointegrated transfemoral amputee musculoskeletal model in OpenSim, aimed at generating a normal walking gait pattern. Two agents are used: one responsible for the muscle activation, i.e., the human agent, and the other for the actuation of the prosthesis, i.e., the prosthesis agent. The agents' policies are independently updated using proximal policy optimization, and they share the same reward structure to encourage collaboration. The simulation environment provides access to a complete observation space, including muscle variables (such as muscle fiber forces, lengths, velocities) and kinematic variables (such as joints' angles and velocities). This study also investigates the impact of restricting the prosthesis agent' observed state to only the information accessible by the prosthetic leg itself (i.e., knee and ankle joints angles, prosthesis' actuation, ground reaction forces). This is achieved by comparing the performance of the agents when trained with the complete observation space versus the partial observation state. All generated gaits are evaluated for symmetry against imitation data using specific metrics, such as normalized root mean squared error, symmetry angle, and trend symmetry. In addition, the symmetry of movement between the right and left legs is also analyzed. The simulation results demonstrate that a prosthesis control architecture based on a multi-agent reinforcement learning framework can effectively generate a natural gait. Furthermore, the comparison between complete and partial observation states reveals that the prosthesis agent retains sufficient functionality even when provided with only partial information. The experiment is repeated over five independent training runs per observation setting, so the reported differences can be weighed against the variability between runs.",
-   "doi": "10.1109/TNSRE.2026.3758177",
-   "pubtypes": [
-    "Journal Article",
-    "Research Support, Non-U.S. Gov't"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43102846/",
-   "matched": [
-    {
-     "id": "actuation-assistive",
-     "label": "Ankle actuation / assistive devices",
      "bucket": "fieldnotes"
     }
    ],
@@ -745,7 +808,8 @@
    "abstract": "Wearable plantar pressure monitoring systems are widely used for diabetic foot ulcer prevention, gait assessment, and rehabilitation; however, continuous sensing and wireless transmission often limit battery life to only a few days. This work presents a smart insole system that achieves multi-week operation without requiring specialized hardware or energy harvesting. The system integrates an eight-channel plantar pressure sensor array, a six-axis inertial measurement unit (IMU), and Bluetooth Low Energy (BLE) communication on an STM32WB30 embedded platform. A lightweight on-device decision tree-based activity recognition model achieves over 99% classification accuracy across eight daily activities using simple time-domain features. Based on the inferred activity context, the firmware dynamically adapts pressure sampling rates, IMU operating modes, and BLE communication behavior, deactivating high-power components during static or low-information activities while enabling high-fidelity sensing only when needed. Experimental results demonstrate that the proposed strategy reduces the average system current from 12.3 mA to approximately 1.0 mA, corresponding to a 92% reduction in power consumption. Battery life projections using representative European daily activity profiles indicate that a 500 mAh battery can support more than 60 days of continuous operation. These results highlight activity-aware adaptation as a key enabler of long-term, practical plantar pressure monitoring.",
    "doi": "10.1109/EMBC60369.2026.11837193",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43232426/",
    "matched": [
@@ -921,33 +985,6 @@
    ],
    "is_new": false,
    "bucket": "research"
-  },
-  {
-   "pmid": "43102359",
-   "title": "Efficacy of Physical Activity Interventions in Athletic Rehabilitation for Musculoskeletal Injuries: A Systematic Review.",
-   "journal": "J Vis Exp",
-   "year": "2026",
-   "authors": [
-    "Haoge S",
-    "Shaber A"
-   ],
-   "abstract": "Sports injuries involving the musculoskeletal system are highly prevalent and can prolong recovery and increase the likelihood of reinjury. This systematic review evaluated the effectiveness of physical activity-based rehabilitation for athletes with musculoskeletal injuries, synthesizing data from 50 studies published between August 2010 and December 2025 across seven databases, including randomized controlled trials, prospective cohort studies, systematic reviews, and clinical practice guidelines. They covered a range of athletes, from recreational to elite, and various injuries, including anterior cruciate ligament (ACL) reconstruction, ankle sprains, hamstring strains, groin injuries, tendinopathy, shoulder impingement, and patellofemoral pain. Strength training, neuromuscular training, balance training, aerobic training, aquatic training, and sport-specific training were among the interventions; pain, function, strength, neuromuscular control, and return to sport were among the outcome measures. Consistent relationships between interventions and improvements in functional and return-to-sport outcomes were found with consistent, progressive interventions; some individual studies found a 41-63% relative reduction in the risk of injury or reinjury. There was substantial variation between protocols and outcomes, so findings were synthesized narratively rather than pooled. Results demonstrate the need for evidence-based programming, an individualized approach, and standardized reporting in future trials.",
-   "doi": "10.3791/70776",
-   "pubtypes": [
-    "Journal Article",
-    "Systematic Review",
-    "Video-Audio Media"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43102359/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
   },
   {
    "pmid": "43115582",
@@ -1431,7 +1468,8 @@
    "abstract": "Current transtibial prostheses are optimized for sagittal motion, with limited attention to coronal plane compliance or toe articulation. However, the absence of inversion-eversion mechanics and toe dorsiflexion can affect mediolateral stability and gait propulsion, especially on challenging surfaces. This pilot study investigates the kinematic effects of providing both coronal-plane and toe compliance in a passive, 3-degree-of-freedom (DOF) transtibial prosthesis. Two individuals with unilateral transtibial amputation walked over a circuit containing a flat and a 6\u00b0crossed-slope section under three prosthetic conditions: their own daily-use prosthesis, a 1-DOF version of the prosthetic foot, and a version with coronal and toe compliance. Lower-limb kinematics were recorded and analyzed across joints and planes. Results showed the compliant configuration consistently reduced pelvic obliquity and increased ankle coronal mobility. However, sagittal plane adaptations, particularly at the hip and pelvis, varied between participants, reflecting individual gait strategies. Inclined gait trials highlighted the ability of the compliant foot to match surface tilt through ankle inversion, improving terrain accommodation. These findings suggest that providing coronal and toe compliance can enhance multiplanar kinematic function and should be considered in prosthetic designs. Further studies with a larger cohort are needed to validate the results and assess long-term adaptation.",
    "doi": "10.1109/EMBC60369.2026.11837419",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43232557/",
    "matched": [
@@ -1851,34 +1889,6 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43101826",
-   "title": "Pulsed electromagnetic fields therapy is associated with reduced perioperative pain after ACL reconstruction in patients with concomitant bone bruise: A randomised controlled trial.",
-   "journal": "J Exp Orthop",
-   "year": "2026",
-   "authors": [
-    "Rinaldi VG",
-    "Sassoli I",
-    "Fogacci A",
-    "Miceli M",
-    "et al."
-   ],
-   "abstract": "Bone bruise (BB) is common after acute anterior cruciate ligament (ACL) injury, but its relationship with pain and recovery is variable. This randomised controlled trial evaluated whether perioperative pulsed electromagnetic field (PEMF) stimulation improves pain control and recovery after ACL reconstruction (ACL-R) in patients with magnetic resonance imaging (MRI)-confirmed BB. We hypothesised that PEMF stimulation would reduce pain, improve patient-reported outcomes and promote BB volume reduction. Ninety-two patients were enrolled: 66 completed follow-up and were analysed (31 PEMF, 35 control). The PEMF group was prescribed a wearable device for 4\u2009h/day from 20 days before surgery through 60 days postoperatively. Outcomes included visual analogue scale (VAS) pain, International Knee Documentation Committee, knee injury and osteoarthritis outcome score, SF-12 Health Survey (SF-12), Tegner activity score, analgesic/nonsteroidal anti-inflammatory drug use, and MRI-estimated BB volume. Clinical follow-up was performed at diagnosis, immediately before surgery, and at 2, 6 and 12 months; MRI was obtained preoperatively and at 2, 6 and 12 months. VAS pain was lower in the PEMF group preoperatively (1.7\u2009\u00b1\u20091.9 vs. 2.7\u2009\u00b1\u20092.4; p\u2009=\u20090.033), at 6 months (0.5\u2009\u00b1\u20090.8 vs. 0.9\u2009\u00b1\u20091.2; p\u2009=\u20090.033) and at 12 months (0.1\u2009\u00b1\u20090.2 vs. 0.5\u2009\u00b1\u20090.7; p\u2009=\u20090.002). The reported KOOS score was higher in the PEMF group at 6 months (83.0\u2009\u00b1\u200910.0 vs. 78.0\u2009\u00b1\u200914.0; p\u2009=\u20090.048) and 12 months (90.0\u2009\u00b1\u20097.0 vs. 85.0\u2009\u00b1\u200910.0; p\u2009=\u20090.009), and SF-12 physical component summary was higher at 6 months. PEMF therapy, used as an adjunct to standard perioperative care, was associated with lower pain scores and better selected patient-reported outcomes after ACL-R in patients with concomitant BB. The clinical findings support PEMF therapy as a promising noninvasive strategy to improve early recovery after ACL-R. Level I.",
-   "doi": "10.1002/jeo2.70961",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43101826/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
-  },
-  {
    "pmid": "43237830",
    "title": "Recent Advances in Knee Exoskeletons for Locomotion Assistance: A Review.",
    "journal": "Biomimetics (Basel)",
@@ -1977,7 +1987,8 @@
    "abstract": "Although robot-assisted training has been used for foot drop rehabilitation, conventional controllers often provide passive assistance that may lead to patients' dependence on the exoskeleton. To promote patients' active engagement, a reinforcement learning based assist-as-needed (AAN) control framework was proposed for an ankle exoskeleton developed by our group. The AAN control was designed with a dual-layer policy architecture: the patient's muscle activation was generated by a human motor policy and an exoskeleton policy was used to provide only the supplementary torque required to complete the movement. Then, to enhance generalization across impairment levels, the exoskeleton policy was trained with domain randomization across a clinically relevant range of muscle weakness (5%-35% of healthy strength). Effective assistive performance was demonstrated across all tested impairment levels. Crucially, the exoskeleton policy adaptively adjusted assistive torque based on residual muscle strength, providing greater support to the patients under more severe impairment (average 8.8 Nm at 5% strength) and less assistance to those with greater residual strength (average 6.8 Nm at 35% strength). The entire training and torque calculation were conducted in simulation, by which risks associated with human experiments can be reduced and a foundation for future Sim-to-Real transfer can be established.",
    "doi": "10.1109/EMBC60369.2026.11837159",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43232420/",
    "matched": [
@@ -2088,7 +2099,8 @@
    "abstract": "Electroencephalography (EEG)-based motor imagery (MI) decoding offers a non-invasive route to intent-driven lower-limb exoskeleton control, but performance often degrades across users and sessions due to EEG non-stationarity. To reduce calibration needs and improve control safety, we combine subject-incremental transfer learning with a semi-supervised latent-learning approach that can behave more conservatively near uncertain decision boundaries. We present an open-loop brain-computer interface (BCI) study with five participants wearing an EEG cap while attached to an ankle exoskeleton performing repeated dorsiflexion. We compare a linear Passive-Aggressive classifier (PA) against a semi-supervised latent-learning network (SEMI) for Relax (class 0) versus kinesthetic MI (class 1) decoding in two conditions: static (ST; exoskeleton stationary) and dynamic (DY; repeated ankle motion). Both methods follow the same subject-incremental protocol with limited calibration $(k=2)$, and separate ST and DY decoders are trained. Across subjects, SEMI improved window-level accuracy relative to PA (ST: 0.76 \u00b1 0.03 \u2192 0.86 \u00b1 0.04; DY: 0.79 \u00b1 0.02 \u2192 0.89 \u00b1 0.04). It also reduced MI \"dropout\" risk, quantified by the stop false-positive ratio (Stop-FPR; false 5-of-6 zero triggers within MI blocks) (ST: 21.0 \u00b1 26.2% \u2192 4.8 \u00b1 4.1%; DY: $25.2 \\pm 20.7 \\% \\rightarrow 4.6 \\pm 3.4 \\%$; PA \u2192 SEMI). t-distributed stochastic neighbor embedding (t-SNE) visualizations further showed clear class structure with an intermediate region consistent with conservative handling of ambiguous samples. Overall, these results suggest that semi-supervised subject-incremental transfer learning can improve MI decoding and reduce persistence-based event risks, supporting safer future closed-loop ankle-exoskeleton control under limited calibration.",
    "doi": "10.1109/EMBC60369.2026.11836770",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43232617/",
    "matched": [

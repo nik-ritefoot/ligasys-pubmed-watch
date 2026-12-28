@@ -1,5 +1,85 @@
 [
  {
+  "pmid": "43246811",
+  "title": "Beyond injury incidence: linking mechanism, burden, implementation, and economic value in musculoskeletal sports injury prevention.",
+  "journal": "Front Med (Lausanne)",
+  "year": "2026",
+  "authors": [
+   "Qiu D",
+   "Li Y",
+   "Zhang Z"
+  ],
+  "abstract": "Sports-injury prevention is informed by biomechanics, tissue adaptation, intervention trials, injury surveillance, implementation research, and economic evaluation, but these bodies of evidence support different claims. This critical narrative review examines where conclusions are transferred across evidence domains without sufficient empirical support. We compare anterior cruciate ligament (ACL) injury, hamstring injury, ankle sprain, and tendon/bone overuse conditions as contrasting examples rather than as a ranked evidence hierarchy. ACL prevention demonstrates clinical efficacy in studied populations despite uncertainty about individual biomechanical mediators, while its economic value is primarily informed by models. Hamstring prevention has trial support but remains constrained by uptake and fidelity. Recurrent ankle-sprain prevention has direct trial-based economic evaluations. Tendon and bone overuse conditions have distinct biological pathways and comparatively limited prospective prevention evidence. Across these examples, epidemiological burden should be distinguished from athlete availability, long-term health consequences, and economic value. Economic findings depend on perspective, delivery costs, time horizon, and the population modeled. We propose matching the next study to the unresolved transition: surrogate-to-injury validation, injury-to-consequence measurement, efficacy-to-routine-delivery testing, or delivered-benefit-to-value estimation.",
+  "doi": "10.3389/fmed.2026.2018694",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246811/",
+  "matched": [
+   {
+    "id": "lateral-sprain-epi",
+    "label": "Lateral ankle sprain \u2014 epidemiology & incidence",
+    "bucket": "research"
+   },
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-28T23:30:17Z"
+ },
+ {
+  "pmid": "43246977",
+  "title": "Editorial: Artificial intelligence in sports: athlete health and public health perspectives.",
+  "journal": "Front Public Health",
+  "year": "2026",
+  "authors": [
+   "Joksimovi\u0107 M",
+   "Eler N"
+  ],
+  "abstract": "",
+  "doi": "10.3389/fpubh.2026.2050469",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43246977/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-28T23:30:17Z"
+ },
+ {
+  "pmid": "43245909",
+  "title": "Kinesio tape versus dynamic tape: effects on ankle and knee biomechanics during a side-cutting task in young adult males.",
+  "journal": "PeerJ",
+  "year": "2026",
+  "authors": [
+   "Lim J",
+   "Choi W",
+   "Yang Y",
+   "Kim S",
+   "et al."
+  ],
+  "abstract": "Elastic ankle taping is widely used to limit injurious ankle motion, yet the two most commonly used elastic tapes, Kinesio tape (KT) and dynamic tape (DT), are thought to act through different mechanisms (proprioceptive versus mechanical) and have rarely been compared during multidirectional tasks. This study compared the effects of KT and DT, relative to a non-taped control condition, on ankle and knee joint biomechanics during a side-cutting task. In a single-group, repeated-measures design, 28 physically active young adult males (23.8 \u00b1 2.7 years) performed a 45\u00b0 side-cutting task under three conditions (control, KT, DT) in randomized order. Peak ankle and knee joint angles and external moments in the sagittal, frontal, and transverse planes were analyzed during the deceleration phase using repeated-measures analysis of variance (ANOVA) with Bonferroni-corrected pairwise comparisons and effect sizes. The entire stance-phase waveforms were additionally analyzed using one-dimensional statistical parametric mapping (SPM1D). DT reduced the peak ankle inversion angle relative to the control condition (mean difference 0.915\u00b0; corrected p\u00a0=\u00a00.016; Cohen's dz = 0.57), a difference that exceeded the minimal detectable change of the measurement (MDC95 = 0.77\u00b0), whereas KT did not alter ankle kinematics. Differences in the external ankle dorsiflexion moment and the external knee adduction moment were small and did not remain significant after correction for multiple comparisons. SPM1D revealed no sustained between-condition differences across the stance-phase waveforms for any joint angle or moment. During an anticipated side-cutting task in healthy young males, dynamic tape produced a modest, mechanically plausible reduction in peak ankle inversion, whereas Kinesio tape did not. Because the effects were small and temporally localized and did not extend across the movement, these findings should be regarded as exploratory; they do not, by themselves, support claims of injury prevention or knee protection, and confirmation with electromyography, unanticipated tasks, and both sexes is warranted.",
+  "doi": "10.7717/peerj.21971",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43245909/",
+  "matched": [
+   {
+    "id": "inversion-kinematics",
+    "label": "Inversion injury kinematics & load paths",
+    "bucket": "research"
+   },
+   {
+    "id": "bracing-orthosis-efficacy",
+    "label": "Bracing / orthosis efficacy & performance cost",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-28T23:30:17Z"
+ },
+ {
   "pmid": "43241150",
   "title": "Female representation and sex-specific analysis in randomized controlled trials of chronic ankle instability: A systematic review.",
   "journal": "Foot Ankle Surg",
