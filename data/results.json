@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:57:00+00:00",
+ "generated": "2026-12-30T23:37:04+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,58 +65,30 @@
   }
  ],
  "counts": {
-  "total": 89,
+  "total": 95,
   "new": 6,
-  "research": 31,
-  "fieldnotes": 58
+  "research": 32,
+  "fieldnotes": 63
  },
  "records": [
   {
-   "pmid": "43252898",
-   "title": "Arthroscopic Anatomic Lateral Ankle Ligament Reconstruction Using Gracilis Autograft Yields Superior Joint Stability Than Nonsurgical Management for Chronic Ankle Instability.",
-   "journal": "Arthroscopy",
+   "pmid": "43253983",
+   "title": "Achilles tendon ruptures over twenty years in the United States: Long-term trends, pandemic disruption, and sex-specific activity patterns.",
+   "journal": "Injury",
    "year": "2026",
    "authors": [
-    "Hardy A",
-    "Rougereau G",
-    "Valentin E",
-    "Gerometta A",
+    "Huang JJ",
+    "Chintala S",
+    "Mai E",
+    "Wu KA",
     "et al."
    ],
-   "abstract": "To compare ankle stability, functional outcomes, and return-to-sport (RTS) metrics between surgical reconstruction and nonsurgical management in athletic patients with chronic ankle instability who met surgical criteria but declined operative intervention. This matched comparative study evaluated athletes presenting between January 2018 and December 2023 with chronic ankle instability, defined as symptoms persisting >6\u2009months, positive clinical testing, and imaging confirmation. A minimum follow-up of 24\u2009months was required. Patients who declined recommended surgery formed the nonsurgical group, whereas matched controls underwent arthroscopic anatomic lateral ankle reconstruction using gracilis autograft. The primary outcome was the rate of residual ankle instability, assessed using the Cumberland Ankle Instability Tool. Ankle stability was defined as patients having a Cumberland Ankle Instability Tool score \u226524, whereas a score <24 indicated persistent instability. Secondary outcomes included recurrence of sprain, subjective giving way, RTS metrics, and complications. Kaplan-Meier analysis assessed time to RTS. A total of 127 patients were included (54 nonsurgical, 73 surgical), with a mean age of 34.7\u2009years (standard deviation: 13.0). The mean follow-up was 25.4\u2009months (range, 24.0-31.0\u2009months) in the nonsurgical group and 25.1\u2009months (range, 24.0-29.5\u2009months) in the surgical group (P\u2009=\u2009.21). A significantly higher proportion of surgical patients achieved stable ankles (Cumberland Ankle Instability Tool \u2009score \u226524: 67.1% vs 31.5%, P\u2009<\u2009.001). The nonsurgical group had higher rates of recurrent sprain (38.9% vs 13.7%, P\u2009=\u2009.002) and subjective giving way (50.0% vs 28.8%, P\u2009=\u2009.003). Although the nonsurgical group returned to sport earlier (median 4.0 vs 6.0\u2009months, P\u2009=\u2009.04), overall RTS rates (77.8% vs 60.3%, P\u2009=\u2009.05) and level of return (69.0% vs 75.0%, P\u2009=\u2009.59) were similar. In the surgical group, 3 patients (4.1%) required hardware removal, and 2 (2.7%) underwent revision stabilization; no major complications occurred. Surgical treatment of chronic ankle instability significantly improves ankle stability and reduces instability-related events than nonsurgical treatment in athletic patients. Although nonsurgical treatment is associated with an earlier RTS, it results in higher rates of persistent objective instability and recurrent sprains. Level III, retrospective case-control study.",
-   "doi": "10.1002/arj.70887",
+   "abstract": "The present study evaluated the incidence and epidemiologic patterns of Achilles tendon rupture in the United States from 2006 through 2025. A descriptive analysis used National Electronic Injury Surveillance System (NEISS) annual data from 2006 through 2025. Visits were identified using ankle/lower-leg and strain/sprain/avulsion codes combined with Achilles narrative terms; each record was counted once. NEISS-weighted national estimates and U.S. Census-adjusted incidence rates were calculated. Linear regression assessed annual trends. The cohort included 2949 emergency department visits, representing 111,003 weighted presentations. Incidence increased from 1.39 to 2.76 per 100,000 person-years from 2006 to 2025 (\u03b2=0.060 annually; 95% CI, 0.039-0.081; p\u202f<\u202f0.001), peaking among adults aged 35-39 years (4.52 per 100,000 person-years). Sports/recreation accounted for 85.6% of male and 58.1% of female presentations, while 41.9% of female presentations occurred in non-sports/other contexts. Presentations declined sharply in 2020 before increasing to a study high in 2025. Achilles tendon rupture incidence increased over two decades, with the highest incidence among adults aged 35-39 years and a substantially greater burden among men. Although sports and recreational activities accounted for most presentations in both sexes, more than two-fifths of presentations among women occurred outside these contexts. These findings highlight changing epidemiologic patterns and may help inform targeted prevention strategies. Level III.",
+   "doi": "10.1016/j.injury.2026.114026",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252898/",
-   "matched": [
-    {
-     "id": "return-to-play",
-     "label": "Return-to-play & reinjury risk",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": true,
-   "bucket": "fieldnotes"
-  },
-  {
-   "pmid": "43251097",
-   "title": "Burden of Musculoskeletal Disease in Unhoused Adults.",
-   "journal": "J Am Acad Orthop Surg Glob Res Rev",
-   "year": "2026",
-   "authors": [
-    "Nosrat C",
-    "Carter HC",
-    "Krishnan N",
-    "Katyal T",
-    "et al."
-   ],
-   "abstract": "People experiencing homelessness (PEH) have high prevalence of musculoskeletal disease, but little is known about specific conditions, localized symptoms, or associated factors in this population. A cross-sectional, custom-designed survey of 200 adults in homeless shelters in San Francisco was conducted to assess the prevalence of musculoskeletal (MSK) disorders (arthritis, spinal problems) and injuries (fracture, dislocation, torn ligament/tendon) in this population. Multivariable analysis was conducted to identify salient factors associated with MSK conditions. Participants (median age: 47 years, male: 79%, White: 36%, Black: 31%, Latinx: 12%) reported a median of 8 years unhoused. The most common conditions were arthritis (21%) and spinal problems (15%). Arthritis was more likely in participants aged 50 to 59 years (adjusted odds ratio [AOR]: 3.84, confidence interval [CI], 1.23 to 12.02) and those with primary care access (AOR: 2.92, CI, 1.34 to 6.36). The incidence of lifetime fractures (69%), joint dislocations (40%), and torn ligaments/tendons (33%) was high, and the most frequently involved sites were the knee (31%), shoulder (15%), and ankle (10%). Fractures were associated with prison experience (AOR: 2.10, CI, 1.05 to 4.17) and opioid use disorder (AOR: 3.04, CI, 1.27 to 7.28). Most individuals lacked regular primary care (56%) and self-reported unmet surgical needs (26%). Joint (55%) and back (50%) pain were common, and these conditions were often untreated or undertreated. People experiencing homelessness have a high burden of active and previous MSK disease and injury. Predictors of MSK injuries suggest an association with injury burden and exposure to high injury risk and unsafe environments in a population that faces barriers to health care. Targeted interventions are needed to reduce disparities, improve treatment access, and address these critical gaps in care.",
-   "doi": "10.5435/JAAOSGlobal-D-25-00251",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251097/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43253983/",
    "matched": [
     {
      "id": "burden-cost",
@@ -128,79 +100,55 @@
    "bucket": "fieldnotes"
   },
   {
-   "pmid": "43252029",
-   "title": "Immediate effects of the Agilik\u2122 Test Drive on walking performance in adults with neuromuscular conditions: A pilot study.",
-   "journal": "Can Prosthet Orthot J",
+   "pmid": "43253395",
+   "title": "Altered Lower-Limb Coordination and Mechanical Energy Distribution During Countermovement Jump in Return-to-Sport Athletes After Anterior Cruciate Ligament Reconstruction.",
+   "journal": "J Strength Cond Res",
    "year": "2026",
    "authors": [
-    "Sucharov-Gluck R",
-    "Adams S",
-    "Filice S",
-    "Hardy T",
+    "Zheng J",
+    "Wei Z",
+    "Wang Z",
+    "Teng J",
     "et al."
    ],
-   "abstract": "Neuromuscular deficiencies and disorders can affect gait and overall mobility. Recent advances have enhanced the use of Knee-Ankle-Foot Orthoses (KAFOs) for gait assistance through the integration of computer-controlled technologies. Microprocessor KAFOs (MPKAFOs) incorporate sensors and a microprocessor-based control system to monitor gait and adjust joint assistance, support or resistance in real-time according to gait phase. The Agilik\u2122 is a motorized knee joint integrated into a KAFO providing powered resistance and assistance. Past studies have focused on long-term use of custom Agilik\u2122 devices in pediatric crouch gait (flex knee gait) populations. As use of the Agilik\u2122 Test Drive, an adjustable trial orthosis, has grown among a broader adult population, the immediate effects it produces, already used to support prescription decisions, remain poorly characterized. To evaluate immediate changes in functional, objective, and participant-perceived gait outcomes when using the Agilik\u2122 Test Drive under powered versus unpowered conditions. This within-subject pilot study assessed functional walking performance using the Timed Up and Go (TUG), a 10-meter walk test (10MWT), and stair ascent and descent (based on clinical evaluation of safety and participants' confidence) performed first without power then with power in the Agilik\u2122 Test Drive. Participant-perceived Likert ratings of ease, safety, balance, and control were also collected in both conditions. Consistent directional improvement was observed across participants (n = 9) in powered versus unpowered conditions. TUG and 10MWT time decreased by mean individual percentage changes of 35.8% and 34.3%. Seven of the eight participants assessed for stairs improved their stepping technique. Mean participant-perceived ratings improved across all questionnaire items. These findings suggest that the Agilik\u2122 Test Drive may provide immediate functional, objective and participant-perceived benefits to gait. Longitudinal research is needed to determine whether immediate Agilik\u2122 Test Drive responses predict long-term outcomes with custom Agilik\u2122 devices.",
-   "doi": "10.33137/cpoj.v9i2.47893",
+   "abstract": "Zheng, J, Wei, Z, Wang, Z, Teng, J, and Lin, X. Altered lower-limb coordination and mechanical energy distribution during countermovement jump in return-to-sport athletes after anterior cruciate ligament reconstruction. J Strength Cond Res XX(X): 000-000, 2026-To compare lower-limb coordination patterns, mechanical energy, and bilateral symmetry during countermovement jump (CMJ) between return-to-sport (RTS) athletes after anterior cruciate ligament reconstruction (ACLR) and healthy controls. Eighteen RTS-cleared athletes after ACLR and 18 healthy controls performed CMJ tests. Three-dimensional motion capture and dual force plates recorded kinematic and kinetic data. Sagittal-plane coordination between pairs of lower-limb joints was quantified using modified vector coding, with coupling angles classified into 4 coordination patterns and their percentage frequencies calculated for each CMJ phase. Joint work, reflecting mechanical energy generation or absorption, relative joint work contribution, and normalized symmetry indices were also calculated. Discrete variables were analyzed using mixed-design repeated-measures analysis of variance, whereas joint angles and moments were analyzed using 1-dimensional statistical parametric mapping. Statistical significance was set at p \u2264 0.05. During the concentric phase, the ACLR group showed higher frequencies of hip-ankle (p = 0.024) and knee-ankle (p = 0.048) distal-dominant coordination than healthy controls. Compared with the contralateral limb, the reconstructed limb showed lower knee joint work (p = 0.018) and knee joint work contribution (p = 0.028), but greater ankle joint work contribution (p = 0.013). During landing absorption, the reconstructed limb showed higher hip-knee in-phase coordination than the contralateral limb (p = 0.005). No between-group differences were found in symmetry indices. Return-to-sport-cleared ACLR athletes exhibited altered lower-limb coordination and mechanical energy distribution during CMJ, despite similar bilateral energy symmetry. Clinical RTS assessment and rehabilitation should consider joint coordination and energy distribution, in addition to bilateral symmetry.",
+   "doi": "10.1519/JSC.0000000000005788",
    "pubtypes": [
     "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252029/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43253395/",
    "matched": [
     {
-     "id": "bracing-orthosis-efficacy",
-     "label": "Bracing / orthosis efficacy & performance cost",
-     "bucket": "research"
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
     }
    ],
    "is_new": true,
-   "bucket": "research"
+   "bucket": "fieldnotes"
   },
   {
-   "pmid": "43252031",
-   "title": "Letter to the editor regarding \"Immediate effects of the Agilik\u2122 Test Drive on walking performance in adults with neuromuscular conditions: A pilot study\".",
-   "journal": "Can Prosthet Orthot J",
+   "pmid": "43255570",
+   "title": "Broad sensorimotor deficits but selective associations with sprain frequency in chronic ankle instability.",
+   "journal": "Front Bioeng Biotechnol",
    "year": "2026",
    "authors": [
-    "Kannenberg A"
-   ],
-   "abstract": "Dear Dr. Raschke, I would like to thank you for the recent publication of the study entitled \"Immediate Effects of the Agilik\u2122 Test Drive on Walking Performance in Adults with Neuromuscular Conditions: A Pilot Study\" in the Canadian Prosthetics & Orthotics Journal, which highlights the potential benefits of a powered knee-ankle-foot orthosis (KAFO) for individuals with neuromuscular disorders or injuries.1 However, I think the publication lacks some important information and context that would help readers better understand and appraise the potential benefits of the Agilik orthosis in these patient populations, especially with respect to weighing all the potential advantages and drawbacks compared to other microprocessor controlled KAFOs currently available. I would be grateful if you could give the authors of the study the opportunity to provide this important information and context.",
-   "doi": "10.33137/cpoj.v9i2.48408",
-   "pubtypes": [
-    "Letter"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252031/",
-   "matched": [
-    {
-     "id": "bracing-orthosis-efficacy",
-     "label": "Bracing / orthosis efficacy & performance cost",
-     "bucket": "research"
-    }
-   ],
-   "is_new": true,
-   "bucket": "research"
-  },
-  {
-   "pmid": "43252027",
-   "title": "Response to the Letter to the editor regarding \"Immediate effects of the Agilik\u2122 Test Drive on walking performance in adults with neuromuscular conditions: A pilot study\".",
-   "journal": "Can Prosthet Orthot J",
-   "year": "2026",
-   "authors": [
-    "Sucharov-Gluck R",
-    "Adams S",
-    "Filice S",
-    "Hardy T",
+    "Wang C",
+    "Liu Y",
+    "Liu Z",
+    "Dong S",
     "et al."
    ],
-   "abstract": "Dear Dr. Raschke, We thank you for the opportunity to respond to the letter written by Dr. Andreas Kannenberg (Otto Bock Healthcare) and appreciate his feedback and questions.1 Literature on the immediate effects of powered orthoses is limited, so we welcome this discussion as a way to increase visibility on the subject. Before addressing Dr. Kannenberg's comments directly, we would like to clarify the objective and scope of this research. The goal of this study was to determine if adults with a range of neuromuscular conditions demonstrate immediate changes in functional and participant-reported gait when walking with the Agilik\u2122 Test Drive under powered conditions compared to unpowered conditions. This study was not designed to determine which individuals are suitable Agilik\u2122 candidates or to make condition-specific, strength-specific or demographic-specific interpretations. Mentions of other microprocessor-controlled knee-ankle-foot orthoses (MPKAFOs) were used to contextualize the findings but as stated in the Discussion, direct comparisons with other MPKAFO studies are not possible due to differing sample sizes, durations, and study designs. We agree that comparative studies would benefit clinicians and patients and hope that this is a focus of future work.",
-   "doi": "10.33137/cpoj.v9i2.48400",
+   "abstract": "This study aimed to compare ankle proprioception, plantar tactile sensation, and lower-limb isokinetic strength between chronic ankle instability (CAI) and non-CAI, and examine their associations with sprain frequency in CAI. A total of 119 participants (CAI: n = 64; non-CAI: n = 55) were included. Ankle proprioception (plantar flexion, dorsiflexion, inversion, eversion) was assessed using a custom movement-detection device; plantar tactile sensation (heel, arch, 5th metatarsal head, 1st metatarsal head, first toe) was measured using Semmes-Weinstein monofilaments; and isokinetic strength (ankle plantar flexion/dorsiflexion/inversion/eversion, knee flexion/extension, hip abduction) was tested using an isokinetic dynamometer. Between-group comparisons were performed using independent-samples t tests or Mann-Whitney U tests, and associations with sprain frequency were examined using Spearman rank correlations within the CAI group. The Benjamini-Hochberg procedure was applied to control the false discovery rate for multiple comparisons. The CAI group showed broad deficits in proprioception, plantar tactile sensitivity, and isokinetic strength compared with the non-CAI group. Within the CAI group, greater sprain frequency was significantly correlated with poorer proprioception in plantar flexion (r = 0.327, adjusted-p = 0.017), inversion (r = 0.330, adjusted-p = 0.017), and eversion (r = 0.280, adjusted-p = 0.042); and with lower plantar-flexion (r = -0.315, adjusted-p = 0.020), knee-flexion (r = -0.340, adjusted-p = 0.014), knee-extension (r = -0.460, adjusted-p< 0.001), and hip-abduction (r = -0.364, adjusted-p = 0.008) strength. An exploratory association was observed between greater sprain frequency and worse heel tactile sensitivity (r = 0.267, adjusted-p = 0.053), which did not survive multiple comparison correction. CAI was characterized by broad sensorimotor deficits. Exploratory analyses indicated that greater sprain frequency was associated with specific proprioceptive and strength impairments. These preliminary findings highlight measures that warrant further investigation, and future prospective studies are required to determine whether targeting these impairments can predict or prevent future sprains.",
+   "doi": "10.3389/fbioe.2026.1994762",
    "pubtypes": [
-    "Letter"
+    "Journal Article"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43252027/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255570/",
    "matched": [
     {
-     "id": "bracing-orthosis-efficacy",
-     "label": "Bracing / orthosis efficacy & performance cost",
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
      "bucket": "research"
     }
    ],
@@ -208,24 +156,80 @@
    "bucket": "research"
   },
   {
-   "pmid": "43251946",
-   "title": "Returning to world-class performance: lessons from the Milano Cortina 2026 Winter Olympic Games.",
+   "pmid": "43255595",
+   "title": "Performance and well-being factors for non-contact lower limb injury risk prediction in male elite football players: development and internal validation of a machine learning model.",
    "journal": "Front Sports Act Living",
    "year": "2026",
    "authors": [
-    "Xiao L",
-    "Zhai Y",
-    "Li J",
-    "Xie M",
+    "Wagemans J",
+    "Ahmadi E",
+    "Van Deuren T",
+    "Catteeuw P",
     "et al."
    ],
-   "abstract": "Returning injured or burned-out elite athletes to training and competition requires an integrated, athlete-centered approach that combines adapted training, rehabilitation, recovery, and sports medicine. This paper presents successful return-to-competition cases and discusses criteria-based progression, technologies and organizational requirements that facilitate athletes' successful return to competition. The 2026 Milano Cortina Winter Olympic Games are used as an observational window to illustrate three key dimensions of return-to-performance as follows. First, successful return-to-competition cases, including Mikaela Shiffrin's recovery from PTSD, Alysa Liu's return following burnout and a break from competitive skating, Jake Pates's comeback after a career-threatening brain injury, Eileen Gu's gold-medal halfpipe defense, and first-hand cases from China's camp-based system; second, the role of criteria-based progression and technologies such as wearable sensors, workload monitoring, and biomechanical support; and third, the organizational requirements for successful return, including prioritizing mental health and using China's camp-based model as an integrated support platform. Taken together, the cases presented and the scientific literature suggest that successful return to competition requires the integration of healthcare and training data within an athlete-centered framework. Institutional coordination, interdisciplinary collaboration, data literacy, and personalized care emerge as key factors in this process. The central challenge for sports organizations is therefore to integrate training, sports medicine, physiotherapy, and recovery around the athlete as a whole person, enabling a safe and effective return to training, and ultimately, to competition.",
-   "doi": "10.3389/fspor.2026.1980979",
+   "abstract": "Non-contact lower limb injuries constitute a major burden in professional football; their multifactorial nature limits the predictive value of traditional approaches. Integrating performance and well-being metrics in an injury risk prediction model may improve the identification of injury-related patterns. Hence, this study aimed to develop and internally validate prediction models for non-contact lower limb injuries based on routinely collected monitoring data, and to explore the stability of the included predictors. This retrospective case-control analysis used monitoring data (October 2020-April 2025) of male professional football players from one Belgian club. Training load, perceived exertion (RPE), self-reported wellness and sleep duration were extracted across 28-day windows preceding non-contact ligament (n\u2009=\u200917) and muscle (n\u2009=\u200975) injuries and from injury-free control periods (n\u2009=\u200939) of 53 players. Acute:Chronic Workload Ratios (ACWR) and Deviation metrics (DEV) were engineered. Separate regularised logistic regression models for ligament and muscle injuries were developed with SMOTE and Recursive Feature Elimination; all pre-processing steps were nested within leave-one-player-out cross-validation. Performance (AUC, accuracy, precision, recall, F1-score, calibration) was evaluated with 95% confidence intervals (CI) from a player-level bootstrap. Predictor stability was assessed with bootstrap selection frequencies. Cross-validated discrimination was at chance level for both the ligament model (AUC 0.50; 95% CI 0.31-0.68; accuracy 0.56) and the muscle model (AUC 0.49; 95% CI 0.37-0.62; accuracy 0.54), and calibration slopes close to zero (0.04 and -0.04) indicated that the predicted probabilities did not generalise to new players. Feature selection was unstable (selection frequencies \u226475% across 1,000 bootstrap samples); sprint distance DEV was selected most often in both models. Applying oversampling, scaling and feature selection before cross-validation inflated apparent AUCs to 0.62-0.77, illustrating data leakage. In this single-club dataset, workload, perceived exertion and well-being features did not discriminate between pre-injury and injury-free periods, and the associations of individual features were not robust. Given the retrospective case-controlled design and sampling dependent class distribution, the model cannot estimate absolute individual injury risk. The current findings do not support the use of such models for individual injury risk prediction or personalised prevention, and they highlight the need for rigorous validation. Multi-club collaboration to obtain larger, injury-specific datasets and statistically sound analyses are needed before such models can inform practice.",
+   "doi": "10.3389/fspor.2026.1961263",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255595/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43255867",
+   "title": "The Impact of Distal Tibiofibular Syndesmosis Microinstability on Functional Outcomes in Patients With Anterior Talofibular Ligament Injury Surgery.",
+   "journal": "Orthop J Sports Med",
+   "year": "2026",
+   "authors": [
+    "Shi P",
+    "Wei Y",
+    "Liu M",
+    "Li S",
+    "et al."
+   ],
+   "abstract": "Distal tibiofibular syndesmotic injury commonly accompanies lateral ankle instability. Although a dynamic diastasis of 2 to 3 mm is traditionally considered unstable, subtler widening (<2 mm) may also occur. The clinical significance of untreated syndesmotic microinstability remains unclear. To evaluate whether untreated distal tibiofibular syndesmotic microinstability affects postoperative outcomes after anterior talofibular ligament (ATFL) surgery. Cohort study; Level of evidence, 3. Medical records and postoperative follow-up data were retrospectively reviewed for patients who underwent ATFL surgery with arthroscopic assessment of the distal tibiofibular syndesmosis between January 2017 and December 2023. Patients were classified into 2 groups: intact syndesmosis (group 1) and syndesmotic microinstability with dynamic diastasis <2 mm (group 2). Both groups underwent isolated ATFL surgery without syndesmotic fixation and followed the same rehabilitation protocol. Clinical outcomes were assessed preoperatively, at 12 months, and at final follow-up using the Karlsson-Peterson score, Foot and Ankle Ability Measure (FAAM), Tegner activity scale, visual analog scale (VAS) pain score, and ankle range of motion; Ankle Ligament Reconstruction-Return to Sport after Injury (ALR-RSI) was assessed postoperatively at 12 months and final follow-up. Group comparisons included effect estimates with 95% CIs and interpretation against minimal clinically important difference (MCID) thresholds. A total of 104 patients (104 ankles; group 1, n = 80 patients [80 ankles]; group 2, n = 24 patients [24 ankles]) completed follow-up at a mean of 70.48 \u00b1 24.41 months (range, 24-112 months). Both groups improved significantly over time. Group 1 had higher Karlsson-Peterson scores at 1 year (Hodges-Lehmann shift, 3 [95% CI, 1-5]; P = .002) and final follow-up (shift, 4; [95% CI, 2-5]; P < .001). After adjustment for sex, age, body mass index, follow-up duration, preoperative Karlsson-Peterson score, and surgical modality, group allocation remained independently associated with the final Karlsson-Peterson score (\u03b2 = -3.36 [95% CI, -4.93 to -1.80]; P < .001). Group 1 also showed better FAAM-Sports, FAAM-Activities of Daily Living, ALR-RSI, and final VAS pain scores. However, for outcomes included in the MCID analysis, none of the between-group differences exceeded the corresponding MCID thresholds. Our study showed that distal tibiofibular syndesmotic microinstability was associated with slightly worse postoperative scores, but these differences were not clinically significant. These findings suggest limited clinical impact of syndesmotic microinstability below the conventional fixation threshold.",
+   "doi": "10.1177/23259671261467551",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43255867/",
+   "matched": [
+    {
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43257363",
+   "title": "Wearable Devices Elucidating the Relationship Between Gait and Circadian Rhythm in Older Adults.",
+   "journal": "J Vis Exp",
+   "year": "2026",
+   "authors": [
+    "Wang Y",
+    "Zhao H",
+    "Guo H",
+    "Zhang X",
+    "et al."
+   ],
+   "abstract": "Sleep loss has been reported to affect gait and postural control, and the prevention of falls is a primary clinical focus in the management of sleep disorders. Recent evidence has demonstrated that individuals with circadian rhythm (CR) disruption have an increased risk of falling. However, the relationship between increased gait abnormalities and the CR remains unclear. In the present study, the main goal is to investigate the relationship between gait features and CR using wearable sensors. A total of 30 aged adults were recruited for gait and CR data collection. Gait characteristics were sampled and analyzed using a device attached to the trunk during 25-stride walking, and CR was evaluated using 7-day actigraphic devices. There existed a significant correlation between gait and circadian variables in stability and variability. In summary, gait and CR seemed associated with each other. All these results suggested that improving CR was another potential way to enhance movement capacity and reduce the risk of falling.",
+   "doi": "10.3791/74553",
    "pubtypes": [
     "Journal Article",
-    "Review"
+    "Video-Audio Media"
    ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43251946/",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43257363/",
    "matched": [
     {
      "id": "wearable-prevention",
@@ -591,6 +595,34 @@
    "bucket": "fieldnotes"
   },
   {
+   "pmid": "43252898",
+   "title": "Arthroscopic Anatomic Lateral Ankle Ligament Reconstruction Using Gracilis Autograft Yields Superior Joint Stability Than Nonsurgical Management for Chronic Ankle Instability.",
+   "journal": "Arthroscopy",
+   "year": "2026",
+   "authors": [
+    "Hardy A",
+    "Rougereau G",
+    "Valentin E",
+    "Gerometta A",
+    "et al."
+   ],
+   "abstract": "To compare ankle stability, functional outcomes, and return-to-sport (RTS) metrics between surgical reconstruction and nonsurgical management in athletic patients with chronic ankle instability who met surgical criteria but declined operative intervention. This matched comparative study evaluated athletes presenting between January 2018 and December 2023 with chronic ankle instability, defined as symptoms persisting >6\u2009months, positive clinical testing, and imaging confirmation. A minimum follow-up of 24\u2009months was required. Patients who declined recommended surgery formed the nonsurgical group, whereas matched controls underwent arthroscopic anatomic lateral ankle reconstruction using gracilis autograft. The primary outcome was the rate of residual ankle instability, assessed using the Cumberland Ankle Instability Tool. Ankle stability was defined as patients having a Cumberland Ankle Instability Tool score \u226524, whereas a score <24 indicated persistent instability. Secondary outcomes included recurrence of sprain, subjective giving way, RTS metrics, and complications. Kaplan-Meier analysis assessed time to RTS. A total of 127 patients were included (54 nonsurgical, 73 surgical), with a mean age of 34.7\u2009years (standard deviation: 13.0). The mean follow-up was 25.4\u2009months (range, 24.0-31.0\u2009months) in the nonsurgical group and 25.1\u2009months (range, 24.0-29.5\u2009months) in the surgical group (P\u2009=\u2009.21). A significantly higher proportion of surgical patients achieved stable ankles (Cumberland Ankle Instability Tool \u2009score \u226524: 67.1% vs 31.5%, P\u2009<\u2009.001). The nonsurgical group had higher rates of recurrent sprain (38.9% vs 13.7%, P\u2009=\u2009.002) and subjective giving way (50.0% vs 28.8%, P\u2009=\u2009.003). Although the nonsurgical group returned to sport earlier (median 4.0 vs 6.0\u2009months, P\u2009=\u2009.04), overall RTS rates (77.8% vs 60.3%, P\u2009=\u2009.05) and level of return (69.0% vs 75.0%, P\u2009=\u2009.59) were similar. In the surgical group, 3 patients (4.1%) required hardware removal, and 2 (2.7%) underwent revision stabilization; no major complications occurred. Surgical treatment of chronic ankle instability significantly improves ankle stability and reduces instability-related events than nonsurgical treatment in athletic patients. Although nonsurgical treatment is associated with an earlier RTS, it results in higher rates of persistent objective instability and recurrent sprains. Level III, retrospective case-control study.",
+   "doi": "10.1002/arj.70887",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252898/",
+   "matched": [
+    {
+     "id": "return-to-play",
+     "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
    "pmid": "43133539",
    "title": "Artificial intelligence and wearable technology in athlete load management and injury prediction: a systematic literature review.",
    "journal": "BMC Sports Sci Med Rehabil",
@@ -703,6 +735,34 @@
    ],
    "is_new": false,
    "bucket": "research"
+  },
+  {
+   "pmid": "43251097",
+   "title": "Burden of Musculoskeletal Disease in Unhoused Adults.",
+   "journal": "J Am Acad Orthop Surg Glob Res Rev",
+   "year": "2026",
+   "authors": [
+    "Nosrat C",
+    "Carter HC",
+    "Krishnan N",
+    "Katyal T",
+    "et al."
+   ],
+   "abstract": "People experiencing homelessness (PEH) have high prevalence of musculoskeletal disease, but little is known about specific conditions, localized symptoms, or associated factors in this population. A cross-sectional, custom-designed survey of 200 adults in homeless shelters in San Francisco was conducted to assess the prevalence of musculoskeletal (MSK) disorders (arthritis, spinal problems) and injuries (fracture, dislocation, torn ligament/tendon) in this population. Multivariable analysis was conducted to identify salient factors associated with MSK conditions. Participants (median age: 47 years, male: 79%, White: 36%, Black: 31%, Latinx: 12%) reported a median of 8 years unhoused. The most common conditions were arthritis (21%) and spinal problems (15%). Arthritis was more likely in participants aged 50 to 59 years (adjusted odds ratio [AOR]: 3.84, confidence interval [CI], 1.23 to 12.02) and those with primary care access (AOR: 2.92, CI, 1.34 to 6.36). The incidence of lifetime fractures (69%), joint dislocations (40%), and torn ligaments/tendons (33%) was high, and the most frequently involved sites were the knee (31%), shoulder (15%), and ankle (10%). Fractures were associated with prison experience (AOR: 2.10, CI, 1.05 to 4.17) and opioid use disorder (AOR: 3.04, CI, 1.27 to 7.28). Most individuals lacked regular primary care (56%) and self-reported unmet surgical needs (26%). Joint (55%) and back (50%) pain were common, and these conditions were often untreated or undertreated. People experiencing homelessness have a high burden of active and previous MSK disease and injury. Predictors of MSK injuries suggest an association with injury burden and exposure to high injury risk and unsafe environments in a population that faces barriers to health care. Targeted interventions are needed to reduce disparities, improve treatment access, and address these critical gaps in care.",
+   "doi": "10.5435/JAAOSGlobal-D-25-00251",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251097/",
+   "matched": [
+    {
+     "id": "burden-cost",
+     "label": "Injury burden, cost & time loss",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
   },
   {
    "pmid": "43194456",
@@ -1270,7 +1330,8 @@
    "abstract": "Reliable locomotion mode recognition is essential for safe and adaptive assistance in wearable exoskeletons. However, achieving robust recognition for the ankle exoskeletons is considered challenging. Biologically, ankle joint exhibits high dynamics within a narrow motion range and suffers from ground impact interference. Practically, sensing system configured around the ankle and shank is constrained by limited mounting space and user comfort. Herein, we propose GaitMM, a Gait-domain knowledge-guided Multimodal Mixture-of-experts framework fusing inertial measurement units, Hall-effect-based plantar-pressure units, and time-of-flight sensors, for real-time locomotion recognition. To improve both robustness and interpretability, we introduce a ToF-consistent distribution regularization that aligns expert routing with gait-domain prior knowledge. A dataset from 11 participants wearing an experimental ankle exoskeleton across 8 locomotion modes was collected. Experiments showed that GaitMM achieves 84.06% accuracy in 8-class recognition with 7.16 ms inference latency, outperforming the TCN baseline by 1.78%. These results demonstrate the viability of our method for practical, real-time multimodal locomotion recognition for wearable robotic orthotics and exoskeleton applications.",
    "doi": "10.1109/EMBC60369.2026.11837524",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43232647/",
    "matched": [
@@ -1336,6 +1397,34 @@
    ],
    "is_new": false,
    "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43252029",
+   "title": "Immediate effects of the Agilik\u2122 Test Drive on walking performance in adults with neuromuscular conditions: A pilot study.",
+   "journal": "Can Prosthet Orthot J",
+   "year": "2026",
+   "authors": [
+    "Sucharov-Gluck R",
+    "Adams S",
+    "Filice S",
+    "Hardy T",
+    "et al."
+   ],
+   "abstract": "Neuromuscular deficiencies and disorders can affect gait and overall mobility. Recent advances have enhanced the use of Knee-Ankle-Foot Orthoses (KAFOs) for gait assistance through the integration of computer-controlled technologies. Microprocessor KAFOs (MPKAFOs) incorporate sensors and a microprocessor-based control system to monitor gait and adjust joint assistance, support or resistance in real-time according to gait phase. The Agilik\u2122 is a motorized knee joint integrated into a KAFO providing powered resistance and assistance. Past studies have focused on long-term use of custom Agilik\u2122 devices in pediatric crouch gait (flex knee gait) populations. As use of the Agilik\u2122 Test Drive, an adjustable trial orthosis, has grown among a broader adult population, the immediate effects it produces, already used to support prescription decisions, remain poorly characterized. To evaluate immediate changes in functional, objective, and participant-perceived gait outcomes when using the Agilik\u2122 Test Drive under powered versus unpowered conditions. This within-subject pilot study assessed functional walking performance using the Timed Up and Go (TUG), a 10-meter walk test (10MWT), and stair ascent and descent (based on clinical evaluation of safety and participants' confidence) performed first without power then with power in the Agilik\u2122 Test Drive. Participant-perceived Likert ratings of ease, safety, balance, and control were also collected in both conditions. Consistent directional improvement was observed across participants (n = 9) in powered versus unpowered conditions. TUG and 10MWT time decreased by mean individual percentage changes of 35.8% and 34.3%. Seven of the eight participants assessed for stairs improved their stepping technique. Mean participant-perceived ratings improved across all questionnaire items. These findings suggest that the Agilik\u2122 Test Drive may provide immediate functional, objective and participant-perceived benefits to gait. Longitudinal research is needed to determine whether immediate Agilik\u2122 Test Drive responses predict long-term outcomes with custom Agilik\u2122 devices.",
+   "doi": "10.33137/cpoj.v9i2.47893",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252029/",
+   "matched": [
+    {
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
   },
   {
    "pmid": "43129938",
@@ -1610,6 +1699,30 @@
      "label": "Inversion injury kinematics & load paths",
      "bucket": "research"
     },
+    {
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43252031",
+   "title": "Letter to the editor regarding \"Immediate effects of the Agilik\u2122 Test Drive on walking performance in adults with neuromuscular conditions: A pilot study\".",
+   "journal": "Can Prosthet Orthot J",
+   "year": "2026",
+   "authors": [
+    "Kannenberg A"
+   ],
+   "abstract": "Dear Dr. Raschke, I would like to thank you for the recent publication of the study entitled \"Immediate Effects of the Agilik\u2122 Test Drive on Walking Performance in Adults with Neuromuscular Conditions: A Pilot Study\" in the Canadian Prosthetics & Orthotics Journal, which highlights the potential benefits of a powered knee-ankle-foot orthosis (KAFO) for individuals with neuromuscular disorders or injuries.1 However, I think the publication lacks some important information and context that would help readers better understand and appraise the potential benefits of the Agilik orthosis in these patient populations, especially with respect to weighing all the potential advantages and drawbacks compared to other microprocessor controlled KAFOs currently available. I would be grateful if you could give the authors of the study the opportunity to provide this important information and context.",
+   "doi": "10.33137/cpoj.v9i2.48408",
+   "pubtypes": [
+    "Letter"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252031/",
+   "matched": [
     {
      "id": "bracing-orthosis-efficacy",
      "label": "Bracing / orthosis efficacy & performance cost",
@@ -1978,7 +2091,8 @@
    "abstract": "Falls on icy surfaces cause many injuries in cold-weather regions. Although slip-resistant winter footwear reduces fall risk, even the best currently available footwear does not prevent all slips. The objective of this study was to evaluate whether data from a foot-mounted wearable sensor system could estimate imminent slip risk one step ahead to support real-time warning and gait adaptation. Inertial and audio data were collected from sensors attached to the foot and footwear of 27 participants while they walked on laboratory ice, and features from these signals were used to train an XGBoost classifier. Using a balanced dataset of 6,972 steps with a 1:1 ratio of nonslip-to-slip and nonslip-to-nonslip transitions and leave-one-participant-out evaluation, the model achieved a median ROC-AUC of 0.63. In an exploratory within-participant random split, ROC-AUC increased to 0.72, indicating a generalization gap that motivates personalization strategies. These findings suggest that foot-mounted inertial and acoustic sensing can support imminent slip-risk estimation in a future wearable warning system, while the observed generalization gap indicates that robust real-time deployment will likely require personalization.",
    "doi": "10.1109/EMBC60369.2026.11837571",
    "pubtypes": [
-    "Journal Article"
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
    ],
    "url": "https://pubmed.ncbi.nlm.nih.gov/43232173/",
    "matched": [
@@ -2104,6 +2218,63 @@
     {
      "id": "return-to-play",
      "label": "Return-to-play & reinjury risk",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": false,
+   "bucket": "fieldnotes"
+  },
+  {
+   "pmid": "43252027",
+   "title": "Response to the Letter to the editor regarding \"Immediate effects of the Agilik\u2122 Test Drive on walking performance in adults with neuromuscular conditions: A pilot study\".",
+   "journal": "Can Prosthet Orthot J",
+   "year": "2026",
+   "authors": [
+    "Sucharov-Gluck R",
+    "Adams S",
+    "Filice S",
+    "Hardy T",
+    "et al."
+   ],
+   "abstract": "Dear Dr. Raschke, We thank you for the opportunity to respond to the letter written by Dr. Andreas Kannenberg (Otto Bock Healthcare) and appreciate his feedback and questions.1 Literature on the immediate effects of powered orthoses is limited, so we welcome this discussion as a way to increase visibility on the subject. Before addressing Dr. Kannenberg's comments directly, we would like to clarify the objective and scope of this research. The goal of this study was to determine if adults with a range of neuromuscular conditions demonstrate immediate changes in functional and participant-reported gait when walking with the Agilik\u2122 Test Drive under powered conditions compared to unpowered conditions. This study was not designed to determine which individuals are suitable Agilik\u2122 candidates or to make condition-specific, strength-specific or demographic-specific interpretations. Mentions of other microprocessor-controlled knee-ankle-foot orthoses (MPKAFOs) were used to contextualize the findings but as stated in the Discussion, direct comparisons with other MPKAFO studies are not possible due to differing sample sizes, durations, and study designs. We agree that comparative studies would benefit clinicians and patients and hope that this is a focus of future work.",
+   "doi": "10.33137/cpoj.v9i2.48400",
+   "pubtypes": [
+    "Letter"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43252027/",
+   "matched": [
+    {
+     "id": "bracing-orthosis-efficacy",
+     "label": "Bracing / orthosis efficacy & performance cost",
+     "bucket": "research"
+    }
+   ],
+   "is_new": false,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43251946",
+   "title": "Returning to world-class performance: lessons from the Milano Cortina 2026 Winter Olympic Games.",
+   "journal": "Front Sports Act Living",
+   "year": "2026",
+   "authors": [
+    "Xiao L",
+    "Zhai Y",
+    "Li J",
+    "Xie M",
+    "et al."
+   ],
+   "abstract": "Returning injured or burned-out elite athletes to training and competition requires an integrated, athlete-centered approach that combines adapted training, rehabilitation, recovery, and sports medicine. This paper presents successful return-to-competition cases and discusses criteria-based progression, technologies and organizational requirements that facilitate athletes' successful return to competition. The 2026 Milano Cortina Winter Olympic Games are used as an observational window to illustrate three key dimensions of return-to-performance as follows. First, successful return-to-competition cases, including Mikaela Shiffrin's recovery from PTSD, Alysa Liu's return following burnout and a break from competitive skating, Jake Pates's comeback after a career-threatening brain injury, Eileen Gu's gold-medal halfpipe defense, and first-hand cases from China's camp-based system; second, the role of criteria-based progression and technologies such as wearable sensors, workload monitoring, and biomechanical support; and third, the organizational requirements for successful return, including prioritizing mental health and using China's camp-based model as an integrated support platform. Taken together, the cases presented and the scientific literature suggest that successful return to competition requires the integration of healthcare and training data within an athlete-centered framework. Institutional coordination, interdisciplinary collaboration, data literacy, and personalized care emerge as key factors in this process. The central challenge for sports organizations is therefore to integrate training, sports medicine, physiotherapy, and recovery around the athlete as a whole person, enabling a safe and effective return to training, and ultimately, to competition.",
+   "doi": "10.3389/fspor.2026.1980979",
+   "pubtypes": [
+    "Journal Article",
+    "Review"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43251946/",
+   "matched": [
+    {
+     "id": "wearable-prevention",
+     "label": "Wearables & sensors for injury prevention",
      "bucket": "fieldnotes"
     }
    ],

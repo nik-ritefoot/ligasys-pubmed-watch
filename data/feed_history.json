@@ -1,5 +1,155 @@
 [
  {
+  "pmid": "43253983",
+  "title": "Achilles tendon ruptures over twenty years in the United States: Long-term trends, pandemic disruption, and sex-specific activity patterns.",
+  "journal": "Injury",
+  "year": "2026",
+  "authors": [
+   "Huang JJ",
+   "Chintala S",
+   "Mai E",
+   "Wu KA",
+   "et al."
+  ],
+  "abstract": "The present study evaluated the incidence and epidemiologic patterns of Achilles tendon rupture in the United States from 2006 through 2025. A descriptive analysis used National Electronic Injury Surveillance System (NEISS) annual data from 2006 through 2025. Visits were identified using ankle/lower-leg and strain/sprain/avulsion codes combined with Achilles narrative terms; each record was counted once. NEISS-weighted national estimates and U.S. Census-adjusted incidence rates were calculated. Linear regression assessed annual trends. The cohort included 2949 emergency department visits, representing 111,003 weighted presentations. Incidence increased from 1.39 to 2.76 per 100,000 person-years from 2006 to 2025 (\u03b2=0.060 annually; 95% CI, 0.039-0.081; p\u202f<\u202f0.001), peaking among adults aged 35-39 years (4.52 per 100,000 person-years). Sports/recreation accounted for 85.6% of male and 58.1% of female presentations, while 41.9% of female presentations occurred in non-sports/other contexts. Presentations declined sharply in 2020 before increasing to a study high in 2025. Achilles tendon rupture incidence increased over two decades, with the highest incidence among adults aged 35-39 years and a substantially greater burden among men. Although sports and recreational activities accounted for most presentations in both sexes, more than two-fifths of presentations among women occurred outside these contexts. These findings highlight changing epidemiologic patterns and may help inform targeted prevention strategies. Level III.",
+  "doi": "10.1016/j.injury.2026.114026",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43253983/",
+  "matched": [
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-30T23:37:04Z"
+ },
+ {
+  "pmid": "43253395",
+  "title": "Altered Lower-Limb Coordination and Mechanical Energy Distribution During Countermovement Jump in Return-to-Sport Athletes After Anterior Cruciate Ligament Reconstruction.",
+  "journal": "J Strength Cond Res",
+  "year": "2026",
+  "authors": [
+   "Zheng J",
+   "Wei Z",
+   "Wang Z",
+   "Teng J",
+   "et al."
+  ],
+  "abstract": "Zheng, J, Wei, Z, Wang, Z, Teng, J, and Lin, X. Altered lower-limb coordination and mechanical energy distribution during countermovement jump in return-to-sport athletes after anterior cruciate ligament reconstruction. J Strength Cond Res XX(X): 000-000, 2026-To compare lower-limb coordination patterns, mechanical energy, and bilateral symmetry during countermovement jump (CMJ) between return-to-sport (RTS) athletes after anterior cruciate ligament reconstruction (ACLR) and healthy controls. Eighteen RTS-cleared athletes after ACLR and 18 healthy controls performed CMJ tests. Three-dimensional motion capture and dual force plates recorded kinematic and kinetic data. Sagittal-plane coordination between pairs of lower-limb joints was quantified using modified vector coding, with coupling angles classified into 4 coordination patterns and their percentage frequencies calculated for each CMJ phase. Joint work, reflecting mechanical energy generation or absorption, relative joint work contribution, and normalized symmetry indices were also calculated. Discrete variables were analyzed using mixed-design repeated-measures analysis of variance, whereas joint angles and moments were analyzed using 1-dimensional statistical parametric mapping. Statistical significance was set at p \u2264 0.05. During the concentric phase, the ACLR group showed higher frequencies of hip-ankle (p = 0.024) and knee-ankle (p = 0.048) distal-dominant coordination than healthy controls. Compared with the contralateral limb, the reconstructed limb showed lower knee joint work (p = 0.018) and knee joint work contribution (p = 0.028), but greater ankle joint work contribution (p = 0.013). During landing absorption, the reconstructed limb showed higher hip-knee in-phase coordination than the contralateral limb (p = 0.005). No between-group differences were found in symmetry indices. Return-to-sport-cleared ACLR athletes exhibited altered lower-limb coordination and mechanical energy distribution during CMJ, despite similar bilateral energy symmetry. Clinical RTS assessment and rehabilitation should consider joint coordination and energy distribution, in addition to bilateral symmetry.",
+  "doi": "10.1519/JSC.0000000000005788",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43253395/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-30T23:37:04Z"
+ },
+ {
+  "pmid": "43255570",
+  "title": "Broad sensorimotor deficits but selective associations with sprain frequency in chronic ankle instability.",
+  "journal": "Front Bioeng Biotechnol",
+  "year": "2026",
+  "authors": [
+   "Wang C",
+   "Liu Y",
+   "Liu Z",
+   "Dong S",
+   "et al."
+  ],
+  "abstract": "This study aimed to compare ankle proprioception, plantar tactile sensation, and lower-limb isokinetic strength between chronic ankle instability (CAI) and non-CAI, and examine their associations with sprain frequency in CAI. A total of 119 participants (CAI: n = 64; non-CAI: n = 55) were included. Ankle proprioception (plantar flexion, dorsiflexion, inversion, eversion) was assessed using a custom movement-detection device; plantar tactile sensation (heel, arch, 5th metatarsal head, 1st metatarsal head, first toe) was measured using Semmes-Weinstein monofilaments; and isokinetic strength (ankle plantar flexion/dorsiflexion/inversion/eversion, knee flexion/extension, hip abduction) was tested using an isokinetic dynamometer. Between-group comparisons were performed using independent-samples t tests or Mann-Whitney U tests, and associations with sprain frequency were examined using Spearman rank correlations within the CAI group. The Benjamini-Hochberg procedure was applied to control the false discovery rate for multiple comparisons. The CAI group showed broad deficits in proprioception, plantar tactile sensitivity, and isokinetic strength compared with the non-CAI group. Within the CAI group, greater sprain frequency was significantly correlated with poorer proprioception in plantar flexion (r = 0.327, adjusted-p = 0.017), inversion (r = 0.330, adjusted-p = 0.017), and eversion (r = 0.280, adjusted-p = 0.042); and with lower plantar-flexion (r = -0.315, adjusted-p = 0.020), knee-flexion (r = -0.340, adjusted-p = 0.014), knee-extension (r = -0.460, adjusted-p< 0.001), and hip-abduction (r = -0.364, adjusted-p = 0.008) strength. An exploratory association was observed between greater sprain frequency and worse heel tactile sensitivity (r = 0.267, adjusted-p = 0.053), which did not survive multiple comparison correction. CAI was characterized by broad sensorimotor deficits. Exploratory analyses indicated that greater sprain frequency was associated with specific proprioceptive and strength impairments. These preliminary findings highlight measures that warrant further investigation, and future prospective studies are required to determine whether targeting these impairments can predict or prevent future sprains.",
+  "doi": "10.3389/fbioe.2026.1994762",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255570/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2026-12-30T23:37:04Z"
+ },
+ {
+  "pmid": "43255595",
+  "title": "Performance and well-being factors for non-contact lower limb injury risk prediction in male elite football players: development and internal validation of a machine learning model.",
+  "journal": "Front Sports Act Living",
+  "year": "2026",
+  "authors": [
+   "Wagemans J",
+   "Ahmadi E",
+   "Van Deuren T",
+   "Catteeuw P",
+   "et al."
+  ],
+  "abstract": "Non-contact lower limb injuries constitute a major burden in professional football; their multifactorial nature limits the predictive value of traditional approaches. Integrating performance and well-being metrics in an injury risk prediction model may improve the identification of injury-related patterns. Hence, this study aimed to develop and internally validate prediction models for non-contact lower limb injuries based on routinely collected monitoring data, and to explore the stability of the included predictors. This retrospective case-control analysis used monitoring data (October 2020-April 2025) of male professional football players from one Belgian club. Training load, perceived exertion (RPE), self-reported wellness and sleep duration were extracted across 28-day windows preceding non-contact ligament (n\u2009=\u200917) and muscle (n\u2009=\u200975) injuries and from injury-free control periods (n\u2009=\u200939) of 53 players. Acute:Chronic Workload Ratios (ACWR) and Deviation metrics (DEV) were engineered. Separate regularised logistic regression models for ligament and muscle injuries were developed with SMOTE and Recursive Feature Elimination; all pre-processing steps were nested within leave-one-player-out cross-validation. Performance (AUC, accuracy, precision, recall, F1-score, calibration) was evaluated with 95% confidence intervals (CI) from a player-level bootstrap. Predictor stability was assessed with bootstrap selection frequencies. Cross-validated discrimination was at chance level for both the ligament model (AUC 0.50; 95% CI 0.31-0.68; accuracy 0.56) and the muscle model (AUC 0.49; 95% CI 0.37-0.62; accuracy 0.54), and calibration slopes close to zero (0.04 and -0.04) indicated that the predicted probabilities did not generalise to new players. Feature selection was unstable (selection frequencies \u226475% across 1,000 bootstrap samples); sprint distance DEV was selected most often in both models. Applying oversampling, scaling and feature selection before cross-validation inflated apparent AUCs to 0.62-0.77, illustrating data leakage. In this single-club dataset, workload, perceived exertion and well-being features did not discriminate between pre-injury and injury-free periods, and the associations of individual features were not robust. Given the retrospective case-controlled design and sampling dependent class distribution, the model cannot estimate absolute individual injury risk. The current findings do not support the use of such models for individual injury risk prediction or personalised prevention, and they highlight the need for rigorous validation. Multi-club collaboration to obtain larger, injury-specific datasets and statistically sound analyses are needed before such models can inform practice.",
+  "doi": "10.3389/fspor.2026.1961263",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255595/",
+  "matched": [
+   {
+    "id": "burden-cost",
+    "label": "Injury burden, cost & time loss",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-30T23:37:04Z"
+ },
+ {
+  "pmid": "43255867",
+  "title": "The Impact of Distal Tibiofibular Syndesmosis Microinstability on Functional Outcomes in Patients With Anterior Talofibular Ligament Injury Surgery.",
+  "journal": "Orthop J Sports Med",
+  "year": "2026",
+  "authors": [
+   "Shi P",
+   "Wei Y",
+   "Liu M",
+   "Li S",
+   "et al."
+  ],
+  "abstract": "Distal tibiofibular syndesmotic injury commonly accompanies lateral ankle instability. Although a dynamic diastasis of 2 to 3 mm is traditionally considered unstable, subtler widening (<2 mm) may also occur. The clinical significance of untreated syndesmotic microinstability remains unclear. To evaluate whether untreated distal tibiofibular syndesmotic microinstability affects postoperative outcomes after anterior talofibular ligament (ATFL) surgery. Cohort study; Level of evidence, 3. Medical records and postoperative follow-up data were retrospectively reviewed for patients who underwent ATFL surgery with arthroscopic assessment of the distal tibiofibular syndesmosis between January 2017 and December 2023. Patients were classified into 2 groups: intact syndesmosis (group 1) and syndesmotic microinstability with dynamic diastasis <2 mm (group 2). Both groups underwent isolated ATFL surgery without syndesmotic fixation and followed the same rehabilitation protocol. Clinical outcomes were assessed preoperatively, at 12 months, and at final follow-up using the Karlsson-Peterson score, Foot and Ankle Ability Measure (FAAM), Tegner activity scale, visual analog scale (VAS) pain score, and ankle range of motion; Ankle Ligament Reconstruction-Return to Sport after Injury (ALR-RSI) was assessed postoperatively at 12 months and final follow-up. Group comparisons included effect estimates with 95% CIs and interpretation against minimal clinically important difference (MCID) thresholds. A total of 104 patients (104 ankles; group 1, n = 80 patients [80 ankles]; group 2, n = 24 patients [24 ankles]) completed follow-up at a mean of 70.48 \u00b1 24.41 months (range, 24-112 months). Both groups improved significantly over time. Group 1 had higher Karlsson-Peterson scores at 1 year (Hodges-Lehmann shift, 3 [95% CI, 1-5]; P = .002) and final follow-up (shift, 4; [95% CI, 2-5]; P < .001). After adjustment for sex, age, body mass index, follow-up duration, preoperative Karlsson-Peterson score, and surgical modality, group allocation remained independently associated with the final Karlsson-Peterson score (\u03b2 = -3.36 [95% CI, -4.93 to -1.80]; P < .001). Group 1 also showed better FAAM-Sports, FAAM-Activities of Daily Living, ALR-RSI, and final VAS pain scores. However, for outcomes included in the MCID analysis, none of the between-group differences exceeded the corresponding MCID thresholds. Our study showed that distal tibiofibular syndesmotic microinstability was associated with slightly worse postoperative scores, but these differences were not clinically significant. These findings suggest limited clinical impact of syndesmotic microinstability below the conventional fixation threshold.",
+  "doi": "10.1177/23259671261467551",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43255867/",
+  "matched": [
+   {
+    "id": "return-to-play",
+    "label": "Return-to-play & reinjury risk",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-30T23:37:04Z"
+ },
+ {
+  "pmid": "43257363",
+  "title": "Wearable Devices Elucidating the Relationship Between Gait and Circadian Rhythm in Older Adults.",
+  "journal": "J Vis Exp",
+  "year": "2026",
+  "authors": [
+   "Wang Y",
+   "Zhao H",
+   "Guo H",
+   "Zhang X",
+   "et al."
+  ],
+  "abstract": "Sleep loss has been reported to affect gait and postural control, and the prevention of falls is a primary clinical focus in the management of sleep disorders. Recent evidence has demonstrated that individuals with circadian rhythm (CR) disruption have an increased risk of falling. However, the relationship between increased gait abnormalities and the CR remains unclear. In the present study, the main goal is to investigate the relationship between gait features and CR using wearable sensors. A total of 30 aged adults were recruited for gait and CR data collection. Gait characteristics were sampled and analyzed using a device attached to the trunk during 25-stride walking, and CR was evaluated using 7-day actigraphic devices. There existed a significant correlation between gait and circadian variables in stability and variability. In summary, gait and CR seemed associated with each other. All these results suggested that improving CR was another potential way to enhance movement capacity and reduce the risk of falling.",
+  "doi": "10.3791/74553",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43257363/",
+  "matched": [
+   {
+    "id": "wearable-prevention",
+    "label": "Wearables & sensors for injury prevention",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2026-12-30T23:37:04Z"
+ },
+ {
   "pmid": "43252898",
   "title": "Arthroscopic Anatomic Lateral Ankle Ligament Reconstruction Using Gracilis Autograft Yields Superior Joint Stability Than Nonsurgical Management for Chronic Ankle Instability.",
   "journal": "Arthroscopy",
