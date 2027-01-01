@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:40:42+00:00",
+ "generated": "2027-01-01T20:59:35+00:00",
  "lookback_days": 30,
  "first_run": false,
  "queries": [
@@ -65,12 +65,70 @@
   }
  ],
  "counts": {
-  "total": 93,
-  "new": 0,
-  "research": 31,
+  "total": 94,
+  "new": 2,
+  "research": 32,
   "fieldnotes": 62
  },
  "records": [
+  {
+   "pmid": "43262551",
+   "title": "Does Tai Chi improve self-reported ankle stability and sensorimotor function in individuals with chronic ankle instability? A systematic review and multilevel meta-analysis.",
+   "journal": "PLoS One",
+   "year": "2026",
+   "authors": [
+    "Yu Z",
+    "Zhan J",
+    "Chen P",
+    "Hu X",
+    "et al."
+   ],
+   "abstract": "This systematic review and meta-analysis aimed to evaluate the effects of Tai Chi on self-reported ankle instability and sensorimotor function in individuals with chronic ankle instability. Eight databases were searched from inception to September 1, 2026, for randomized controlled trials comparing Tai Chi with active or non-active controls. Random-effects models were used, with three-level models for outcomes containing multiple dependent effect sizes within studies. Risk of bias was assessed using the Cochrane RoB 2 tool, and certainty of evidence was evaluated using GRADE. Exploratory moderator and sensitivity analyses were performed. Twelve trials reporting 553 participants were included. Tai Chi was associated with statistically significant improvements in Cumberland Ankle Instability Tool scores (mean difference 5.64, 95% confidence interval 2.21 to 9.08), dynamic balance (Hedges' g 0.78, 95% confidence interval 0.49 to 1.07), and proprioception (Hedges' g 0.34, 95% confidence interval 0.12 to 0.57). Pooled effects were not statistically significant for static balance (Hedges' g 0.15, 95% confidence interval -0.35 to 0.65) or muscle strength (Hedges' g 0.17, 95% confidence interval -0.21 to 0.55). Heterogeneity was substantial for CAIT, and the proprioception finding was not robust to all leave-one-study-out analyses. All trials had some concerns regarding risk of bias, and certainty of evidence was low for all outcomes. Tai Chi may provide potential benefits for self-reported ankle stability, dynamic balance, and proprioception in individuals with chronic ankle instability, whereas current evidence remains insufficient to draw firm conclusions regarding static balance and muscle strength. Larger, high-quality randomized trials with longer follow-up are needed to clarify the magnitude, robustness, and long-term clinical relevance of these effects.",
+   "doi": "10.1371/journal.pone.0364839",
+   "pubtypes": [
+    "Journal Article",
+    "Systematic Review",
+    "Meta-Analysis"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43262551/",
+   "matched": [
+    {
+     "id": "ankle-instability-mechanism",
+     "label": "Chronic ankle instability \u2014 mechanisms",
+     "bucket": "research"
+    }
+   ],
+   "is_new": true,
+   "bucket": "research"
+  },
+  {
+   "pmid": "43264429",
+   "title": "Identification of lower-limb dynamic parameters in a humanoid robot based on closed-loop ankle constraint projections.",
+   "journal": "Front Robot AI",
+   "year": "2026",
+   "authors": [
+    "Chen W",
+    "Feng S",
+    "Sun S",
+    "Chen G",
+    "et al."
+   ],
+   "abstract": "Parallel mechanisms are widely adopted in the lower limbs of humanoid robots to increase stiffness and reduce end-effector inertia, thereby significantly improving dynamic walking performance. However, owing to the presence of closed kinematic chains, traditional identification methods for serial robot systems are difficult to apply directly. This paper proposes an integrated identification method for series-parallel lower-limb systems of humanoid robots based on closed-chain constraint projection. A kinematic mapping relationship between the actuated and passive joints is established using the closed-chain geometric constraints of the ankle mechanism. The closed-loop dynamics are then projected onto the actuator space using the principle of virtual work, thereby eliminating unknown constraint forces and reducing the parameter dimension. Meanwhile, a unified extended linear regression model is constructed to enable the identification of friction and inertial parameters via integrated weighted least squares (WLS). The method was experimentally validated on the Dexbot platform, with the robot body fixed and a single leg suspended. Under these fixed-base and contact-free conditions, the identified parameters achieved higher torque prediction accuracy than the CAD model parameters. These results demonstrate the effectiveness of the proposed method for dynamic parameter identification of humanoid lower-limb systems with closed-loop ankle mechanisms under the investigated fixed-base and contact-free conditions.",
+   "doi": "10.3389/frobt.2026.2001073",
+   "pubtypes": [
+    "Journal Article"
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/43264429/",
+   "matched": [
+    {
+     "id": "actuation-assistive",
+     "label": "Ankle actuation / assistive devices",
+     "bucket": "fieldnotes"
+    }
+   ],
+   "is_new": true,
+   "bucket": "fieldnotes"
+  },
   {
    "pmid": "43200751",
    "title": "[Clinical application of navigation in total knee arthroplasty for patients with extra-articular femoral deformity].",
@@ -1067,34 +1125,6 @@
    ],
    "is_new": false,
    "bucket": "research"
-  },
-  {
-   "pmid": "43115582",
-   "title": "Energy-harvesting wearable patch for real-time athletes' risk detection.",
-   "journal": "Front Bioeng Biotechnol",
-   "year": "2026",
-   "authors": [
-    "Saleh H",
-    "Alfaraj R",
-    "Al-Jumaian N",
-    "Alqarrash B",
-    "et al."
-   ],
-   "abstract": "Athletes are often at high risk of sudden and severe injury or illness during training sessions due to a lack of safety measures. Failure to monitor health conditions and vital signs during training can result in serious consequences for athletes. Currently, several devices in the market measure vital signs and provide them as raw data; however, they do not prioritize the athlete's safety and often offer limited feedback on their health condition. Additionally, many of these devices lack ergonomic designs, which limit the athlete's mobility. This wearable health monitoring device was designed to be both lightweight and cost-effective. It collects and tracks health metrics while providing real-time feedback to the user via an application to support the athlete's safety. A key feature is the utilization of energy harvesting technology to power the system, which includes a heart rate sensor, core body temperature sensor, and sweat sensor. Furthermore, the acquired data are analyzed using a developed algorithm to detect abnormal and critical health conditions such as dehydration, overtraining syndrome, exertional heat illnesses, and heart attacks risk indicators. These critical data points, which exceed normal ranges, are classified into two alarm levels: Warning Level and Critical Level. Ultimately, the data are transmitted via Wi-Fi to a mobile application, which provides information about the athlete's health status and guidance to ensure their safety.",
-   "doi": "10.3389/fbioe.2026.1972461",
-   "pubtypes": [
-    "Journal Article"
-   ],
-   "url": "https://pubmed.ncbi.nlm.nih.gov/43115582/",
-   "matched": [
-    {
-     "id": "wearable-prevention",
-     "label": "Wearables & sensors for injury prevention",
-     "bucket": "fieldnotes"
-    }
-   ],
-   "is_new": false,
-   "bucket": "fieldnotes"
   },
   {
    "pmid": "43129522",

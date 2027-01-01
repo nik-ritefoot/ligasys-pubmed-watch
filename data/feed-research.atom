@@ -3,8 +3,18 @@
   <title>LigaSys — PubMed Watch (Research)</title>
   <id>https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom</id>
   <link href="https://nik-ritefoot.github.io/ligasys-pubmed-watch/data/feed-research.atom" rel="self"/>
-  <updated>2026-12-31T20:40:42Z</updated>
+  <updated>2027-01-01T20:59:36Z</updated>
   <generator>ligasys-pubmed-watch</generator>
+  <entry>
+    <title>Does Tai Chi improve self-reported ankle stability and sensorimotor function in individuals with chronic ankle instability? A systematic review and multilevel meta-analysis.</title>
+    <id>urn:pmid:43262551</id>
+    <link href="https://pubmed.ncbi.nlm.nih.gov/43262551/" rel="alternate"/>
+    <updated>2027-01-01T20:59:36Z</updated>
+    <published>2027-01-01T20:59:36Z</published>
+    <author><name>Yu Z</name></author><author><name>Zhan J</name></author><author><name>Chen P</name></author><author><name>Hu X</name></author><author><name>et al.</name></author>
+    <category term="ankle-instability-mechanism" label="Chronic ankle instability — mechanisms"/><category term="bucket:research"/>
+    <content type="html">&lt;p&gt;&lt;em&gt;Yu Z, Zhan J, Chen P, Hu X, et al. · PLoS One · 2026&lt;/em&gt;&lt;/p&gt;&lt;p&gt;This systematic review and meta-analysis aimed to evaluate the effects of Tai Chi on self-reported ankle instability and sensorimotor function in individuals with chronic ankle instability. Eight databases were searched from inception to September 1, 2026, for randomized controlled trials comparing Tai Chi with active or non-active controls. Random-effects models were used, with three-level models for outcomes containing multiple dependent effect sizes within studies. Risk of bias was assessed using the Cochrane RoB 2 tool, and certainty of evidence was evaluated using GRADE. Exploratory moderator and sensitivity analyses were performed. Twelve trials reporting 553 participants were included. Tai Chi was associated with statistically significant improvements in Cumberland Ankle Instability Tool scores (mean difference 5.64, 95% confidence interval 2.21 to 9.08), dynamic balance (Hedges&amp;#x27; g 0.78, 95% confidence interval 0.49 to 1.07), and proprioception (Hedges&amp;#x27; g 0.34, 95% confidence interval 0.12 to 0.57). Pooled effects were not statistically significant for static balance (Hedges&amp;#x27; g 0.15, 95% confidence interval -0.35 to 0.65) or muscle strength (Hedges&amp;#x27; g 0.17, 95% confidence interval -0.21 to 0.55). Heterogeneity was substantial for CAIT, and the proprioception finding was not robust to all leave-one-study-out analyses. All trials had some concerns regarding risk of bias, and certainty of evidence was low for all outcomes. Tai Chi may provide potential benefits for self-reported ankle stability, dynamic balance, and proprioception in individuals with chronic ankle instability, whereas current evidence remains insufficient to draw firm conclusions regarding static balance and muscle strength. Larger, high-quality randomized trials with longer follow-up are needed to clarify the magnitude, robustness, and long-term clinical relevance of these effects.&lt;/p&gt;&lt;p&gt;doi: &lt;a href=&quot;https://doi.org/10.1371/journal.pone.0364839&quot;&gt;10.1371/journal.pone.0364839&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://pubmed.ncbi.nlm.nih.gov/43262551/&quot;&gt;View on PubMed&lt;/a&gt;&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Broad sensorimotor deficits but selective associations with sprain frequency in chronic ankle instability.</title>
     <id>urn:pmid:43255570</id>

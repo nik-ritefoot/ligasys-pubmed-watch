@@ -1,5 +1,55 @@
 [
  {
+  "pmid": "43262551",
+  "title": "Does Tai Chi improve self-reported ankle stability and sensorimotor function in individuals with chronic ankle instability? A systematic review and multilevel meta-analysis.",
+  "journal": "PLoS One",
+  "year": "2026",
+  "authors": [
+   "Yu Z",
+   "Zhan J",
+   "Chen P",
+   "Hu X",
+   "et al."
+  ],
+  "abstract": "This systematic review and meta-analysis aimed to evaluate the effects of Tai Chi on self-reported ankle instability and sensorimotor function in individuals with chronic ankle instability. Eight databases were searched from inception to September 1, 2026, for randomized controlled trials comparing Tai Chi with active or non-active controls. Random-effects models were used, with three-level models for outcomes containing multiple dependent effect sizes within studies. Risk of bias was assessed using the Cochrane RoB 2 tool, and certainty of evidence was evaluated using GRADE. Exploratory moderator and sensitivity analyses were performed. Twelve trials reporting 553 participants were included. Tai Chi was associated with statistically significant improvements in Cumberland Ankle Instability Tool scores (mean difference 5.64, 95% confidence interval 2.21 to 9.08), dynamic balance (Hedges' g 0.78, 95% confidence interval 0.49 to 1.07), and proprioception (Hedges' g 0.34, 95% confidence interval 0.12 to 0.57). Pooled effects were not statistically significant for static balance (Hedges' g 0.15, 95% confidence interval -0.35 to 0.65) or muscle strength (Hedges' g 0.17, 95% confidence interval -0.21 to 0.55). Heterogeneity was substantial for CAIT, and the proprioception finding was not robust to all leave-one-study-out analyses. All trials had some concerns regarding risk of bias, and certainty of evidence was low for all outcomes. Tai Chi may provide potential benefits for self-reported ankle stability, dynamic balance, and proprioception in individuals with chronic ankle instability, whereas current evidence remains insufficient to draw firm conclusions regarding static balance and muscle strength. Larger, high-quality randomized trials with longer follow-up are needed to clarify the magnitude, robustness, and long-term clinical relevance of these effects.",
+  "doi": "10.1371/journal.pone.0364839",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43262551/",
+  "matched": [
+   {
+    "id": "ankle-instability-mechanism",
+    "label": "Chronic ankle instability \u2014 mechanisms",
+    "bucket": "research"
+   }
+  ],
+  "bucket": "research",
+  "first_seen": "2027-01-01T20:59:36Z"
+ },
+ {
+  "pmid": "43264429",
+  "title": "Identification of lower-limb dynamic parameters in a humanoid robot based on closed-loop ankle constraint projections.",
+  "journal": "Front Robot AI",
+  "year": "2026",
+  "authors": [
+   "Chen W",
+   "Feng S",
+   "Sun S",
+   "Chen G",
+   "et al."
+  ],
+  "abstract": "Parallel mechanisms are widely adopted in the lower limbs of humanoid robots to increase stiffness and reduce end-effector inertia, thereby significantly improving dynamic walking performance. However, owing to the presence of closed kinematic chains, traditional identification methods for serial robot systems are difficult to apply directly. This paper proposes an integrated identification method for series-parallel lower-limb systems of humanoid robots based on closed-chain constraint projection. A kinematic mapping relationship between the actuated and passive joints is established using the closed-chain geometric constraints of the ankle mechanism. The closed-loop dynamics are then projected onto the actuator space using the principle of virtual work, thereby eliminating unknown constraint forces and reducing the parameter dimension. Meanwhile, a unified extended linear regression model is constructed to enable the identification of friction and inertial parameters via integrated weighted least squares (WLS). The method was experimentally validated on the Dexbot platform, with the robot body fixed and a single leg suspended. Under these fixed-base and contact-free conditions, the identified parameters achieved higher torque prediction accuracy than the CAD model parameters. These results demonstrate the effectiveness of the proposed method for dynamic parameter identification of humanoid lower-limb systems with closed-loop ankle mechanisms under the investigated fixed-base and contact-free conditions.",
+  "doi": "10.3389/frobt.2026.2001073",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/43264429/",
+  "matched": [
+   {
+    "id": "actuation-assistive",
+    "label": "Ankle actuation / assistive devices",
+    "bucket": "fieldnotes"
+   }
+  ],
+  "bucket": "fieldnotes",
+  "first_seen": "2027-01-01T20:59:36Z"
+ },
+ {
   "pmid": "43253983",
   "title": "Achilles tendon ruptures over twenty years in the United States: Long-term trends, pandemic disruption, and sex-specific activity patterns.",
   "journal": "Injury",
